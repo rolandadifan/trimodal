@@ -1,0 +1,18 @@
+# Tahap EKSTRAKSI Tri-Modal Fusion (belum termasuk LoRA/fine-tuning)
+PyMuPDF>=1.24        # ekstraksi teks native + rasterisasi halaman scan
+pdfplumber>=0.11     # cadangan ekstraksi tabel (opsional)
+pytesseract>=0.3.10  # OCR untuk dokumen hasil scan
+Pillow>=10.0         # loading & preprocessing gambar
+numpy>=1.24          # tensor preprocessing visual
+rapidfuzz>=3.0       # pencocokan fuzzy deskripsi okupasi -> kode okupasi.pdf
+
+# Dependensi SISTEM (di luar pip) untuk OCR:
+#   - tesseract-ocr            (mesin OCR)
+#   - tesseract-ocr-ind        (data bahasa Indonesia)
+#   contoh: sudo apt-get install -y tesseract-ocr tesseract-ocr-ind
+#   alternatif data bahasa: unduh ind.traineddata ke folder tessdata lalu
+#   set environment variable TESSDATA_PREFIX ke folder tersebut.
+
+# Tahap LANJUTAN (embedding ViT) -- TIDAK wajib untuk ekstraksi:
+# torch>=2.2
+# timm>=1.0

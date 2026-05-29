@@ -1,0 +1,186 @@
+{
+  "case_id": "pt_anugrah_prima_plasindo",
+  "nama_objek": "PT Anugrah Prima Plasindo",
+  "status": "partial",
+  "missing": [
+    "label_belum_lengkap"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "1 - 078 - Penawaran PAR, GB dan MB.pdf",
+        "n_pages": 4,
+        "method": "ocr",
+        "n_ocr_pages": 4
+      }
+    ],
+    "entities": {
+      "okupasi_teks": null,
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": 6000000000,
+      "catatan_surveyor": [
+        "1.1. Risiko Yang dijamin.",
+        "1.2. Risiko-risiko yang dikecualikan antara lain",
+        "2.1. Risiko Yang dijamin",
+        "Cc. Kebakaran dan ledakan yang mengikuti terjadinya gempa bumi dan atau letusan gunung",
+        "2.2. Risiko-risiko yang dikecualikan antara lain :",
+        "risiko yang dijamin seperti yang disebutkan dalam butir 3.1",
+        ". Kerugian karena pencurian walaupun terjai pada saat terjadinya risiko yang dijamin."
+      ]
+    },
+    "n_chunks": 3,
+    "chunks": [
+      {
+        "chunk_id": "pt_anugrah_prima_plasindo_chunk0",
+        "index": 0,
+        "text": "Uu BINASENTRA PURNA KONSULTAN & PIALANG ASURANSI Nomor : 078/PMSR/SK/X/2019 Jakarta, 10 Oktober 2019 Lampiran : 1 (satu) berkas Kepada Yth. Bpk. Agus Triyono Direktur Utama PT. Tata Bangun Sarana Komp. Ruko Plasa Metropolitan Blok. A3 No. 19, Tambun Bekasi Perihal : Penawaran Asuransi Property All Risk (PAR), Asuransi Gempa Bumi, dan Asuransi Machinery Breakdown Dengan hormat, Pada kesempatan ini perkenankanlah kami memperkenalkan Perusahaan kami PT. Binasentra Purna terdaftar dan diawasi oleh OJK bergerak dibidang Konsultan dan Pialang Asuransi yang meliputi keperantaraan untuk Asuransi Umum dan Asuransi Jiwa, baik konvensional maupun dengan prinsip syariah. Menindaklanjuti hasil pembicaraan dengan Bapak mengenai permintaan penawaran jaminan Asuransi untuk bangunan Pabrik & Mesin pencetak plastik yang berlokasi di Cibitung - Bekasi, Jawa Barat, maka bersama ini perkenankanlah kami menyampaikan penawaran tersebut sebagai berikut : 1. Jaminan Asuransi yang sesuai dengan Objek Pertanggungan Harta Benda untuk bangunan Pabrik Plastik & Mesin tersebut diatas adalah Asuransi Property All Risk (PAR), Asuransi Gempa Bumi, dan Asuransi Machinery Breakdown (MB). Untuk Tarif Premi Asuransi Harta Benda pertahun telah diatur dalam Surat Edaran OJK NO. 06/SEOJK.05/2017 tanggal 26 Januari 2017 tentang Penetapan Tarif Premi Asuransi Harta Benda termasuk tarif premi asuransi Bangunan Pabrik Plastik yaitu sebagai berikut : maan . 2 8 Harga . , Perhitungan Premi No. Jenis (“ye wa Pertanggungan \"\") ar rai Asuransi # Biaya surans (Rp.) Administrasi (1) (2) LL 8) (4) i (5) 0. 16)-(a)x (5) Property All :29) Risk FLEXAS : 2.505 lari TSFWD : 0.500 1 (menjamin 1 Tahun 6.000.000.000 19.052.000 bangunan dan RSCCMD : 0.150 inventaris / OTHER :0.010 ... mesin) AN . z 0 JUMLAH : 3.165 Ka Pa 1,430 2 Gempa Bumi 1 Tahun 6.000.000.000 8.642.000 0 Masa ag . (Zona Gempa:4) an Machinery Breakdown 3 (menjaminmesin 1 Tahun 2.000.000.000 3,250 6.562.000 sebagai alat produksi) n 3 \") Penjelasan mengenai Jenis Asuransi terlampir \"#) Nilai Bangunan Pabrik Plastik Rp. 4.000.000.000 Nilai Mesin (11 Unit) Rp. 2.000.000.000 « Rp. 6.000.000.000 PT. BINASENTRA PURNA Jl. Dr. Saharjo No. 52, Pasar Manggis, Setiabudi, Jakarta Selatan 12970 Phone : (021) - 2232 3915 (Hunting) Fax : (021) - 2232 3916 E-mail : bsp@binasentra.co.id Website : www.binasentra.co.id BINASENTRA PURNA KONSULTAN & PIALANG ASURANSI #££) FLEXAS : Fire, Lightning, Explosion, Aircraft, Smoke RSCCMD : Riot, Strike, Civil Commotion, Malicious Damage TSFWD : Typhoon, Storm, Flood, Water Damage 2. Selanjutnya dalam kesempatan ini perkenankanlah kami untuk menyampaikan bahwa Kabupaten Bekasi termasuk dalam wilayah Zona 4 yaitu wilayah rawan gempa bumi, sehingga menurut hemat kami agar kiranya Bangunan pabrik dan mesinnya dilakukan penutupan asuransi Gempa Bumi. Namun keputusan tersebut sepenuhnya tetap menjadi pertimbangan dari Tertanggung dalam hal ini PT. Tata Bangun Sarana. 3. Bilamana Bapak menyetujui penawaran kami tersebut diatas, mohon kiranya agar Form Surat Permintaan Penutupan Asuransi (SPPA) yang kami lampirkan dapat diisi dengan lengkap dan benar serta dapat disampaikan kembali kepada kami. 4. Dapat kami sampaikan pula bahwa selain kedua jenis Asuransi tersebut diatas, kami juga dapat membantu proses keperantaraan penutupan Asuransi lainnya yaitu : Y Asuransi Business Interruption Asuransi Kendaraan Asuransi Pembangunan / Konstruksi proyek Asuransi Alat Berat (CPE, Heavy Eguipment) Ss. « Asuransi Pengangkutan, dan",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_anugrah_prima_plasindo_chunk1",
+        "index": 1,
+        "text": "Permintaan Penutupan Asuransi (SPPA) yang kami lampirkan dapat diisi dengan lengkap dan benar serta dapat disampaikan kembali kepada kami. 4. Dapat kami sampaikan pula bahwa selain kedua jenis Asuransi tersebut diatas, kami juga dapat membantu proses keperantaraan penutupan Asuransi lainnya yaitu : Y Asuransi Business Interruption Asuransi Kendaraan Asuransi Pembangunan / Konstruksi proyek Asuransi Alat Berat (CPE, Heavy Eguipment) Ss. « Asuransi Pengangkutan, dan lainnya Demikian kami sampaikan, atas perhatian dan perkenan Bapak kami ucapkan terima kasih. Hormat Kami, PT. BINASENTRA PURNA ivisi Produksi & Pemasaran PI Agung/g i, Ng'llB ”— Nursandi A Mirzan PENJELASAN JAMINAN ASURANSI Asuransi Property All Risks (PAR) 1.1. Risiko Yang dijamin. Kabakaran, Petir, Arus Pendek/korsleting, Kecurian atau Kebongkaran, Letusan Gunung Berapi, Tanah Longsor, Banjir, Badai, Angin Topan, ledakan, Kerusuhan, Huru-hara, Tertabrak Kendaraan atau Benda lain dari Luar, Kerusakan atau Kerugian hal lainnya sepanjang tidak dikecualikan. 1.2. Risiko-risiko yang dikecualikan antara lain a. Perang, Invasi pihak musuh, terorisme, sabotase, penghancuran karena perintah dari Pemerintah atau pihak yang berwenang . Radiasi Nuklir dan lonizing, Radioactive Contamination, bahan beracun . Gempa Bumi, Letusan Gunung Api, Tsunami . Perbuatan Curang / Penipuan dari Tertanggung atau Wakil Tertanggung . Penghentian sebagian atau Total dari Suatu pekerjaan Keterlambatan, Kehilangan Pangsa Pasar . Ketidak jujuran, Penipuan, Perbuatan curang dan semacamnya yang dilakukan oleh Tertanggung atau karyawan Tertanggung . Karena Mechanical atau Electrical Breakdown Kehilangan Persediaan, Polusi atau kontaminasi j. Kerugian atau kerusakan yang secara langsung disebabkan karena pemakaian secara terus menerus (Wear and Tear, Aus, Karat, Erosion) atau kerusakan yang terjadi secara perlahan- lahan karena suatu proses alam atau karena sifat barang itu sendiri. k. Kerusakan karena perbuatan tempratur karena AC, Cuaca, dil I. Kerusakan karena pembongkaran oleh pihak yang berwenang. m. Terorisme aa mn anc — 1.3. Property atau harta benda yang tidak dijamin : a. Property yang sedang dalam masa pembangunan a. Property yang rusak karena dalam proses manufactur, testing, perbaikan, Pembersihan b. Perhiasan, emas, perak, berlian, perhiasan dari metal lainnya, buku kerja Cc. Tanah, badanjalan, saluran air, pipa, kabel, canals, dam yang berada dibawah tanah. Asuransi Gempa Bumi, Letusan Gunung Berapi dan Tsunami (EAVET) 2.1. Risiko Yang dijamin Menjamin Kerugian atau Kerusakan harta benda dan atau kepentingan yang dipertanggungkan yang secara langsung disebabkan oleh : a. Gempa Bumi b. Letusan Gunung berapi Cc. Kebakaran dan ledakan yang mengikuti terjadinya gempa bumi dan atau letusan gunung berapi d. Tsunami 2.2. Risiko-risiko yang dikecualikan antara lain : a. Tidak menjamin semua Kerugian/kerusakan yang bukan secara langsung disebabkan oleh risiko yang dijamin seperti yang disebutkan dalam butir 3.1 b. Kerugian atas gangguan usaha atau segala macam kerugian konsekuensisial dalam bentuk apapun. . Kerugian karena pencurian walaupun terjai pada saat terjadinya risiko yang dijamin. d. Kerugian karena tindakan yang disengaja. oo Machinery Breakdown Asuransi ini menjamin kerusakan yang timbul pada saat mesin itu dioperasikan maupun setelah berhasil menyelesaikan uji kelayakan kinerja, baik sedang dalam kerja atau istirahat, atau sedang dibongkar untuk tujuan pembersihan atau perawatan menyeluruh, atau dalam rangkaian kegiatan sendiri yang telah disebut sebelumnya, atau ketika sedang dipindahkan di dalam lokasi, atau selama dalam pemasangan kembali. Jangka waktu pertanggungannya adalah sejak mesin - mesin",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_anugrah_prima_plasindo_chunk2",
+        "index": 2,
+        "text": "Machinery Breakdown Asuransi ini menjamin kerusakan yang timbul pada saat mesin itu dioperasikan maupun setelah berhasil menyelesaikan uji kelayakan kinerja, baik sedang dalam kerja atau istirahat, atau sedang dibongkar untuk tujuan pembersihan atau perawatan menyeluruh, atau dalam rangkaian kegiatan sendiri yang telah disebut sebelumnya, atau ketika sedang dipindahkan di dalam lokasi, atau selama dalam pemasangan kembali. Jangka waktu pertanggungannya adalah sejak mesin - mesin selesai mengakhiri masa testing dan masuk periode operasional sampai akhir masa pertanggungan. Yang tidak dapat diasuransikan adalah suku cadang yang secara regular diganti (Umur Pendek) serta barang - barang yang terbuat dari bahan gelas, keramik dan kayu.",
+        "n_words": 101
+      }
+    ]
+  },
+  "visual": {
+    "n_images": 9,
+    "images": [
+      {
+        "filename": "foto1.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto1.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto2.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto3.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto4.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto5.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto6.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto7.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto7.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto7.npy",
+        "error": null
+      },
+      {
+        "filename": "foto8.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto8.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto8.npy",
+        "error": null
+      },
+      {
+        "filename": "foto9.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Anugrah Prima Plasindo/foto/foto9.jpg",
+        "width": 2016,
+        "height": 1512,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_anugrah_prima_plasindo/foto9.npy",
+        "error": null
+      }
+    ]
+  },
+  "occupancy": {
+    "case_id": "pt_anugrah_prima_plasindo",
+    "query": "pabrik ruko pasar plastik mesin",
+    "kelas_konstruksi": 2,
+    "query_source": "text",
+    "matched_kode": "29761",
+    "matched_keterangan": "Dwelling house for boarding house/kos- kosan",
+    "score": 55.65217391304348,
+    "tarif_bawah": 0.645,
+    "tarif_atas": 0.806,
+    "candidates": [
+      {
+        "kode": "29761",
+        "keterangan": "Dwelling house for boarding house/kos- kosan",
+        "score": 55.65217391304348
+      },
+      {
+        "kode": "2215",
+        "keterangan": "Metal / Steel Spring Mattresses Manufacturing (without foam)",
+        "score": 55.1948051948052
+      },
+      {
+        "kode": "2341",
+        "keterangan": "Manufacture of Plastic product by extrusions, compression, transfer molding, injection molding, blow molding, blow stretch molding, etc",
+        "score": 53.531598513011154
+      },
+      {
+        "kode": "2213",
+        "keterangan": "Coating Processes Using Flammable Materials including dipping and spray painting services",
+        "score": 53.48837209302326
+      },
+      {
+        "kode": "22111",
+        "keterangan": "Industrial, Mining and Commercial Machinery, without melting of metal",
+        "score": 53.284671532846716
+      }
+    ],
+    "matched": true
+  },
+  "label": {
+    "kelas_risiko": "",
+    "klausul_khusus": "",
+    "sumber_label": "BEQA"
+  }
+}

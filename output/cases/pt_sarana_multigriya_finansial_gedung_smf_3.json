@@ -1,0 +1,189 @@
+{
+  "case_id": "pt_sarana_multigriya_finansial_gedung_smf_3",
+  "nama_objek": "PT Sarana Multigriya Finansial Gedung SMF 3",
+  "status": "partial",
+  "missing": [
+    "tanpa_dokumen",
+    "label_belum_lengkap"
+  ],
+  "text": {
+    "n_documents": 0,
+    "source_method": "none",
+    "documents": [],
+    "entities": {
+      "okupasi_teks": null,
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": []
+    },
+    "n_chunks": 0,
+    "chunks": []
+  },
+  "visual": {
+    "n_images": 13,
+    "images": [
+      {
+        "filename": "foto1.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto1.PNG",
+        "width": 370,
+        "height": 402,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto10.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto10.PNG",
+        "width": 403,
+        "height": 410,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto11.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto11.PNG",
+        "width": 386,
+        "height": 519,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto2.PNG",
+        "width": 271,
+        "height": 656,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto3.PNG",
+        "width": 308,
+        "height": 439,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto4.PNG",
+        "width": 188,
+        "height": 171,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto5.PNG",
+        "width": 407,
+        "height": 607,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto7.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto6.PNG",
+        "width": 347,
+        "height": 336,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto8.npy",
+        "error": null
+      },
+      {
+        "filename": "foto7.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto7.PNG",
+        "width": 367,
+        "height": 557,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto9.npy",
+        "error": null
+      },
+      {
+        "filename": "foto8.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto8.jpg",
+        "width": 1872,
+        "height": 4160,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto10.npy",
+        "error": null
+      },
+      {
+        "filename": "foto9.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/foto9.PNG",
+        "width": 414,
+        "height": 544,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto11.npy",
+        "error": null
+      },
+      {
+        "filename": "LIFT BARANG LANTAI 1.PNG",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/LIFT BARANG LANTAI 1.PNG",
+        "width": 339,
+        "height": 550,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto12.npy",
+        "error": null
+      },
+      {
+        "filename": "LOBBY GEDUNG 1.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Sarana Multigriya Finansial Gedung SMF 3/foto/LOBBY GEDUNG 1.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto13.npy",
+        "error": null
+      }
+    ]
+  },
+  "occupancy": {
+    "case_id": "pt_sarana_multigriya_finansial_gedung_smf_3",
+    "query": "gedung finansial",
+    "kelas_konstruksi": 2,
+    "query_source": "nama_kasus",
+    "matched_kode": "2971",
+    "matched_keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
+    "score": 73.01587301587301,
+    "tarif_bawah": 0.497,
+    "tarif_atas": 0.621,
+    "candidates": [
+      {
+        "kode": "2971",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
+        "score": 73.01587301587301
+      },
+      {
+        "kode": "2972",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
+        "score": 73.01587301587301
+      },
+      {
+        "kode": "2973",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
+        "score": 73.01587301587301
+      },
+      {
+        "kode": "2975",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
+        "score": 73.01587301587301
+      },
+      {
+        "kode": "2978",
+        "keterangan": "Independent analytical laboratories",
+        "score": 65.93406593406593
+      }
+    ],
+    "matched": true
+  },
+  "label": {
+    "kelas_risiko": "",
+    "klausul_khusus": "",
+    "sumber_label": "BEQA"
+  }
+}

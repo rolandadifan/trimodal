@@ -1,0 +1,175 @@
+{
+  "case_id": "bali_tower",
+  "nama_objek": "bali tower",
+  "status": "partial",
+  "missing": [
+    "label_belum_lengkap"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 1,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": null,
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": []
+    },
+    "n_chunks": 1,
+    "chunks": [
+      {
+        "chunk_id": "bali_tower_chunk0",
+        "index": 0,
+        "text": "1 rezky@binasentra.co.id From: anita.yuliana@balitower.co.id Sent: Jumat, 22 November 2024 09:57 To: toni@binasentra.co.id Cc: 'Procurement'; sodik@balitower.co.id; business@binasentra.co.id Subject: FW: Asuransi Site VSAT periode 1 Nov 24 - 31 Oct 25 Attachments: Data Site VSAT BKS dan PIM.xlsx Dear Pak Toni, Saat ini kami sedang membutuhkan asuransi PAR EQ dan CGL untuk site VSAT di lapangan dengan Periode Asuransi 1 tahun yaitu 1 November 2024 – 31 October 2025 summary sebagai berikut: Owner Jumlah site Total Uang Pertanggungan BKS 980 12.649.734.387 PIM 5318 75.992.900.719 Mohon di bantu mengirimkan penawaran (QS) dan perhitungan rate nya . Terimakasih, Anita . From: dewi.yustianingsih@balitower.co.id <dewi.yustianingsih@balitower.co.id> Sent: Friday, 01 November 2024 17:46 To: 'Nina Dwiastuti' <nina.dwiastuti@balitower.co.id>; anita.yuliana@balitower.co.id; 'Procurement' <procurement@balitower.co.id> Cc: 'Mariam' <mariam@balitower.co.id>; 'Didiet Indrawan' <didiet.indrawan@balitower.co.id>; 'Denny Hadrian' <denny.hadrian@balitower.co.id> Subject: Asuransi Site VSAT periode 1 Nov 24 - 31 Oct 25 Dear Bu Nina dan Mb Anita, Mohon bantu pencarian vendor untuk asuransi PAR EQ dan CGL untuk site VSAT di lapangan dengan Periode Asuransi 1 tahun yaitu 1 November 2024 – 31 October 2025 summary sebagai berikut: Owner Jumlah site Total Uang Pertanggungan BKS 980 12.649.734.387 PIM 5318 75.992.900.719 Terima kasih, Salam, Dewi Yustianingsih",
+        "n_words": 187
+      }
+    ]
+  },
+  "visual": {
+    "n_images": 10,
+    "images": [
+      {
+        "filename": "foto1.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto1.jpeg",
+        "width": 1599,
+        "height": 899,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto10.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto10.jpeg",
+        "width": 1600,
+        "height": 1200,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto2.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto3.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto4.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto5.jpeg",
+        "width": 1600,
+        "height": 1200,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto6.jpeg",
+        "width": 1600,
+        "height": 1200,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto7.npy",
+        "error": null
+      },
+      {
+        "filename": "foto7.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto7.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto8.npy",
+        "error": null
+      },
+      {
+        "filename": "foto8.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto8.jpeg",
+        "width": 1600,
+        "height": 1200,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto9.npy",
+        "error": null
+      },
+      {
+        "filename": "foto9.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/bali tower/foto/foto9.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto10.npy",
+        "error": null
+      }
+    ]
+  },
+  "occupancy": {
+    "case_id": "bali_tower",
+    "query": "vsat",
+    "kelas_konstruksi": 2,
+    "query_source": "text",
+    "matched_kode": "2929",
+    "matched_keterangan": "Telecommunication operator engaged in furnishing telephone voice and data communication including their telephone transmission such as optical fiber and microwave or satellite facilities",
+    "score": 87.91208791208791,
+    "tarif_bawah": 0.886,
+    "tarif_atas": 1.107,
+    "candidates": [
+      {
+        "kode": "2929",
+        "keterangan": "Telecommunication operator engaged in furnishing telephone voice and data communication including their telephone transmission such as optical fiber and microwave or satellite facilities",
+        "score": 87.91208791208791
+      },
+      {
+        "kode": "29291",
+        "keterangan": "Data center",
+        "score": 87.91208791208791
+      },
+      {
+        "kode": "283",
+        "keterangan": "Overhead power transmission lines and networks",
+        "score": 57.142857142857146
+      },
+      {
+        "kode": "2251",
+        "keterangan": "Manufacture and or assembly of telecommunication apparatus",
+        "score": 55.81395348837209
+      },
+      {
+        "kode": "2252",
+        "keterangan": "Manufacture and or assembly of computer apparatus",
+        "score": 55.81395348837209
+      }
+    ],
+    "matched": true
+  },
+  "label": {
+    "kelas_risiko": "",
+    "klausul_khusus": "",
+    "sumber_label": "BEQA"
+  }
+}

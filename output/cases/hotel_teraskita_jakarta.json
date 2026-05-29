@@ -1,0 +1,181 @@
+{
+  "case_id": "hotel_teraskita_jakarta",
+  "nama_objek": "Hotel Teraskita Jakarta",
+  "status": "partial",
+  "missing": [
+    "label_belum_lengkap"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 2,
+        "method": "ocr",
+        "n_ocr_pages": 2
+      }
+    ],
+    "entities": {
+      "okupasi_teks": null,
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": []
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "hotel_teraskita_jakarta_chunk0",
+        "index": 0,
+        "text": "ang RI) GELKAN Kom Akreditasi Nasi lonal Yu BINASENTRA PURNA KONSULTAN & PIALANG ASURANSI Nomor : 0036/BSD/SIV/2023 Jakarta, 17 Mei 2023 Lampiran : 1 (satu) berkas Kepada Yth. Pimpinan PT. Waskita Karya Realty Waskita Rajawali Tower, JI.MT.Haryono, Jatinegara, Jakarta 13330 Perihal : Penawaran Asuransi Property All Risk (PAR), Gempa Bumi (EAVET), Machinery Breakdown (MB) dan Public Liability (PL) Teraskita Hotel Jakarta Dengan hormat, Sebelumnya kami mengucapkan terima kasih kepada PT.Waskita Karya Realty yang telah melakukan penutupan asuransi melalui keperantaraan PT. Binasentra Purna. Dalam keperantaraan penutupan asuransi yang kami lakukan, PT. Binasentra Purna selaku konsultan dan pialang asuransi senantiasa bertindak untuk kepentingan tertanggung, dalam hal ini PT.Waskita Karya Realty. Menunjuk permintaan penawaran Asuransi Gedung Teraskita Hotel Jakarta melalui email yang kami terima pada hari Jumat tanggal 05 Mei 2023, bersama ini kami sampaikan penawaran premi Asuransi Property All Risk (PAR) Asuransi Gempa Bumi (EAVET), Asuransi Machinery Breakdown (MB), dan Asuransi Public Liability (PL) untuk objek pertanggungan Teraskita Hotel Jakarta, sebagai berikut: PRemiasuransi 4 HARGA aeREMI ASURANSI JENIS ASURANSI PERTANGGUNGAN Ep (Rp) (Yeo) PROPERTY ALL RISK (PAR) LA Isecnoni-materiatoamace Io 10 Lo — “#)FLEXAS 109,686,499,024 TSFWD 109,686,499,024 RSMDCC 109,686,499,024 Lol omers oo M096a6a990o24 — 0.00001 1007 . Isub Total Sectionl-MaterialDamages ” 088302) —— 96,855,372 BETON U-BUSIMESSINTERUPTON Te) an ———— AR 0.48300 TSFWD posewo —— 2500. 00,000 000,000,000 —————w— an — ea — oo Lol 0ommeRs 0 25,000,000,000 —— o.00001 250 . 1 Sub Total SectionlI- Business Interuption 0 0.88302 22,075,500 ie 5S BUMI (EOVET) SECTION I - MATERIAL DAMAGE SECTION II - BUSINESS INTERUPTION — Total Premi Gempa Bumi (AB) Lo Lo. 206,070,3aa Ma BREAKDOWN (MB) LA Isecrion i- MACHINERIES & EGUIPMENT 20,000,000,000 Pe e Lc Total Premi Machinery Breakdown (A4#B, Too 25000001 Lo 1 Jeusucuasury Io Sooooooooo — 000050 2,500,000 Total Premi (LI, II & IV) 329,001,216 Diskon 1546 (Sesuai dengan Surat Edaran OJK Nomor 6/SEOJK.05/2017) 49,350,182 Premi (- Biaya Admin) yang harus dibayar 279,931,033 “##) Installment 6 (enam) kali pembayaran Harga. NI PT. BINASENTRA PURNA Jl. Dr. Saharjo No. 52, Jakarta Selatan 12970 Phone : (021) - 2232 3915 (Hunting) Fax : (021) - 2232 3916 E-mail : bsp@binasentra.co.id Website : www.binasentra.co.id LSSM -002 - IDM Ini \") - Harga Pertanggungan agar disesuaikan dengan nilai bangunan sebenarnya atau sesuai dengan data Appraisal terbaru. #)- FLEXAS : Fire (Api), Lightning (Sambaran Petir), Explosion (Ledakan), Aircraft Impact (Kejatuhan Pesawat Terbang), Smoke (Asap) - RSCCMD : Riot (Kerusuhan), Strike (Pemogokan), Civil Commotion (Huru-Hara), Malicious Damage (Perbuatan jahat) - TSFWD : Typhoon (Angin Topan), Storm (Badai), Flood (Banjir), Water Damage (Kerusakan yang disebabkan oleh Air - Others : sebab lain dari segala resiko yang mungkin timbul secara aksidental, tiba-tiba dan tidak terduga sebelumnya, sepanjang tidak termasuk dalam pengecualian yang dicantumkan didalam polis Property All Risks (PAR). \"\") Apabila menggunakan metode pembayaran secara Installment, mekanisme pembayaran akan disampaikan kemudian. Apabila PT.Waskita Karya Realty menyetujui penawaran kami tersebut diatas, mohon kiranya agar melengkapi dokumen persyaratan yang diperlukan untuk proses penutupan Asuransi sebagai berikut: a. Data Appraisal Terbaru Jika Ada Perubahan Harga Pertanggungan. b. Formulir Persetujuan Penutupan Property All Risk (PAR), Machinery Breakdown (MB), Gempa Bumi (EAVET) dan Public",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "hotel_teraskita_jakarta_chunk1",
+        "index": 1,
+        "text": "Property All Risks (PAR). \"\") Apabila menggunakan metode pembayaran secara Installment, mekanisme pembayaran akan disampaikan kemudian. Apabila PT.Waskita Karya Realty menyetujui penawaran kami tersebut diatas, mohon kiranya agar melengkapi dokumen persyaratan yang diperlukan untuk proses penutupan Asuransi sebagai berikut: a. Data Appraisal Terbaru Jika Ada Perubahan Harga Pertanggungan. b. Formulir Persetujuan Penutupan Property All Risk (PAR), Machinery Breakdown (MB), Gempa Bumi (EAVET) dan Public Liability (PL) diisi dan ditandatangani (terlampir). Selanjutnya perkenankanlah kami agar dapat diberikan kesempatan untuk melakukan penjelasan atau presentasi lebih lanjut. Besar harapan kami permohonan ini kiranya mendapat tanggapan positif untuk dapat bekerjasama dengan PT. Waskita Karya Realty. Bilamana Bapak membutuhkan informasi lebih lanjut dapat menghubungi kami melalui PIC PT.Waskita Karya Realty yang ditunjuk, melalui nomor telepon sebagai berikut: 1. Toni Purnomo, No. Hp: 0857-2869-5005 2. Arinka Ratri K., No. Hp: 0851-5608-7117 Demikian kami sampaikan atas perhatian dan perkenan Bapak kami ucapkan terima kasih. 1 Hormat Kami, PT. BINASENTRA PURNA J4 Yuliati Hastiwulan Pravasta Rifsyansyah Business Technical Operations Department Head Department Head",
+        "n_words": 165
+      }
+    ]
+  },
+  "visual": {
+    "n_images": 10,
+    "images": [
+      {
+        "filename": "foto1.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto1.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto10.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto10.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto2.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto3.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto4.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto5.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto6.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto7.npy",
+        "error": null
+      },
+      {
+        "filename": "foto7.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto7.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto8.npy",
+        "error": null
+      },
+      {
+        "filename": "foto8.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto8.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto9.npy",
+        "error": null
+      },
+      {
+        "filename": "foto9.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Hotel Teraskita Jakarta/foto/foto9.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto10.npy",
+        "error": null
+      }
+    ]
+  },
+  "occupancy": {
+    "case_id": "hotel_teraskita_jakarta",
+    "query": "gedung hotel tower",
+    "kelas_konstruksi": 2,
+    "query_source": "text",
+    "matched_kode": "2927",
+    "matched_keterangan": "Radio broadcasting, television broadcasting & relay stations, transmission tower including microwave transmission tower and relay tower",
+    "score": 62.244897959183675,
+    "tarif_bawah": 0.885,
+    "tarif_atas": 1.106,
+    "candidates": [
+      {
+        "kode": "2927",
+        "keterangan": "Radio broadcasting, television broadcasting & relay stations, transmission tower including microwave transmission tower and relay tower",
+        "score": 62.244897959183675
+      },
+      {
+        "kode": "2971",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
+        "score": 53.65853658536585
+      },
+      {
+        "kode": "2972",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
+        "score": 53.333333333333336
+      },
+      {
+        "kode": "2974",
+        "keterangan": "Convention halls and other multi purpose buildings (but excluding exhibition)",
+        "score": 53.179190751445084
+      },
+      {
+        "kode": "2929",
+        "keterangan": "Telecommunication operator engaged in furnishing telephone voice and data communication including their telephone transmission such as optical fiber and microwave or satellite facilities",
+        "score": 53.03030303030303
+      }
+    ],
+    "matched": true
+  },
+  "label": {
+    "kelas_risiko": "",
+    "klausul_khusus": "",
+    "sumber_label": "BEQA"
+  }
+}

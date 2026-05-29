@@ -1,0 +1,144 @@
+{
+  "case_id": "apartemen_vasaka_solterra",
+  "nama_objek": "Apartemen Vasaka Solterra",
+  "status": "partial",
+  "missing": [
+    "tanpa_dokumen",
+    "label_belum_lengkap"
+  ],
+  "text": {
+    "n_documents": 0,
+    "source_method": "none",
+    "documents": [],
+    "entities": {
+      "okupasi_teks": null,
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": []
+    },
+    "n_chunks": 0,
+    "chunks": []
+  },
+  "visual": {
+    "n_images": 8,
+    "images": [
+      {
+        "filename": "foto1.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Apartemen Vasaka Solterra/foto/foto1.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Apartemen Vasaka Solterra/foto/foto2.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Apartemen Vasaka Solterra/foto/foto3.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Apartemen Vasaka Solterra/foto/foto4.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Apartemen Vasaka Solterra/foto/foto5.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Apartemen Vasaka Solterra/foto/foto6.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto7.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Apartemen Vasaka Solterra/foto/foto7.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto7.npy",
+        "error": null
+      },
+      {
+        "filename": "foto8.jpg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Apartemen Vasaka Solterra/foto/foto8.jpg",
+        "width": 2664,
+        "height": 5920,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto8.npy",
+        "error": null
+      }
+    ]
+  },
+  "occupancy": {
+    "case_id": "apartemen_vasaka_solterra",
+    "query": "apartemen",
+    "kelas_konstruksi": 2,
+    "query_source": "nama_kasus",
+    "matched_kode": "2971",
+    "matched_keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
+    "score": 80.76923076923077,
+    "tarif_bawah": 0.497,
+    "tarif_atas": 0.621,
+    "candidates": [
+      {
+        "kode": "2971",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
+        "score": 80.76923076923077
+      },
+      {
+        "kode": "2972",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
+        "score": 80.76923076923077
+      },
+      {
+        "kode": "2973",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
+        "score": 80.76923076923077
+      },
+      {
+        "kode": "2975",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
+        "score": 80.76923076923077
+      },
+      {
+        "kode": "312",
+        "keterangan": "Damar dan terpentin",
+        "score": 47.82608695652174
+      }
+    ],
+    "matched": true
+  },
+  "label": {
+    "kelas_risiko": "",
+    "klausul_khusus": "",
+    "sumber_label": "BEQA"
+  }
+}

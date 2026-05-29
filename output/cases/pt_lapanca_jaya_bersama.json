@@ -1,0 +1,145 @@
+{
+  "case_id": "pt_lapanca_jaya_bersama",
+  "nama_objek": "PT Lapanca Jaya Bersama",
+  "status": "partial",
+  "missing": [
+    "label_belum_lengkap"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "AGEN GAS ELPIJI",
+      "jenis_konstruksi": {
+        "lantai": "UBIN",
+        "dinding": "BATA",
+        "atap": "GENTENG",
+        "kerangka": "KAYU"
+      },
+      "kelas_konstruksi": 2,
+      "nilai_pertanggungan": 978000000,
+      "catatan_surveyor": [
+        "Catatan : (*) Jika tidak ditandatangani oleh Direksi (**) Perusahaan Non Mikro/Kecil (***) Yayasan",
+        "Catatan :",
+        "(SEPERTI KEBAKARAN/PELEDAKAN DLL)",
+        "Risiko Gempa Bumi & Tsunami",
+        "Mobil Pemadam Kebakaran",
+        "Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor)"
+      ]
+    },
+    "n_chunks": 3,
+    "chunks": [
+      {
+        "chunk_id": "pt_lapanca_jaya_bersama_chunk0",
+        "index": 0,
+        "text": "DPP/FORM-SPPA-02 ][14/08/2023] [1] PT. BINASENTRA PURNA KONSULTAN DAN PIALANG ASURANSI NO. IZIN OJK : 514/KMK.017/1994 Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 2232 3915 (Hunting) Fax : (021) 2232 3916 Email : bsp@binasentra.co.id Website : www.binasentra.co.id DIISI OLEH PT. BINASENTRA PURNA NOMOR SPPA ______________________________ SURAT PERMINTAAN PENUTUPAN ASURANSI PROPERTY ALL RISK (PAR) Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi PAR dengan data sebagai berikut : 01. IDENTITAS TERTANGGUNG : A. TERTANGGUNG PERORANGAN Berikan tanda x untuk kotak pilihan anda 1 Nama 2 Jenis Kelamin  Laki  Perempuan Status  Kawin  Tidak 3 Tempat Tanggal Lahir ____/____/______ Usia _____ thn 4 Nomor KTP 5 Alamat sesuai KTP 6 Alamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP ) 7 Telepon Rumah No HP 8 Pekerjaan 9 Alamat Pekerjaan 10 Telepon Kantor No.Facsimile 11 Penghasilan Rata / Tahun  < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 12 Sumber Pendanaan  Tabungan  Pinjaman  Lainnya _____________________________ 13 Rekening yg dimiliki pada Bank No.Rekening 14 NPWP 15 Kewarganegaraan  WNI  WNA, Sebutkan __________________________________________ 16 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS B. TERTANGGUNG PERUSAHAAN / YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL / PERWAKILAN NEGARA ASING Berikan tanda x untuk kotak pilihan anda 1 Nama PT. LAPANCA JAYA BERSAMA 2 Alamat (Terkini) JL. SWASDAYA RT 004 RW 002 KEL BEDAHAN KEC SAWANGAN KOTA DEPOK PROVINSI JAWA BARAT 3 Telepon Kantor 0251 8615231 No.Facsimile 4 Bidang Usaha / Kegiatan AGEN GAS ELPIJI No.Izin Usaha 9120409961169 5 Sumber Pendanaan X Tabungan  Pinjaman  Lainnya __________________________ 6 Rekening yg dimiliki pada Bank No.Rekening 7 Tempat Tanggal Pendirian KABUPATEN BOGOR 09 / 09 / 2019 8 NPWP 92.838.428.8-448.000 Skala Usaha 9 Dokumen Foto Copy yang harus dilampirkan : X NPWP X SIUP / NIB X Surat Keterangan Domisili X Tanda Daftar Perusahaan / NIB X Akte Pendirian Perusahaan dan Perubahan  Surat Kuasa dan Spesimen tanda tangan (*)  SK Persetujuan Pendirian Perusahaan dari MenKeu Laporan Keuangan Terkini, Struktur Menejemen, Struktur Kepemilikian, Dokumen Identitas Anggota Direksi (**)  Izin Bidang Kegiatan,Deskripsi Kegiatan, Struktur Pengurus (***) Catatan : (*) Jika tidak ditandatangani oleh Direksi (**) Perusahaan Non Mikro/Kecil (***) Yayasan PEMEGANG KUASA (YANG MENANDATANGANI SPPA INI) Berikan tanda x untuk kotak pilihan anda 10 Nama ALVIN AZHAR 11 Alamat (Terkini) JL. KALIBATA UTARA II NO 32 RT 008 RW 007 KEL KALIBATA KEC PANCORAN JAKARTA SELATAN 12740 Telp / HP 0821 7733 6633 12 Tempat Tanggal Lahir JAKARTA 23 / 06 / 1970 Usia 51 thn 13 Jabatan dalam Perusahaan DIREKTUR PERUSAHAAN 14 Nomor KTP 317408230670004 NPWP 17.094.620.6-061.000 15 Jumlah Penghasilan/tahun X < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 16 Rekening yg dimiliki pada Bank No.Rekening 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI : X KTP X NPWP b. Bila WNA : ",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_lapanca_jaya_bersama_chunk1",
+        "index": 1,
+        "text": "thn 13 Jabatan dalam Perusahaan DIREKTUR PERUSAHAAN 14 Nomor KTP 317408230670004 NPWP 17.094.620.6-061.000 15 Jumlah Penghasilan/tahun X < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 16 Rekening yg dimiliki pada Bank No.Rekening 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI : X KTP X NPWP b. Bila WNA :  Passpor/KIMS/KITAS DPP/FORM-SPPA-02 ][14/08/2023] [2] 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNGAN PT. LAPANCA JAYA BERSAMA 03. PENGGUNAAN BANGUNAN (OKUPASI ) KANTOR, GUDANG DAN PENGINAPAN KARYAWAN 04. ALAMAT OBJEK PERTANGGUNGAN JL. SWASDAYA RT.004 RW. 002 KEL. BEDAHAN KEC. SAWANGAN KOTA DEPOK PROVINSI JAWA BARAT 05. RUANG LINGKUP BISNIS TERTANGGUNG 06. KEDUDUKAN HUKUM TERTANGGUNG DENGAN OBJEK PERTANGGUNGAN 07. PIHAK PIHAK YANG BERKEPENTINGAN TERHADAP OBJEK PERTANGGUNGAN 08. NILAI OBJEK PERTANGGUNGAN : OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN a Bangunan Rp. 810.000.000  Rincian Harga Stock Barang Dagangan : - Bahan Baku/Dasar Rp.________________ - Setengah Jadi Rp.________________ - Barang Jadi Rp.________________  Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga tiap unit / item b Perabot Rumah Tangga c Peralatan & Mesin d Stock Barang Rp. 168.000.000 e Lain-lain TOTAL Rp. 978.000.000 09. PERIODE ASURANSI 27/11/2023 s/d 27/11/2024 1 th .. bl 10. URAIAN OBJEK PERTANGGUNGAN (Wajib dilampirkan dengan gambar/foto/layout/denah bangunan lengkap dengan jarak & ukurannya) a Lantai UBIN c Atap GENTENG b Dinding BATA d Kerangka Atap KAYU Catatan : 11. POSISI BANGUNAN TERHADAP AREA SEKITARNYA POSISI JARAK a Sebelah Kiri RUMAH 3 m b Sebelah Kanan RUMAH 2 m c Sebelah Depan RUMAH 6 m d Sebelah Belakang RUMAH 1 m 12. DALAM 5 TAHUN TERAKHIR PERNAHKAH OBJEK PERTANGGUNGAN MENGALAMI KERUGIAN/ KERUSAKAN KARENA SUATU PERISTIWA KECELAKAAN (SEPERTI KEBAKARAN/PELEDAKAN DLL)  YA  TIDAK Jika YA, isikan : a. Kapan b. Jumlah Rp. 13. PERLUASAN JAMINAN ASURANSI PAR YANG DIKEHENDAKI a Risiko Gempa Bumi & Tsunami  YA  TIDAK b Business Interruption (Loss Of Profit) mulai berdiri usaha  YA  TIDAK Lampirkan Laporan Keuangan 3 (tiga) tahun terakhir c Third Party Liabiliti Insurance untuk maksimum jumlahganti rugi Kerusakan Harta Benda  YA  TIDAK Luka Badan/kematian  YA  TIDAK d Lainnya …………………………………………………… DPP/FORM-SPPA-02 ][14/08/2023] [3] 14. ALAT PEMADAM YANG TERSEDIA NO NAMA ALAT JUMLAH UNIT KETERANGAN a Sprinkler b Hydrant c Tabung Pemadam 2 UNIT d Water Supply 5 KERAN 2 DILUAR RUMAH, 2 KAMAR MANDI DAN DAPUR e Mobil Pemadam Kebakaran f Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor) 15. APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN  YA  TIDAK Jika YA, Isikan data dibawah ini : a. Nama b. Jangka Waktu ____/____/______ s/d ____/____/______ c. HP Rp. 16. ALAMAT PENGIRIMAN POLIS a Kepada Telp / HP b Alamat DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_lapanca_jaya_bersama_chunk2",
+        "index": 2,
+        "text": "ALAMAT PENGIRIMAN POLIS a Kepada Telp / HP b Alamat DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ……………………………………………………………………… Mengetahui, …………...……....…, ……....……….. PT. BINASENTRA PURNA ( __________________ ) ( ALVIN AZHAR ) Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi",
+        "n_words": 119
+      }
+    ]
+  },
+  "visual": {
+    "n_images": 4,
+    "images": [
+      {
+        "filename": "foto1.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Lapanca Jaya Bersama/foto/foto1.jpeg",
+        "width": 780,
+        "height": 1040,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_lapanca_jaya_bersama/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Lapanca Jaya Bersama/foto/foto2.jpeg",
+        "width": 780,
+        "height": 1040,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_lapanca_jaya_bersama/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Lapanca Jaya Bersama/foto/foto3.jpeg",
+        "width": 1040,
+        "height": 780,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_lapanca_jaya_bersama/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Lapanca Jaya Bersama/foto/foto4.jpeg",
+        "width": 843,
+        "height": 1024,
+        "ok": true,
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_lapanca_jaya_bersama/foto4.npy",
+        "error": null
+      }
+    ]
+  },
+  "occupancy": {
+    "case_id": "pt_lapanca_jaya_bersama",
+    "query": "AGEN GAS ELPIJI",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": "2046",
+    "matched_keterangan": "Terminals for Liquefied Gases",
+    "score": 74.19354838709677,
+    "tarif_bawah": 2.275,
+    "tarif_atas": 2.844,
+    "candidates": [
+      {
+        "kode": "2046",
+        "keterangan": "Terminals for Liquefied Gases",
+        "score": 74.19354838709677
+      },
+      {
+        "kode": "2327",
+        "keterangan": "Liquefaction of petroleum gases",
+        "score": 54.11764705882353
+      },
+      {
+        "kode": "2333",
+        "keterangan": "Liquefied Gases (non terminal)",
+        "score": 53.164556962025316
+      },
+      {
+        "kode": "2326",
+        "keterangan": "Liquefaction of natural gas",
+        "score": 51.21951219512195
+      },
+      {
+        "kode": "2041",
+        "keterangan": "Exploration and Production for Crude Petroleum, on shore only",
+        "score": 50.0
+      }
+    ],
+    "matched": true
+  },
+  "label": {
+    "kelas_risiko": "",
+    "klausul_khusus": "",
+    "sumber_label": "BEQA"
+  }
+}

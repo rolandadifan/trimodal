@@ -1,0 +1,37 @@
+# finetune/lora_config.yaml
+# Konfigurasi LoRA untuk MLX-LM (Apple Silicon / Mac Mini M4).
+# Jalankan:  mlx_lm.lora --config finetune/lora_config.yaml
+#
+# Disetel untuk DATASET KECIL (puluhan contoh) agar tidak cepat overfit.
+# Ganti 'model' sesuai RAM (lihat finetune/README.md). Default aman untuk 16GB.
+
+# --- Model dasar (4-bit) ---
+model: "mlx-community/Qwen2.5-3B-Instruct-4bit"   # 16GB: aman. >=24GB: pakai 7-8B (lihat README)
+
+# --- Mode & data ---
+train: true
+data: "finetune/data"            # berisi train.jsonl, valid.jsonl (opsional test.jsonl)
+adapter_path: "finetune/adapters"
+fine_tune_type: lora             # lora | dora | full
+
+# --- Anggaran latih (kecil = hindari overfit) ---
+iters: 300
+batch_size: 1
+num_layers: 16                   # jumlah lapisan transformer teratas yang diberi LoRA
+max_seq_length: 2048
+learning_rate: 1.0e-5
+grad_checkpoint: true            # hemat memori (penting di Mac unified memory)
+seed: 42
+
+# --- Pelaporan & evaluasi ---
+steps_per_report: 10
+steps_per_eval: 50
+val_batches: -1                  # -1 = pakai seluruh valid set
+save_every: 100
+
+# --- Parameter LoRA ---
+lora_parameters:
+  rank: 8                        # rank kecil untuk data sedikit
+  scale: 20.0
+  dropout: 0.05
+  # keys: ["self_attn.q_proj", "self_attn.v_proj"]   # opsional, batasi modul target

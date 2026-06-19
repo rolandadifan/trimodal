@@ -1,0 +1,218 @@
+{
+  "case_id": "pt_btn_kc_jakarta_cawang",
+  "nama_objek": "PT BTN Kc Jakarta Cawang",
+  "status": "partial",
+  "missing": [
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "Sebutkan bila ada penggunaan lain selain",
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "ffiikami/saya,.o,g,ir,,t,nggIng**ng,1ukanPermohonanPenutupan(Per\"tanggungan)AsuransiKebakaran",
+        "PERTUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI",
+        "tsarrb- gtbJ JaParta oaul^^,"
+      ]
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "pt_btn_kc_jakarta_cawang_chunk0",
+        "index": 0,
+        "text": "DIISI OLEH PT BINASENTRA PURNA PT. BINASENTRA PURNA I{ONSLILTAN DAI PIAI-ANG -{SLJIL{ISI N0- IZI\\ OiK ; 51'liE\\lL0t:ll $9'l ll. Dr. Sahario No.52, Jakarla Selatan 1?9?0 Phone: {021! 72323915 (Hunting} Fax: {021} 2?:? 39i6 ffiikami/saya,.o,g,ir,,t,nggIng**ng,1ukanPermohonanPenutupan(Per\"tanggungan)AsuransiKebakaran dengan data sebagai berikut: O{. IDENTITASTERTANGGUNG : A. Alarnat sesuat KTP Vect i?* N{l'@, ?T a. Bila wNl . dxrr V\"rlPv'iP b. Bila WNA .J PassPodKtl\"4SiKlTAS F^p,+^.. No.Rekeninq -- .-.--'-'----_--'r---' - -\"-: -'--- II 't Donisiti l) SKPersetuiuan Pendnian Perusanaan aan .- ra\" s'svrre '. rv JikatidakditandatanganiolehDireksi{'\")FerusahaanNonMikrolKecil(-*-)Yayasan co6A rxn Berikafitandatuntukkotakpilihan anda knb grlJ io4i1o 'l\"por Lt.l'3 , Jl\" tunJ'^ Dl lar'Jattan ll wNn, Sebutkan B. ilR*N.GUNG pERusAHAAN r yAyAsAN i LEMBAGA ATAU rNsrA*sr ,EMERTNTAH / LEMBAGA INTERNASI'NAL ' a^,ib-6 t^nAa v tniltb kolak nilihan at I 7 Temoat I anqqal Henoltlan ! s oot rtn.n rotJdopy yang harus dilampirkan : , * ,,wNpv*p flTandaDaftarperusahaan/Nl1 flLapomnKeuangan.Terkin.i,strukturMeneiemet I ='n lijirro J Aktepenoirianperuiiia*iuipuuarn n StrutdurKepenitikian,Dokwentdentitas I 3 \"tii*r iri*** E surai Kuasa da' sptt'\"' tanda tangan g - Ansgota Direksi (*) i Don*ti l) sKPersetuiua,'r'iil-i\"*i*.1'\"ii' 3 '::-':!::n,*siaran'DeskripsiKesmran'srrukl ; ^**rr*AYAI'tc DmruPAsuRANSl I OBJEK PERTANGGUNAN (Bangunan Atau Gedung + Perabot/ Peralatan / MesinlStock _ a1ln Dasansan Dll) _ 63. PENGGUNAAN BANGUNAN (OKUPASI) Sebutkan bila ada penggunaan lain selain penggunaan I okupasi utama [P^r tLlll, W!: C]-firy.- Crmiedae , ktc. l4+.rteqaca JaP$rte ttnrur [tt^r t{ lttrdatu , un* lLtol tBtSer\\+ 04. NILAI OBJEK PERTANGGUNGAN OBJEK PERTANGGUNGAN - a ] Bangunan ! c d; r Perabot Rumah Tanggal Peralatan & lvlesin I HARGIPERTANGGUNGAN i ffi ; nP ?o'36ooP i rorAl I np t86.{[rouu i CATATAN Rincian $tock Barang Dagangan : - Bahan BakulDasar RP - Setengah Jadr RP, - Barang Jadi Rp,--- Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga iiap unit I item ; Stock Barang Dagangan Lain-lain 05, 06. LUAS BANGUNAN LantaiDasar i _-.-.:r? j--]911?i:l 1-JE-*- -]j113i3-*- O?. POSISI BANGUNAN TERHADAP AREA SEKITARNYA 03. ALAT PEMADAM YANG TERSEDIA I TERPASANG m2 Lantai 3 dst m2 POSISI 6rt;---lerk ^t\"r ^ a Sebelah Kiri JARAK :Iq-; b Sebelah Kanan 11. lr.q l'o m -c-* d Sebelah Depan Sebelah Belakang NO NAMA ALAT JUMLAH UNIT KETERANGAN a Tabung PemaCam b Hydrant q c Water Supply d Lain-iain. -L-) ILIJW sic tt vofu-Pll .i \" I $r*!_ur 09. PERIOOE PERTANGGUNGANASURANSI 10. PERTUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI a Kerusuhan, Pemogokan dan Akibal Perbuatan Jahat i tl vn Vrrox I . Gempa Bumi dan Letusan Gunung Berapi I Yn Bfioer< b Angin Topan, Badai, Banjir dan Kerusakan Akibat Air I vn Mrro*r d . Tanah !-- JSor tr vn drrux 11. Besarnya Uang Sewa perbulan I tahun 9Lo.4lo DIISI KHUSUS UNTUK PERTANGGUNGAN ATAS'H ILANGNYA UANG SSIT'A I tvoilta t c,tyewa I **.'--j*\" i JangkaWaktu Kontrak sewa menyewa 1, lLr^V Nq^a 12. APAKAI t^la {b I {u B'* -1_, OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASINANSI LAIN Nomor Polis Perusahaan Asuransi ' -*._-* JangkaWaktu Pe(anggungan i -.t--l- s/d -/--I- i th l Ep_a ee.talusllpll I np. . _ tm2 .t3, ALAMAT PENGIRIMAN POLIS ASURANSI tsarrb- gtbJ JaParta oaul^^, Cra{rno* VJv\" t**; U- F3 ; a . Keoada b I",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_btn_kc_jakarta_cawang_chunk1",
+        "index": 1,
+        "text": "sewa menyewa 1, lLr^V Nq^a 12. APAKAI t^la {b I {u B'* -1_, OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASINANSI LAIN Nomor Polis Perusahaan Asuransi ' -*._-* JangkaWaktu Pe(anggungan i -.t--l- s/d -/--I- i th l Ep_a ee.talusllpll I np. . _ tm2 .t3, ALAMAT PENGIRIMAN POLIS ASURANSI tsarrb- gtbJ JaParta oaul^^, Cra{rno* VJv\" t**; U- F3 ; a . Keoada b I Alamat l O i- ;[tenlai ta,.. DENGAN INI KAMI MENYATAKAN BAHWA: 1. KETERANGAN . KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAIVI SURAT PERMINTMN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2, TERLAMPIR KAI\\II SAMPAIKAN FOTO BAGIAN BANGUNAN : DEPAN BELAKANG, SAMPING (BILA ADA), BAGIAN DALAM DAN OBJEK LAINNYAYANG [,{ENJADI OBJEK PERTANGGUNGAN, 3, KAI./I SETUJU SURAT PERMINTMN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARIPOLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA. PERSETUJUAN DARI PIHAK ASURANSi 5, SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU:....... .... Jat orrta Zl Mareit 2rZL Mengetahui PT. BINASENTRA PURNA {............ ................. .,.) Rtnn, Nov\\a P., (.... ... . ..........,.. ) Tanda Tangan / Nama Tefianggung DIISI OLEH PERUSAHAAN a Nomor Folis Cataian : b Besarnya Pretri * i3l t",
+        "n_words": 207
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 5,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT BTN Kc Jakarta Cawang/foto/foto1.png",
+        "width": 411,
+        "height": 252,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_btn_kc_jakarta_cawang/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT BTN Kc Jakarta Cawang/foto/foto2.png",
+        "width": 432,
+        "height": 252,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_btn_kc_jakarta_cawang/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT BTN Kc Jakarta Cawang/foto/foto3.png",
+        "width": 432,
+        "height": 276,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_btn_kc_jakarta_cawang/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT BTN Kc Jakarta Cawang/foto/foto4.png",
+        "width": 268,
+        "height": 484,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_btn_kc_jakarta_cawang/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT BTN Kc Jakarta Cawang/foto/foto5.png",
+        "width": 268,
+        "height": 484,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_btn_kc_jakarta_cawang/foto5.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "pt_btn_kc_jakarta_cawang",
+    "query": "Sebutkan bila ada penggunaan lain selain",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "315",
+        "keterangan": "Hortikultura,sayur- sayuran,kentang dan tidak ada pengeringan",
+        "score": 52.083333333333336,
+        "keyword_overlap": 0.0,
+        "rerank_score": 31.25
+      },
+      {
+        "kode": "29384",
+        "keterangan": "Liquid Nature Gas (LNG) Stations for Automobiles",
+        "score": 47.61904761904762,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.57
+      },
+      {
+        "kode": "314",
+        "keterangan": "Padi, tanpa pengerjaan termasuk padi di tempat terbuka",
+        "score": 47.05882352941177,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.24
+      },
+      {
+        "kode": "310",
+        "keterangan": "Perkebunan serat,serat campuran dan kapok yang belum terproses",
+        "score": 46.15384615384615,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.69
+      },
+      {
+        "kode": "29383",
+        "keterangan": "Petrol / Diesel Fuel Stations",
+        "score": 45.97701149425287,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.59
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "medium",
+    "klausul_khusus": "Alteration Clause\nBankers Clause PT. Bank Tabungan Negara (Persero),Tbk \nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\nAsbestos Exclusion Clause\nBursting / Overflowing of Water Tanks Endorsement\nAppraisement Clause (5% of TSI)\nBrand and Label Clause (Stock Only)\nCommunicable Disease Endorsement – LMA 5393\nComputer Records Clause (Limit IDR 50,000,000)\nAutomatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nBroad and Pair Set Clause\nContract Price Clause\nDuties and Tax Clause (limit 0.5% of SI)\nCost of Re-erection Clause \nElectrical Installation Clause\nDISPUTE CLAUSE (AAUI NO.16/AAUI/2012) \nExpediting Expenses Clause (25% of Claim)\nFire Brigade Charge Clause (Max 5% of TSI)\nAutomatic Renewal Clause \nCapital Addition Clause (10% of TSI)\nEarthquake Exclusion Clause\nExtra Contractual Obligation Exclusion Endorsement\nAverage Relief Clause (85%)\nCivil Authorities Clause\nAll Other Contents (Limit IDR 100,000,000 in aggregate)\nEscalation Clause (10% of TSI)\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nCyber Loss Limited Exclusion Clause - LMA 5410\nNew Replacement  Value Clause\nProrate Refund Premium Clause (STNC)\nCancellation 30 Days Clause\nCost of Re-Writing Records and Claim Preparation Clause\nAwnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR. 25,000,000 any one occurrence)\nLeased Property Clause (if any)\nNuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electromagnetic Weapons Exclusion Clause 10/11/03 - CL 370\nElectrical Short Circuit Clause (As per PSAKI)\nNOMINATED LOSS ADJUSTERS CLAUSE -      PT. Mc Larcens Young Internasional Indonesia -      PT. Utama Nilai Sentosa -      PT. Royal Conocean International Adjusment -      PT. Axis International Indonesia\nFire Extinguishing Cost Clause (Max 5% of TSI)\nServices Clause\nTransmission and Distribution Lines Exclusion Clause\nLoss Notification Clause (90 days)\nCyber Risk Exclusion Clause - NMA 2915\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nEmployee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\nPublic Authorities Clause\nSpecial Electrical Short Circuit Clause\nImpact by Own Vehicle Clause\nMinor Alterations and Repairs Clause\nTyphoon, Storm, Flood and Water Damage Endorsement (TSFWD 4.3A)\nRemoval of Debris Clause (10% of CLAIM)\nStock Declaration Clause (75%) if any\nPremises Clause\nSeepage and Pollution Risks\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\nVehicle Load Clause\nGeneral Interest Clause\nLoss of Damaged Good Clause (Stock Only)\nOutbuildings Clause\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nDesignation of Property Clause\nError and Omission Clause\nPayment on Account Clause (25%)\nSanction Limitation Exclusion Clause\nTerrorism and Sabotage Exclusion Clause\nInternal Removal Clause \nNotification Clause\nReinstatement Value Clause\nSprinkler Leakage Clause (if any)\nWarranty Payment Clause (60 days) sejak tanggal terbit polis\nTemporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nVehicle Impact Clause\nWar and Civil War Exclusion Clause – NMA 464 \nIndustries, Seepage, Pollution & Contamination Exclusion Clause - NMA 1685\nStructural Alteration Clause\nWaiver Clause\nMisdescription Clause\nProperty Damage Clause\nSelling Price Clause\nTIME ADJUSTMENT CLAUSE (72 HOURS)\nWorkmen's Clause",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_btn_kc_jakarta_cawang.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

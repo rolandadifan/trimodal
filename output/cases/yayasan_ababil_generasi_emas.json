@@ -1,0 +1,193 @@
+{
+  "case_id": "yayasan_ababil_generasi_emas",
+  "nama_objek": "Yayasan Ababil Generasi Emas",
+  "status": "partial",
+  "missing": [
+    "foto<3",
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "mixed",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "mixed",
+        "n_ocr_pages": 1
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "Sebutkan bila ada penggunaan lain selain",
+      "jenis_konstruksi": {
+        "lantai": "DASAR"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran",
+        "07. POSISI BANGUNANTERHADAPAREASEKITARNYA",
+        "10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI",
+        "a Nomor Polis Catatan :"
+      ]
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "yayasan_ababil_generasi_emas_chunk0",
+        "index": 0,
+        "text": "DIISI OLEH PT. BINASENTRA PURNA NOMOR SPPA PT. BINASENTRA PURNA KONSULTAN DAN PIALANG ASURANSI NO. IZIN OJK: 5r4/KMK.0l7lt994 Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 22323915 (Hunting) Fax : (021) 2232 3916 Email : binasentra.co.id : www.binasentra.co.id ffi 1 Nama Status tr Kawin tr Tidak 2 Jenis Kelamin tr Laki tr Perempuan thn Usia 3 Tempat Tanggal Lahir Nomor KTP 4 Alamat sesuai KTP 5 b Alamat Rumah (Terkini) ( Diisi bila tidak sesuai lfiP ) No HP 7 Telepon Rumah B Pekerjaan I Alamat Pekerjaan 10 Telepon Kantor Penghasilan Rata / Tahun I > 1oo Jt-sooJt E > 5rlo Jt-lM J> 1yt I S fiO Juta No.Facsimile 11 Z Tabungan Z einlaman J Lainnya 12 Sumber Pendanaan No.Rekening 13 Rekening ygdimiliki pada Bank 14 NPWP I wNA,sebufkan N WNI 15 Kewarganegaraan b. Bila WNA : I Passpor/KlitlS/KITAS a. Bila wNl : J xrp J rtpwp 16 Dokumen Foto Copy yang harus dilampirkan ) &w:rls 1 Nama rl I ) auna I 2 Alamat (Terkini) No.Facsimile 73 3 Telepon Kantor No.lzin Usaha zsorzgaooggL )'faha Mkro 4 Bidang Usaha / Kegiatan 5 Sumber Pendanaan -ffi i;t,i,i:,iii,i i pnirman J Lainnya No.Rekening 6 Rekening yg dimiliki pada Bank 7 Tempat Tanggal Pendirian ._Ayrt0n.ghh- tjsaha Mtrro. Skala Usaha 8 NPWP lop Oooo ry% LgTb tr Tanda Daftar Perusahaan / NIB tl Akte Pendiian Perusahaan dan Pentbahan tr Suraf Kuasa dan Spesimen tanda fangan (.) I SK Pers etujuan Pendirian Perusahaan dai MenKeu Sfruktur Kepemilikian, Dokumen ldentitas Anggota Drreksi f) n hin Bidang Kegiatan,Deskripsi Kegiatan, Pengurus (**) oleh Direksi Perusahaan Non Mikro/Kecil Jika tidak Dokumen Foto Copy yang harus dilampirkan n Laporan Keuangan Terktni, Struktur J LU NPWP N SIUP / NIB n Suraf Keterangan Domisili ,EMI I V1 10 Nama lec I Alamat (Terkini) ftaur ) Telp / HP og\\b5 8o8o8t3 11 Usia bb hn 12 Tempat Tanggal Lahir AV^Ongdn Wto tJgLe Jabatan dalam Perusahaan 13 14 Nomor KTP o 15 J umlah Pen ghasilan/tahun -ds;i,;; Jit;i, x > fig n- slr.n f, > s00 n-lM J> l rur No.Rekening 16 Rekening yg dimiliki pada Bank b. Bila WNA : [J Passpor/KilS/KTAS 17 Dokumen Foto Copy yang harus dilampirkan a. Bila wNl : il xrP tr ruPwP yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran dengan data sebagai berikut : OI. IDENTITASTERTANGGUNG : A. PERORANGAN tanda x untuk kotak anda B. TERTANGGUNG PERUSAHAAN ' YAYASAN / LEMBAGA ATAU INSTANSI PEMERI}ITAH ' LEMBAGA INTERNASIONAL I NEGARA ASING anda SPPA IN anda t,l I Tr (, 02. ALAMAT OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNAN (Bangunan Atau Gedung + Perabot / Peralatan / Mesin / Stock Barang Dagangan Dll) L. ) ^w Trfiur, 4 03. PENGGUNAAN BANGUNAN (OKUPASI) Sebutkan bila ada penggunaan lain selain penggunaan / okupasi utama 5udurr! 39O m2 04. NILAI OBJEK PERTANGGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN Rp. \\' / Rincian Stock Barang Dagangan: b Perabot Rumah Rp. Bahan Baku/Dasar Setengah Jadi Barang Jadi Peralatan & Mesin Rp. d Stock Barang Dagangan Rp, e Lainlain Rp. / Khusus untuk sub a, b, c dapat dibuat",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "yayasan_ababil_generasi_emas_chunk1",
+        "index": 1,
+        "text": "03. PENGGUNAAN BANGUNAN (OKUPASI) Sebutkan bila ada penggunaan lain selain penggunaan / okupasi utama 5udurr! 39O m2 04. NILAI OBJEK PERTANGGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN Rp. \\' / Rincian Stock Barang Dagangan: b Perabot Rumah Rp. Bahan Baku/Dasar Setengah Jadi Barang Jadi Peralatan & Mesin Rp. d Stock Barang Dagangan Rp, e Lainlain Rp. / Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah TOTAL Rp. l.9oo'ooo'm maupun tiap unit / item 05. RINCIAN KONTRUKSI BANGUNAN a Lantai C Atap b Dinding l,\\ d Kerangka Atap 06. LUAS BANGUNAN Lantai Dasar 95o n2 Lantai 1 -m2 Lantai 2 -n2 Lantai 3 dst _m2 07. POSISI BANGUNANTERHADAPAREASEKITARNYA POSISI JARAK a Sebelah Kiri Rurroh unt94 O^ b Sebelah Kanan Kuvuqh tl')arT c)m Sebelah Depan labn (ayn -@WTeagah tlt bn d Sebelah Belakang Kuuah u/atga Om 08. ALAT PEMADAMYANGTERSEDIA/TERPASANG NO NAMA ALAT JUMLAH UNIT KETERANGAN a Tabung Pemadam o Tr&qh o4u b Hydrant o Ttd.qk adn c Water Supply o Tr{q[ ado Lain-lain, 09. PERIODEPERTANGGUNGANASURANSI >+ 6 zo2L s/d q_L o5_zo5o 4 tn out 10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI a Kerusuhan, Pemogokan dan Akibat Perbuatan Jahat E yn M rronx c Gempa Bumi dan Letusan Gunung Berapi n vn M rtonr b Angin Topan, Badai, Banjir dan Kerusakan Akibat Air E vn (rtonx d Tanah Longsor E vn drronx 11, DIISI KHUSUS UNTUK PERTANGGUNGAN ATAS HILANGNYA UANG SEWA Nama Penyewa Jangka Waldu Kontrak sewa menyewa Besarnya Uang Sewa perbulan / tahun a Nomor Polis b Perusahaan Asuransi C Jangka Waktu Pertanggungan s/d th bl d Harga Pertanggungan Rp. 12. APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN t)1 a d tt 13. ALAMAT PENGIRIMAN POLIS ASURANSI Doa Kepada DEDY ISNAN HERBRIANTO b Alamat TLOGOREJO RESIDENT B-13 RT. 004 RW. 003 KEL. TLOGOREJO, '””””” DENGAN INI KAMI MENYATAKAN BAHWA : 4. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. TERLAMPIR KAMI SAMPAIKAN FOTO BAGIAN BANGUNAN : DEPAN, BELAKANG, SAMPING (BILA ADA), BAGIAN DALAM DAN OBJEK LAINNYA YANG MENJADI OBJEK PERTANGGUNGAN. 3. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : PT. ASURANSI BINAGRIA UPAKARA Mengetahui Lamongan, 30 April 2026 PT. BINASENTRA PURNA AA (ANNISA ARIFATUZ ZUHRIYAH) (DEDY ISNAN HERBRIANTO) Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi BI",
+        "n_words": 438
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 2,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Yayasan Ababil Generasi Emas/foto/foto1.png",
+        "width": 347,
+        "height": 598,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/yayasan_ababil_generasi_emas/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Yayasan Ababil Generasi Emas/foto/foto2.png",
+        "width": 347,
+        "height": 598,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/yayasan_ababil_generasi_emas/foto2.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "yayasan_ababil_generasi_emas",
+    "query": "Sebutkan bila ada penggunaan lain selain",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "315",
+        "keterangan": "Hortikultura,sayur- sayuran,kentang dan tidak ada pengeringan",
+        "score": 52.083333333333336,
+        "keyword_overlap": 0.0,
+        "rerank_score": 31.25
+      },
+      {
+        "kode": "29384",
+        "keterangan": "Liquid Nature Gas (LNG) Stations for Automobiles",
+        "score": 47.61904761904762,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.57
+      },
+      {
+        "kode": "314",
+        "keterangan": "Padi, tanpa pengerjaan termasuk padi di tempat terbuka",
+        "score": 47.05882352941177,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.24
+      },
+      {
+        "kode": "310",
+        "keterangan": "Perkebunan serat,serat campuran dan kapok yang belum terproses",
+        "score": 46.15384615384615,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.69
+      },
+      {
+        "kode": "29383",
+        "keterangan": "Petrol / Diesel Fuel Stations",
+        "score": 45.97701149425287,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.59
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "high",
+    "klausul_khusus": "1. All Other Contents (IDR 5,000,000.- per item and IDR 100,000,000.- in aggregate)\n2. Alteration Clause\n3. 4. Appraisement Clause (10% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 5% of TSI)\n5. Asbestos Exclusion Clause\n6. 7. Automatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nAutomatic Renewal Clause (as per Wording PAR) (Max 3 Months) for renewal / end date\npolicy existing\n8. Average Relief Clause (85%)\n9. Awnings, Blinds, Signs, or Other Outdoor Fittings of Every Description Clause\n10. Banker Clause\n11. 12. Brand and Label Clause (Stock Only)\nBroad and Pair Set Clause\n13. 14. Cancellation 30 Days Clause except for RSMDCC 3 days\nCapital Addition Clause (10% of TSI)\n15. Civil Authorities Clause\n16. Claim Settlement Clause (30 day's)\n17. Communicable Disease Exclusion - LMA 5393\n18. Computer Record Clause\n19. Cost of Re-erection Clause\n20. Cost of Rewriting and Claim Preparation Clause\n21. Cyber Exclusion Clause - NMA 2915\n22. Cyber Loss Limited Exclusion Clause - LMA 5410\n23. Designation Clause\n24. Dispute Clause\n25. Duties and Tax Clause (limit 0.5% of SI)\n26. Electrical Short Circuit Clause\n27. Electrical Short Circuit Clause (As per PSAKI)\n28. Electronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n29. Employee Personal Effects Clause\n30. Errors and Omissions Clause\n31. Escalation Clause (10% of TSI)\n32. Expediting Expense Clause\n33. 34. Extra Contractual Obligation Exclusion Clause\nFire Brigade Charges Clause (5% of TSI Max. IDR 100,000,000)\n35. Fire Extinguishing Cost Clause (5% of TSI Max. IDR 100,000,000)\n36. General Interest Clause\n37. 38. 39. Industries, Seepage, Pollution and Contamination Exclusion Clause - NMA 1685\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n40. Internal Removal Clause\n41. Loss Notification Clause (30 days)\n42. Loss of Damaged Good Clause (Stock Only)\n43. Minor Alteration and Repair Clause\n44. Misdescription Clause\n45. New Replacement Value Clause\n46. NOMINATED LOSS ADJUSTERS CLAUSE\n- PT. Mc Larcens Young Internasional Indonesia\n- PT. Utama Nilai Sentosa\n- PT. Royal Conocean International Adjusment\n- PT. Axis International Indonesia\n47. Notification Clause\n48. 50. Nuclear Energy Risks Excl. Clause 1994 – NMA 1975 (a)\n49. Outbuilding Clause\nPayment on Account Clause (25%)\n51. Premises Clause\n52. Property Damage Clause\n53. Prorata Return Premium Clause (subject to no claim)\n54. Public Authorities Clause\n55. Reinstatement Value Clause\n56. 57. Removal of Debris Clause (10% of CLAIM)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement (4.1B)\n58. Sanction Limitation Exclusion Clause\n59. Seepage and Pollution Risks Exclusion Clause\n60. Selling Price Clause\n61. Services Clause\n62. 63. Sprinkler Leakage Clause (if any)\nStock Declaration Clause (75%) if any\n64. Structural Alteration Clause\n65. 66. 67. 68. Temporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nTenant Improvement Clause (if any)\nTerrorism and Sabotage Exclusion Clause\nTransmission & Distribution Lines Exclusion Clause\n69. Typhoon, Storm, Flood & Water Damage Clause\n70. Vehicle Impact Clause\n71. Vehicle Load Clause\n72. Waiver Clause\n73. War and Civil War Exclusion Clause - NMA 464\n74. Workmen's Clause\n75. WPC 60 days sejak tanggal terbit Polis",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "high",
+    "risk_source": "label",
+    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
+      "Warranty Payment Clause (30 hari sejak polis diterima)",
+      "Self insured retention / co-insurance untuk peril utama"
+    ],
+    "extensions": [],
+    "exclusions": [
+      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi"
+    ],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/yayasan_ababil_generasi_emas.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

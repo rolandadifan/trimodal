@@ -110,7 +110,11 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Bangun data latih LoRA (format chat MLX).")
     ap.add_argument("--output", default="output", help="Folder output ekstraksi (default: ./output)")
     ap.add_argument("--out", default="finetune/data", help="Folder tujuan train/valid/test.jsonl")
-    ap.add_argument("--val-ratio", type=float, default=0.2, help="Porsi validasi (default 0.2 = split 80/20)")
+    ap.add_argument("--val-ratio", type=float, default=0.2, help="Porsi validasi DARI train (default 0.2)")
+    ap.add_argument("--split", nargs="?", const="__default__",
+                    help="Pakai manifest split kanonik (default output/dataset_split.json) agar "
+                         "test = data evaluasi yang sama dengan DB. Tanpa flag ini, fallback ke "
+                         "split acak lama.")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--demo", action="store_true",
                     help="UJI TOOLCHAIN: isi klausul placeholder bertanda untuk kasus tanpa label "
@@ -121,34 +125,65 @@ def main() -> None:
     out_dir = Path(args.out).expanduser().resolve()
 
     records = load_records(output_dir)
-    examples = [ex for r in records if (ex := to_chat_example(r, demo=args.demo))]
     n_label = sum(1 for r in records if ((r.get("label") or {}).get("klausul_khusus") or "").strip())
-    print(f"Record terbaca: {len(records)} | berlabel asli: {n_label} | dipakai: {len(examples)}"
-          + ("  (MODE DEMO: placeholder)" if args.demo else ""))
+
+    # ---- Tentukan split: manifest kanonik (disarankan) atau fallback acak ----
+    split_map: dict[str, str] = {}
+    if args.split:
+        mpath = (output_dir / "dataset_split.json" if args.split == "__default__"
+                 else Path(args.split).expanduser().resolve())
+        if not mpath.exists():
+            raise SystemExit(f"Manifest split tidak ditemukan: {mpath}. "
+                             "Jalankan dulu: python finetune/make_split.py")
+        manifest = json.loads(mpath.read_text(encoding="utf-8"))
+        split_map = {r["case_id"]: r["split"] for r in manifest.get("rows", [])}
+        print(f"Memakai manifest split: {mpath.name} "
+              f"(train={sum(v=='train' for v in split_map.values())}, "
+              f"test={sum(v=='test' for v in split_map.values())})")
+
+    def mk(rec):
+        return to_chat_example(rec, demo=args.demo)
+
+    if split_map:
+        # Pisahkan PERSIS sesuai peruntukan train/test di DB; valid diambil dari train.
+        train_recs = [r for r in records if split_map.get(r["case_id"]) == "train"]
+        test_recs = [r for r in records if split_map.get(r["case_id"]) == "test"]
+        train_ex = [ex for r in train_recs if (ex := mk(r))]
+        test = [ex for r in test_recs if (ex := mk(r))]
+        print(f"Record: {len(records)} | berlabel asli: {n_label} | "
+              f"train berlabel: {len(train_ex)} | test berlabel: {len(test)}"
+              + ("  (MODE DEMO)" if args.demo else ""))
+        random.seed(args.seed)
+        random.shuffle(train_ex)
+        n_val = max(1, round(len(train_ex) * args.val_ratio)) if len(train_ex) >= 5 else max(1, len(train_ex) // 5)
+        valid = train_ex[:n_val]
+        train = train_ex[n_val:]
+    else:
+        # ---- Fallback lama: split acak bila tanpa manifest ----
+        examples = [ex for r in records if (ex := mk(r))]
+        print(f"Record terbaca: {len(records)} | berlabel asli: {n_label} | dipakai: {len(examples)}"
+              + ("  (MODE DEMO: placeholder)" if args.demo else ""))
+        if not args.demo and len(examples) < 4:
+            print("\nContoh berlabel terlalu sedikit (<4). Isi dulu 'klausul_khusus' di meta.json "
+                  "(lihat finetune/prepare_labels.py), jalankan ulang ekstraksi, lalu ulangi.")
+            if not examples:
+                return
+        random.seed(args.seed)
+        random.shuffle(examples)
+        n = len(examples)
+        n_val = max(1, round(n * args.val_ratio)) if n >= 5 else max(1, n // 5)
+        valid = examples[:n_val]
+        train = examples[n_val:]
+        test = []
+        if n >= 15:
+            n_test = max(1, round(n * 0.1))
+            test = train[-n_test:]
+            train = train[:-n_test]
+
     if args.demo:
-        print("PERINGATAN: --demo memakai klausul placeholder. Ini HANYA untuk menguji "
-              "rantai MLX berjalan di Mac Anda. Ganti dengan label asli sebelum hasil dipakai.")
-
-    if not args.demo and len(examples) < 4:
-        print("\nContoh berlabel terlalu sedikit (<4). Isi dulu 'klausul_khusus' di meta.json "
-              "(lihat finetune/prepare_labels.py), jalankan ulang ekstraksi (python main.py), "
-              "lalu ulangi skrip ini.")
-        if not examples:
-            return
-
-    random.seed(args.seed)
-    random.shuffle(examples)
-
-    n = len(examples)
-    n_val = max(1, round(n * args.val_ratio)) if n >= 5 else max(1, n // 5)
-    valid = examples[:n_val]
-    train = examples[n_val:]
-    # test kecil hanya bila data memadai
-    test: list[dict] = []
-    if n >= 15:
-        n_test = max(1, round(n * 0.1))
-        test = train[-n_test:]
-        train = train[:-n_test]
+        print("PERINGATAN: --demo memakai klausul placeholder. HANYA untuk menguji rantai MLX; "
+              "ganti dengan label asli sebelum hasil dipakai.")
+    n = len(train) + len(valid) + len(test)
 
     write_jsonl(out_dir / "train.jsonl", train)
     write_jsonl(out_dir / "valid.jsonl", valid)

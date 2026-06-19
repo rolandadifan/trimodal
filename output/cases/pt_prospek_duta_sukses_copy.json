@@ -1,0 +1,192 @@
+{
+  "case_id": "pt_prospek_duta_sukses_copy",
+  "nama_objek": "PT Prospek Duta Sukses copy",
+  "status": "partial",
+  "missing": [
+    "okupasi_tak_match",
+    "label_belum_lengkap"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 2,
+        "method": "ocr",
+        "n_ocr_pages": 2
+      }
+    ],
+    "entities": {
+      "okupasi_teks": null,
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": 1454166667,
+      "catatan_surveyor": [
+        "dengan Jaminan akan 1 unit Apartmen tipe One Bedroom di Antasari Place, maka dengan ini kami menugaskan",
+        ": Penyerahan 1 Unit Apartmen tipe One Bedroom di Antasari Place"
+      ]
+    },
+    "n_chunks": 1,
+    "chunks": [
+      {
+        "chunk_id": "pt_prospek_duta_sukses_copy_chunk0",
+        "index": 0,
+        "text": "PT PROSPEK DUTA SUKSES A subsidiary of PT indonesian Paradise Property Tbk Nomor Lampiran : 0029/PDS-FATP/VIII/2023 Jakarta, 03 Agustus 2023 Kepada Yth. PT. Binasentra Purna Kantor Pusat Jl. Dr. Saharjo No. 52 Pasar Minggu - Setiabudi Jakarta Selatan 12970 Perihal Dengan Hormat Sehubungan dengan adanya Perjanjian antara PT. Prospek Duta Sukses dengan Andika Sefatia Mendrofa terkait dengan Jaminan akan 1 unit Apartmen tipe One Bedroom di Antasari Place, maka dengan ini kami menugaskan PT. Binasentra Purna untuk melaksanakan Pengurusan Pertanggungan Asuransi atas perjanjian tersebut diatas dengan informasi data sebagai berikut: 1. PIHAK PERTAMA a) b) c) d) e) ? 9) Nama Perusahaan Alamat Kantor Bidang Usaha Direktur Utama Direktur Komisaris Key Person 2. PIHAK KEDUA a) b) c) d) Nama Perusahaan NIK Tempat, Tanggal Lahir Alamat Jl. Pangeran Antasari No.45 Kel. Cilandak Barat, Kec. Cilandak Jakarta Selatan : Surat Penugasan Pengurusan Pertanggungan Asuransi : PT. Prospek Duta Sukses : Jl. Pangeran Antasari No 45, Cilandak Barat, Cilandak, Jakarta Selatan : Property (Real Estate yang dimiliki atau disewa sendiri) : A.H. Bimo Suryono : Karel Patipeilohy : Dewi Purnomo Aryanti : A.H. Bimo Suryono : Andika Sefatia Mendrofa :360323080982002 : Gunung Sitoli, 8 September 1982 Jl. Alam Asri VI 34 TH 10 RT 10 RW 15, Pondok Pinang, Kebayoran 2g Jakarta Selatan PT PROSPEK DUTA SUKSES A subsidhary af PT ndonesian Paradise Property Tbk 3. JAMINAN a) Nilai Jaminan b) Jangka Waktu c) Pekerjaan : Rp1.454.166.667,- (satu miliar empat ratus lima puluh empat juta seratus enam puluh enam ribu enam ratus enam puluh tujuh rupiah) : Agustus 2023 s/d Juni 2025 : Penyerahan 1 Unit Apartmen tipe One Bedroom di Antasari Place Demikian kami sampaikan untuk menjadi perhatian PT. Binasentra Purna dalam pelaksanaanya, atas perhatian dan kerjasamanya diucapkan terima kasih. Jl. Pangeran Antasari No.45 Kel. Cilandak Barat, Kec. Cilandak Jakarta Selatan Jakarta, 03 Agustus 2023 PT PROSPEK DUTA SUKSES JAXARTA imo Buyono.g",
+        "n_words": 311
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 3,
+    "images": [
+      {
+        "filename": "foto1.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Prospek Duta Sukses copy/foto/foto1.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_prospek_duta_sukses_copy/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Prospek Duta Sukses copy/foto/foto2.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_prospek_duta_sukses_copy/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Prospek Duta Sukses copy/foto/foto3.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_prospek_duta_sukses_copy/foto3.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "pt_prospek_duta_sukses_copy",
+    "query": "kantor pasar",
+    "kelas_konstruksi": 2,
+    "query_source": "text",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "2971",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
+        "score": 56.79012345679013,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.57
+      },
+      {
+        "kode": "2972",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
+        "score": 56.79012345679013,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.57
+      },
+      {
+        "kode": "2973",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
+        "score": 56.79012345679013,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.57
+      },
+      {
+        "kode": "2975",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
+        "score": 56.79012345679013,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.57
+      },
+      {
+        "kode": "2978",
+        "keterangan": "Independent analytical laboratories",
+        "score": 58.71559633027523,
+        "keyword_overlap": 0.333,
+        "rerank_score": 46.9
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "",
+    "klausul_khusus": "",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "classifier",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.26085466146469116,
+    "prob_medium": 0.3394087553024292,
+    "prob_high": 0.39973658323287964,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_prospek_duta_sukses_copy.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5694,
+    "damage_severity_score": 0.3997,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

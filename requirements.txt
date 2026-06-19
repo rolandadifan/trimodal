@@ -13,6 +13,18 @@ rapidfuzz>=3.0       # pencocokan fuzzy deskripsi okupasi -> kode okupasi.pdf
 #   alternatif data bahasa: unduh ind.traineddata ke folder tessdata lalu
 #   set environment variable TESSDATA_PREFIX ke folder tersebut.
 
+# Tahap EMBEDDING TEKS (IndoBERT) -- WAJIB bila menjalankan --embed-text:
+#   IndoBERT = indobenchmark/indobert-base-p1 (768-d, token CLS = representasi dokumen)
+# torch>=2.2
+# transformers>=4.40
+# Catatan: bobot model diunduh otomatis dari HuggingFace saat pertama dipakai
+#          (butuh koneksi internet sekali). Di Macbook M1/M2 device otomatis 'mps'.
+
 # Tahap LANJUTAN (embedding ViT) -- TIDAK wajib untuk ekstraksi:
 # torch>=2.2
 # timm>=1.0
+
+# Tahap FUSION + RISK CLASSIFIER (cross-attention, cross-entropy) -- WAJIB utk fusion/:
+# torch>=2.2
+#   (memakai embedding pra-hitung; jalankan embedding teks+visual lebih dulu agar
+#    fusi benar-benar tri-modal, bukan hanya fitur okupasi).

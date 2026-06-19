@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "_doc": "Aturan pemilihan klausul (rule-based) sesuai Bab III tesis: memetakan profil risiko -> komponen klausul. Semua nilai DAPAT DISESUAIKAN tim BEQA. deductible.basis: percent_tsi = persen dari Total Sum Insured; min_idr = batas bawah nominal.",
+
+  "base_clauses": [
+    "Alteration Clause",
+    "Appraisement Clause",
+    "Architects, Surveyor and Consulting Engineers Expenses Clause",
+    "Reinstatement Value Clause",
+    "Communicable Disease Exclusion (LMA 5393)",
+    "Cyber Exclusion Clause (NMA 2915)",
+    "Electronic Date Recognition Clause (EDRC)",
+    "Sanction Limitation and Exclusion Clause"
+  ],
+
+  "by_risk": {
+    "low": {
+      "deductible": { "basis": "percent_tsi", "value": 0.1, "min_idr": 10000000,
+                      "text": "10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian" },
+      "subjectivity": [],
+      "extensions": [
+        "Automatic Renewal Clause",
+        "Minor Alteration and Repair Clause"
+      ],
+      "exclusions": []
+    },
+    "medium": {
+      "deductible": { "basis": "percent_tsi", "value": 0.25, "min_idr": 25000000,
+                      "text": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar" },
+      "subjectivity": [
+        "Warranty Payment Clause (45 hari sejak polis diterima)",
+        "Survey risiko berkala didokumentasikan"
+      ],
+      "extensions": [
+        "Structural Alteration Clause"
+      ],
+      "exclusions": []
+    },
+    "high": {
+      "deductible": { "basis": "percent_tsi", "value": 0.5, "min_idr": 50000000,
+                      "text": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar" },
+      "subjectivity": [
+        "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
+        "Warranty Payment Clause (30 hari sejak polis diterima)",
+        "Self insured retention / co-insurance untuk peril utama"
+      ],
+      "extensions": [],
+      "exclusions": [
+        "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi"
+      ]
+    }
+  },
+
+  "by_okupasi_keyword": {
+    "gudang|warehouse|storage": {
+      "subjectivity": ["Pemisahan stok mudah terbakar & housekeeping rutin"],
+      "exclusions": ["Spontaneous Combustion Exclusion (kecuali diperluas khusus)"]
+    },
+    "dapur|kitchen|mbg|sppg|restaurant|rumah makan": {
+      "subjectivity": ["Pembersihan ducting & APAR dapur (kelas K) wajib"],
+      "exclusions": ["Kerusakan akibat proses memasak tanpa proteksi yang memadai"]
+    },
+    "hotel|penginapan|apartemen|apartment|kondominium": {
+      "extensions": ["Loss of Rent Clause", "Public Authorities Clause"]
+    },
+    "gas|lpg|elpiji|kimia|chemical|bahan bakar|spbu": {
+      "subjectivity": ["Izin & uji kelaikan instalasi gas/kimia terbaru"],
+      "exclusions": ["Ledakan proses (process explosion) kecuali diperluas khusus"]
+    },
+    "bank|kantor|office|finansial": {
+      "extensions": ["Bankers Clause", "All Other Contents (limit agregat)"]
+    },
+    "tower|menara|telekomunikasi|bts|data center": {
+      "subjectivity": ["Proteksi petir & grounding diperiksa berkala"]
+    }
+  },
+
+  "high_value_threshold_idr": 10000000000,
+  "high_value_clauses": [
+    "Architects, Surveyor and Consulting Engineers Expenses Clause (limit 10% TSI)",
+    "Appraisement Clause (5% TSI)"
+  ]
+}

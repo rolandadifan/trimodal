@@ -1,0 +1,196 @@
+{
+  "case_id": "yayasan_kesenian_sadewa_bali",
+  "nama_objek": "YAYASAN KESENIAN SADEWA BALI",
+  "status": "partial",
+  "missing": [
+    "foto<3",
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "Dapur MBG",
+      "jenis_konstruksi": {
+        "atap": "CATATAN",
+        "kerangka": "CATATAN"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "Catatan : (*) Jika tidak ditandatangani oleh Direksi (**) Perusahaan Non Mikro/Kecil (***) Yayasan",
+        "Catatan :",
+        "(SEPERTI KEBAKARAN/PELEDAKAN DLL)",
+        "Risiko Gempa Bumi & Tsunami",
+        "Mobil Pemadam Kebakaran",
+        "Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor)"
+      ]
+    },
+    "n_chunks": 3,
+    "chunks": [
+      {
+        "chunk_id": "yayasan_kesenian_sadewa_bali_chunk0",
+        "index": 0,
+        "text": "DPP/FORM-SPPA-02 ][14/08/2023] [1] PT. BINASENTRA PURNA KONSULTAN DAN PIALANG ASURANSI NO. IZIN OJK : 514/KMK.017/1994 Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 2232 3915 (Hunting) Fax : (021) 2232 3916 Email : bsp@binasentra.co.id Website : www.binasentra.co.id DIISI OLEH PT. BINASENTRA PURNA NOMOR SPPA ______________________________ SURAT PERMINTAAN PENGCOVERAN ASURANSI PROPERTY ALL RISK (PAR) Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi PAR dengan data sebagai berikut : 01. IDENTITAS TERTANGGUNG : A. TERTANGGUNG PERORANGAN Berikan tanda x untuk kotak pilihan anda 1 Nama 2 Jenis Kelamin  Laki  Perempuan Status  Kawin  Tidak 3 Tempat Tanggal Lahir ____/____/______ Usia _____ thn 4 Nomor KTP 5 Alamat sesuai KTP 6 Alamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP ) 7 Telepon Rumah No HP 8 Pekerjaan 9 Alamat Pekerjaan 10 Telepon Kantor No.Facsimile 11 Penghasilan Rata / Tahun  < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 12 Sumber Pendanaan  Tabungan  Pinjaman  Lainnya _____________________________ 13 Rekening yg dimiliki pada Bank No.Rekening 14 NPWP 15 Kewarganegaraan  WNI  WNA, Sebutkan __________________________________________ 16 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS B. TERTANGGUNG PERUSAHAAN / YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL / PERWAKILAN NEGARA ASING Berikan tanda x untuk kotak pilihan anda 1 Nama YAYASAN KESENIAN SADEWA BALI 2 Alamat (Terkini) JL Raya Takmung, Gelgel Kec Klungkung Kab Klungkung 3 Telepon Kantor No.Facsimile 4 Bidang Usaha / Kegiatan Dapur MBG No.Izin Usaha 5 Sumber Pendanaan  Tabungan  Pinjaman  Lainnya __________________________ 6 Rekening yg dimiliki pada Bank No.Rekening 7 Tempat Tanggal Pendirian 2025 ____/____/______ 8 NPWP 06.409.439.4-903.000 Skala Usaha 9 Dokumen Foto Copy yang harus dilampirkan :  NPWP  SIUP / NIB  Surat Keterangan Domisili  Tanda Daftar Perusahaan / NIB  Akte Pendirian Perusahaan dan Perubahan  Surat Kuasa dan Spesimen tanda tangan (*)  SK Persetujuan Pendirian Perusahaan dari MenKeu Laporan Keuangan Terkini, Struktur Menejemen, Struktur Kepemilikian, Dokumen Identitas Anggota Direksi (**)  Izin Bidang Kegiatan,Deskripsi Kegiatan, Struktur Pengurus (***) Catatan : (*) Jika tidak ditandatangani oleh Direksi (**) Perusahaan Non Mikro/Kecil (***) Yayasan PEMEGANG KUASA (YANG MENANDATANGANI SPPA INI) Berikan tanda x untuk kotak pilihan anda 10 Nama I WAYAN JAYANTARA 11 Alamat (Terkini) JL SOKA NO 6 KESIMAN KERTALANGU, KESIMAN DENPASAR TIMUR Telp / HP 12 Tempat Tanggal Lahir KLUNGKUNG 12/01/1961 Usia _____ thn 13 Jabatan dalam Perusahaan 14 Nomor KTP 5171021201610001 NPWP 15 Jumlah Penghasilan/tahun  < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 16 Rekening yg dimiliki pada Bank No.Rekening 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS x DPP/FORM-SPPA-02 ][14/08/2023] [2] 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNGAN SPPG Yayasan Kesenian Sadewa Bali 03. PENGGUNAAN BANGUNAN (OKUPASI ) Dapur MBG 04. ALAMAT OBJEK PERTANGGUNGAN JL Raya Takmung,",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "yayasan_kesenian_sadewa_bali_chunk1",
+        "index": 1,
+        "text": " > 1 M 16 Rekening yg dimiliki pada Bank No.Rekening 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS x DPP/FORM-SPPA-02 ][14/08/2023] [2] 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNGAN SPPG Yayasan Kesenian Sadewa Bali 03. PENGGUNAAN BANGUNAN (OKUPASI ) Dapur MBG 04. ALAMAT OBJEK PERTANGGUNGAN JL Raya Takmung, Gelgel Kec Klungkung Kab Klungkung 05. RUANG LINGKUP BISNIS TERTANGGUNG 06. KEDUDUKAN HUKUM TERTANGGUNG DENGAN OBJEK PERTANGGUNGAN 07. PIHAK PIHAK YANG BERKEPENTINGAN TERHADAP OBJEK PERTANGGUNGAN 08. NILAI OBJEK PERTANGGUNGAN : OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN a Bangunan 735,036,400  Rincian Harga Stock Barang Dagangan : - Bahan Baku/Dasar Rp.________________ - Setengah Jadi Rp.________________ - Barang Jadi Rp.________________  Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga tiap unit / item b Perabot Rumah Tangga c Peralatan & Mesin 623,950,000 d Stock Barang e Lain-lain TOTAL 1,358,986,400 09. PERIODE ASURANSI 09/04/2026 s/d 09/04/2027 ______ th _____bl 10. URAIAN OBJEK PERTANGGUNGAN (Wajib dilampirkan dengan gambar/foto/layout/denah bangunan lengkap dengan jarak & ukurannya) a Lantai c Atap b Dinding d Kerangka Atap Catatan : 11. POSISI BANGUNAN TERHADAP AREA SEKITARNYA POSISI JARAK a Sebelah Kiri ________ m b Sebelah Kanan ________ m c Sebelah Depan ________ m d Sebelah Belakang ________ m 12. DALAM 5 TAHUN TERAKHIR PERNAHKAH OBJEK PERTANGGUNGAN MENGALAMI KERUGIAN/ KERUSAKAN KARENA SUATU PERISTIWA KECELAKAAN (SEPERTI KEBAKARAN/PELEDAKAN DLL)  YA  TIDAK Jika YA, isikan : a. Kapan b. Jumlah Rp. 13. PERLUASAN JAMINAN ASURANSI PAR YANG DIKEHENDAKI a Risiko Gempa Bumi & Tsunami  YA  TIDAK b Business Interruption (Loss Of Profit) mulai berdiri usaha  YA  TIDAK Lampirkan Laporan Keuangan 3 (tiga) tahun terakhir c Third Party Liabiliti Insurance untuk maksimum jumlahganti rugi Kerusakan Harta Benda  YA  TIDAK Luka Badan/kematian  YA  TIDAK d Lainnya …………………………………………………… x x x x x DPP/FORM-SPPA-02 ][14/08/2023] [3] 14. ALAT PEMADAM YANG TERSEDIA NO NAMA ALAT JUMLAH UNIT KETERANGAN a Sprinkler b Hydrant c Tabung Pemadam d Water Supply e Mobil Pemadam Kebakaran f Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor) 15. APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN  YA  TIDAK Jika YA, Isikan data dibawah ini : a. Nama b. Jangka Waktu ____/____/______ s/d ____/____/______ c. HP Rp. 16. ALAMAT PENGIRIMAN POLIS a Kepada Telp / HP b Alamat DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ……………………………………………………………………… Mengetahui, …………...……....…, ……....……….. PT. BINASENTRA PURNA ( __________________ ) ( ____________________________ ) Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi PT BINAGRIYA UPAKARA BALI Jakarta",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "yayasan_kesenian_sadewa_bali_chunk2",
+        "index": 2,
+        "text": "PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ……………………………………………………………………… Mengetahui, …………...……....…, ……....……….. PT. BINASENTRA PURNA ( __________________ ) ( ____________________________ ) Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi PT BINAGRIYA UPAKARA BALI Jakarta 15 April 2026 x",
+        "n_words": 68
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 1,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/YAYASAN KESENIAN SADEWA BALI/foto/foto1.png",
+        "width": 442,
+        "height": 419,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/yayasan_kesenian_sadewa_bali/foto1.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "yayasan_kesenian_sadewa_bali",
+    "query": "Dapur MBG",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "264",
+        "keterangan": "(anyaman bambu)",
+        "score": 36.36363636363637,
+        "keyword_overlap": 0.0,
+        "rerank_score": 21.82
+      },
+      {
+        "kode": "2741",
+        "keterangan": "Edible fats producers",
+        "score": 35.71428571428571,
+        "keyword_overlap": 0.0,
+        "rerank_score": 21.43
+      },
+      {
+        "kode": "312",
+        "keterangan": "Damar dan terpentin",
+        "score": 33.33333333333333,
+        "keyword_overlap": 0.0,
+        "rerank_score": 20.0
+      },
+      {
+        "kode": "3082",
+        "keterangan": "Rumah Asap",
+        "score": 31.578947368421055,
+        "keyword_overlap": 0.0,
+        "rerank_score": 18.95
+      },
+      {
+        "kode": "2752",
+        "keterangan": "Powder milk",
+        "score": 29.411764705882348,
+        "keyword_overlap": 0.0,
+        "rerank_score": 17.65
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "high",
+    "klausul_khusus": "1. All Other Contents (IDR 5,000,000.- per item and IDR 100,000,000.- in aggregate)\n2. Alteration Clause\n3. 4. Appraisement Clause (10% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 5% of TSI)\n5. Asbestos Exclusion Clause\n6. 7. Automatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nAutomatic Renewal Clause (as per Wording PAR) (Max 3 Months) for renewal / end date\npolicy existing\n8. Average Relief Clause (85%)\n9. Awnings, Blinds, Signs, or Other Outdoor Fittings of Every Description Clause\n10. Banker Clause\n11. 12. Brand and Label Clause (Stock Only)\nBroad and Pair Set Clause\n13. 14. Cancellation 30 Days Clause except for RSMDCC 3 days\nCapital Addition Clause (10% of TSI)\n15. Civil Authorities Clause\n16. Claim Settlement Clause (30 day's)\n17. Communicable Disease Exclusion - LMA 5393\n18. Computer Record Clause\n19. Cost of Re-erection Clause\n20. Cost of Rewriting and Claim Preparation Clause\n21. Cyber Exclusion Clause - NMA 2915\n22. Cyber Loss Limited Exclusion Clause - LMA 5410\n23. Designation Clause\n24. Dispute Clause\n25. Duties and Tax Clause (limit 0.5% of SI)\n26. Electrical Short Circuit Clause\n27. Electrical Short Circuit Clause (As per PSAKI)\n28. Electronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n29. Employee Personal Effects Clause\n30. Errors and Omissions Clause\n31. Escalation Clause (10% of TSI)\n32. Expediting Expense Clause\n33. 34. Extra Contractual Obligation Exclusion Clause\nFire Brigade Charges Clause (5% of TSI Max. IDR 100,000,000)\n35. Fire Extinguishing Cost Clause (5% of TSI Max. IDR 100,000,000)\n36. General Interest Clause\n37. 38. 39. Industries, Seepage, Pollution and Contamination Exclusion Clause - NMA 1685\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n40. Internal Removal Clause\n41. Loss Notification Clause (30 days)\n42. Loss of Damaged Good Clause (Stock Only)\n43. Minor Alteration and Repair Clause\n44. Misdescription Clause\n45. New Replacement Value Clause\n46. NOMINATED LOSS ADJUSTERS CLAUSE\n- PT. Mc Larcens Young Internasional Indonesia\n- PT. Utama Nilai Sentosa\n- PT. Royal Conocean International Adjusment\n- PT. Axis International Indonesia\n47. Notification Clause\n48. 50. Nuclear Energy Risks Excl. Clause 1994 – NMA 1975 (a)\n49. Outbuilding Clause\nPayment on Account Clause (25%)\n51. Premises Clause\n52. Property Damage Clause\n53. Prorata Return Premium Clause (subject to no claim)\n54. Public Authorities Clause\n55. Reinstatement Value Clause\n56. 57. Removal of Debris Clause (10% of CLAIM)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement (4.1B)\n58. Sanction Limitation Exclusion Clause\n59. Seepage and Pollution Risks Exclusion Clause\n60. Selling Price Clause\n61. Services Clause\n62. 63. Sprinkler Leakage Clause (if any)\nStock Declaration Clause (75%) if any\n64. Structural Alteration Clause\n65. 66. 67. 68. Temporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nTenant Improvement Clause (if any)\nTerrorism and Sabotage Exclusion Clause\nTransmission & Distribution Lines Exclusion Clause\n69. Typhoon, Storm, Flood & Water Damage Clause\n70. Vehicle Impact Clause\n71. Vehicle Load Clause\n72. Waiver Clause\n73. War and Civil War Exclusion Clause - NMA 464\n74. Workmen's Clause\n75. WPC 60 days sejak tanggal terbit Polis",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "high",
+    "risk_source": "label",
+    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
+      "Warranty Payment Clause (30 hari sejak polis diterima)",
+      "Self insured retention / co-insurance untuk peril utama",
+      "Pembersihan ducting & APAR dapur (kelas K) wajib"
+    ],
+    "extensions": [],
+    "exclusions": [
+      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi",
+      "Kerusakan akibat proses memasak tanpa proteksi yang memadai"
+    ],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [
+      "dapur|kitchen|mbg|sppg|restaurant|rumah makan"
+    ],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n  - Pembersihan ducting & APAR dapur (kelas K) wajib\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n  - Kerusakan akibat proses memasak tanpa proteksi yang memadai\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/yayasan_kesenian_sadewa_bali.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

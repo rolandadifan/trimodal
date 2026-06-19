@@ -1,0 +1,249 @@
+{
+  "case_id": "bhaskara_alfanoya",
+  "nama_objek": "Bhaskara Alfanoya",
+  "status": "partial",
+  "missing": [
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "Sebutkan bila ada penggunaan lain selain",
+      "jenis_konstruksi": {
+        "lantai": "GRANIT",
+        "dinding": "BATU BATA KOMBINASI",
+        "atap": "GENTENG BETON",
+        "kerangka": "ALUMUNIUM"
+      },
+      "kelas_konstruksi": 1,
+      "nilai_pertanggungan": 300000000,
+      "catatan_surveyor": [
+        "SURAT PERMINTAAN PENUTUPAN ASURANSI KEBAKARAN INDONESIA",
+        "Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran",
+        "Catatan : (*) Jika tidak ditandatangani oleh Direksi",
+        "PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI",
+        "Catatan :"
+      ]
+    },
+    "n_chunks": 3,
+    "chunks": [
+      {
+        "chunk_id": "bhaskara_alfanoya_chunk0",
+        "index": 0,
+        "text": "[1] PT. BINASENTRA PURNA KONSULTAN DAN PIALANG ASURANSI NO. IZIN OJK : 514/KMK.017/1994 Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 2232 3915 (Hunting) Fax : (021) 2232 3916 Email : bsp@binasentra.co.id Website : www.binasentra.co.id DIISI OLEH PT. BINASENTRA PURNA NOMOR SPPA ______________________________ SURAT PERMINTAAN PENUTUPAN ASURANSI KEBAKARAN INDONESIA Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran dengan data sebagai berikut : 01. IDENTITAS TERTANGGUNG : A. TERTANGGUNG PERORANGAN Berikan tanda x untuk kotak pilihan anda 1 Nama Bhaskara Alfanova 2 Jenis Kelamin  Laki  Perempuan Status  Kawin  Tidak 3 Tempat Tanggal Lahir Jakarta 13/11/1987 Usia 37 thn 4 Nomor KTP 3674041311870004 5 Alamat sesuai KTP Villa Bintaro Indah C 20/11, Jombang Ciputat Tangerang Selatan 6 Alamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP ) Serpong Green Park C12, Serua Ciputat Tangerang Selatan 7 Telepon Rumah - No HP 081932205622 8 Pekerjaan Karyawan Swasta 9 Alamat Pekerjaan 10 Telepon Kantor No.Facsimile 11 Penghasilan Rata / Tahun  < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 12 Sumber Pendanaan  Tabungan  Pinjaman  Lainnya _____________________________ 13 Rekening yg dimiliki pada Bank Mandiri No.Rekening 1640001284944 14 NPWP 15 Kewarganegaraan  WNI  WNA, Sebutkan __________________________________________ 16 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS B. TERTANGGUNG PERUSAHAAN / YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL / PERWAKILAN NEGARA ASING Berikan tanda x untuk kotak pilihan anda 1 Nama 2 Alamat (Terkini) 3 Telepon Kantor No.Facsimile 4 Bidang Usaha / Kegiatan No.Izin Usaha 5 Sumber Pendanaan  Tabungan  Pinjaman  Lainnya __________________________ 6 Rekening yg dimiliki pada Bank No.Rekening 7 Tempat Tanggal Pendirian ____/____/______ 8 NPWP Skala Usaha 9 Dokumen Foto Copy yang harus dilampirkan :  NPWP  SIUP / NIB  Surat Keterangan Domisili  Tanda Daftar Perusahaan / NIB  Akte Pendirian Perusahaan dan Perubahan  Surat Kuasa dan Spesimen tanda tangan (*)  SK Persetujuan Pendirian Perusahaan dari MenKeu Laporan Keuangan Terkini, Struktur Menejemen, Struktur Kepemilikian, Dokumen Identitas Anggota Direksi (**)  Izin Bidang Kegiatan,Deskripsi Kegiatan, Struktur Pengurus (***) Catatan : (*) Jika tidak ditandatangani oleh Direksi (**) Perusahaan Non Mikro/Kecil (***) Yayasan PEMEGANG KUASA (YANG MENANDATANGANI SPPA INI) Berikan tanda x untuk kotak pilihan anda 10 Nama 11 Alamat (Terkini) Telp / HP 12 Tempat Tanggal Lahir ____/____/______ Usia _____ thn 13 Jabatan dalam Perusahaan 14 Nomor KTP NPWP 15 Jumlah Penghasilan/tahun  < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 16 Rekening yg dimiliki pada Bank No.Rekening 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS [2] 02. ALAMAT OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNAN (Bangunan Atau Gedung + Perabot / Peralatan / Mesin / Stock Barang Dagangan Dll) Serpong Green Park C12, Serua Ciputat Tangerang Selatan 03. PENGGUNAAN BANGUNAN (OKUPASI) Sebutkan bila ada",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "bhaskara_alfanoya_chunk1",
+        "index": 1,
+        "text": "dimiliki pada Bank No.Rekening 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS [2] 02. ALAMAT OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNAN (Bangunan Atau Gedung + Perabot / Peralatan / Mesin / Stock Barang Dagangan Dll) Serpong Green Park C12, Serua Ciputat Tangerang Selatan 03. PENGGUNAAN BANGUNAN (OKUPASI) Sebutkan bila ada penggunaan lain selain penggunaan / okupasi utama Rumah Tinggal ____________m2 04. NILAI OBJEK PERTANGGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN a Bangunan Rp. 250.000.000  Rincian Stock Barang Dagangan : - Bahan Baku/Dasar Rp.________________ - Setengah Jadi Rp.________________ - Barang Jadi Rp.________________ Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga tiap unit / item b Perabot Rumah Tanggal Rp. 50.000.000 c Peralatan & Mesin Rp. d Stock Barang Dagangan Rp. e Lain-lain Rp. TOTAL Rp. 300.000.000 05. RINCIAN KONTRUKSI BANGUNAN a Lantai Granit c Atap Genteng Beton b Dinding Batu Bata kombinasi Hable d Kerangka Atap Alumunium 06. LUAS BANGUNAN Lantai Dasar 90 m2 Lantai 1 70 m2 Lantai 2 ______m2 Lantai 3 dst ______m2 07. POSISI BANGUNAN TERHADAP AREA SEKITARNYA POSISI JARAK a Sebelah Kiri Rumah (cluster) 1 m b Sebelah Kanan Rumah (cluster) 1 m c Sebelah Depan Rumah (cluster) 8 m d Sebelah Belakang Rumah (cluster) 1 m 08. ALAT PEMADAM YANG TERSEDIA / TERPASANG NO NAMA ALAT JUMLAH UNIT KETERANGAN a Tabung Pemadam b Hydrant c Water Supply d Lain-lain, ___________________________ 09. PERIODE PERTANGGUNGAN ASURANSI ____/____/______ s/d ____/____/______ 1 th 0 bl 10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI a Kerusuhan, Pemogokan dan Akibat Perbuatan Jahat  YA  TIDAK c Gempa Bumi dan Letusan Gunung Berapi  YA  TIDAK b Angin Topan, Badai, Banjir dan Kerusakan Akibat Air  YA  TIDAK d Tanah Longsor  YA  TIDAK 11. DIISI KHUSUS UNTUK PERTANGGUNGAN ATAS HILANGNYA UANG SEWA Nama Penyewa Jangka Waktu Kontrak sewa menyewa Besarnya Uang Sewa perbulan / tahun 12. APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN a Nomor Polis b Perusahaan Asuransi c Jangka Waktu Pertanggungan ____/____/______ s/d ____/____/______ ______ th ____bl d Harga Pertanggungan Rp. 24 09 2024 24 09 2025 [3] DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi 13. ALAMAT PENGIRIMAN POLIS ASURANSI a Kepada b Alamat DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. TERLAMPIR KAMI SAMPAIKAN FOTO BAGIAN BANGUNAN : DEPAN, BELAKANG, SAMPING (BILA ADA), BAGIAN DALAM DAN OBJEK LAINNYA YANG MENJADI OBJEK PERTANGGUNGAN. 3. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ……………………………………………………………………… Mengetahui ………………....…, ………........…….. PT. BINASENTRA PURNA (.........................................) ( ..................................... ) Tanda Tangan / Nama Tertanggung PT. ASURANSI BINAGRIYA UPAKARA Reza Erlangga P. Bhaskara",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "bhaskara_alfanoya_chunk2",
+        "index": 2,
+        "text": "MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ……………………………………………………………………… Mengetahui ………………....…, ………........…….. PT. BINASENTRA PURNA (.........................................) ( ..................................... ) Tanda Tangan / Nama Tertanggung PT. ASURANSI BINAGRIYA UPAKARA Reza Erlangga P. Bhaskara Alfanova JAKARTA 23 Oktober 2024",
+        "n_words": 69
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 7,
+    "images": [
+      {
+        "filename": "foto1.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Bhaskara Alfanoya/foto/foto1.jpeg",
+        "width": 899,
+        "height": 1599,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bhaskara_alfanoya/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Bhaskara Alfanoya/foto/foto2.jpeg",
+        "width": 1599,
+        "height": 899,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bhaskara_alfanoya/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Bhaskara Alfanoya/foto/foto3.jpeg",
+        "width": 1599,
+        "height": 899,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bhaskara_alfanoya/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Bhaskara Alfanoya/foto/foto4.jpeg",
+        "width": 1599,
+        "height": 899,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bhaskara_alfanoya/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Bhaskara Alfanoya/foto/foto5.jpeg",
+        "width": 1599,
+        "height": 899,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bhaskara_alfanoya/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Bhaskara Alfanoya/foto/foto6.jpeg",
+        "width": 1599,
+        "height": 899,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bhaskara_alfanoya/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto8.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Bhaskara Alfanoya/foto/foto8.jpeg",
+        "width": 899,
+        "height": 1599,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bhaskara_alfanoya/foto7.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "bhaskara_alfanoya",
+    "query": "Sebutkan bila ada penggunaan lain selain",
+    "kelas_konstruksi": 1,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "315",
+        "keterangan": "Hortikultura,sayur- sayuran,kentang dan tidak ada pengeringan",
+        "score": 52.083333333333336,
+        "keyword_overlap": 0.0,
+        "rerank_score": 31.25
+      },
+      {
+        "kode": "29384",
+        "keterangan": "Liquid Nature Gas (LNG) Stations for Automobiles",
+        "score": 47.61904761904762,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.57
+      },
+      {
+        "kode": "314",
+        "keterangan": "Padi, tanpa pengerjaan termasuk padi di tempat terbuka",
+        "score": 47.05882352941177,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.24
+      },
+      {
+        "kode": "310",
+        "keterangan": "Perkebunan serat,serat campuran dan kapok yang belum terproses",
+        "score": 46.15384615384615,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.69
+      },
+      {
+        "kode": "29383",
+        "keterangan": "Petrol / Diesel Fuel Stations",
+        "score": 45.97701149425287,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.59
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "low",
+    "klausul_khusus": "1. Automatic Renewal Clause\n2. Communicable Disease Endorsement - LMA 5393\n3. Cyber Exclusion Clause - NMA 2915\n4. Electronic Date Recognition Clause (EDRC) \"A\" ; NMA 2008 11/12/1997\n5. Fire Brigades Clause (5% of TSI or IDR. 50,000,000.00 Whichever is lesser)\n6. Fire Extinguishing Clause (5% of TSI or IDR 50,000,000.00 Whichever is lesser)\n7. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n8. Loss Notification Clause (30 days)\n9. Nuclear Energy Risk Exclusion Clause 1994 – NMA 1975 (a)\n10. Outbuildings Clause\n11. POLIS STANDAR ASURANSI KEBAKARAN INDONESIA (PSAKI)\n12. Reinstatement Value Clause\n13. Removal of Debris Clause (10% of CLAIM)\n14. Subject to :\na. No cover given and no known or reported losses up to actual binding date\nb. Risk location is not located at flood prone area\nc. Dapat dilalui pemadam kebakaran\nd. Not a silent risk\ne. Not a public warehouse\nf. Not a pasar risk\n15. Transmission and Distribution Lines Exclusion Clause\n16. War and Civil War Exclusion Clause - NMA 464\n17. WPC 60 days sejak tanggal terbit Polis",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "low",
+    "risk_source": "label",
+    "deductible": "10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian",
+    "subjectivity": [],
+    "extensions": [
+      "Automatic Renewal Clause",
+      "Minor Alteration and Repair Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian\n\nPerluasan jaminan:\n  - Automatic Renewal Clause\n  - Minor Alteration and Repair Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "low",
+    "prob_low": 0.48561736941337585,
+    "prob_medium": 0.34539538621902466,
+    "prob_high": 0.1689871847629547,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/bhaskara_alfanoya.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.3417,
+    "damage_severity_score": 0.169,
+    "damage_level": "minor",
+    "risk_visual": "low",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

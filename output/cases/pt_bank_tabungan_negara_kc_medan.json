@@ -1,0 +1,194 @@
+{
+  "case_id": "pt_bank_tabungan_negara_kc_medan",
+  "nama_objek": "PT Bank Tabungan Negara Kc Medan ",
+  "status": "partial",
+  "missing": [
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": null,
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": []
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "pt_bank_tabungan_negara_kc_medan_chunk0",
+        "index": 0,
+        "text": "PT. BINASENTRA PURNA rr. Dr. sahado No.52, hkada 9elatan 12970 Phone 1021)22321e15(Huitiic) rax:{021)2232re16 de.ga1 dra rj'raga:[rrini 01, IDENTITAS TERTANGGUNG : A, TERTANCGUNGPERORANOAN 3 TempatlanggalLahir 4 Nlmor KTP ebmarRumarr Pe*in ) Peoghasilan Rata /TahLn Rekenlng yg dimilk pada Bank r'liwi bLna5enrra.o $Ehlre wd bin Prtii & d (Pslang9unsan) An GNI rcMiaran rVplVp I elb Wliq - PrsspDrAl^'lSmIAS Yang bedanda laigai d bawah ln kam /saya sebaqa Tenanggung nrcigalu'€i Pernohonai Peoulupan NO[1OR SPPA !,-6brrqa, J P,r\"\",,, t-l ranr,t No Reke rg BANK BTN (C N1EDAN QO MANGADAR MARPAUNG ts ra n -ee-o. .j:\" .-!l .u n P g\\^N(AE -& E l(Zq t.'u 5t hn \\lD12-bo}ot1lt\\ t'o3 DLISLIN !Tll,1l.lRA JL (ANGKIING GANG DAI/IE NC51 TANJUNGGL]STI,SI]NGGAL,DEL SERDANG o0l1 6544 6gr ! \\i\\. tiN\\6rGA h:xll('(ts*trrd _ \\D.?g Ft t^. rc 4o'1,64L. Do; (u}s\" t , fuurruL, u(}B, No.Facsim e tl:100 Jr\". n>r001 5aa lt D>5aal- t A'lu 10 tl 12 t3 15 t6 Dokumer Eolo Copyyang hatus dilaipAar ! r'!NA sebrrra, B a ll/Nl MrP I *r, B TERTANGG I] NG PE Rl] SAHAAN / YAYASAN ] LEiIIBAGA A IAU N STAN S P EME R NTAH ] LE MBACA INTERNASIONAL ] PERWAKILAN NEGARA ASING K FtN lC Uiorri i raounsan A Pnianan 6aDn( ti3 E 3 5 0 8 Dokurnen Foto Copy yang harus di ampnian Fekening yg dimillkipada Bani Tenrlal langgalf endtrlan Tempal Tao!qal La[ir Jabatan daLam Perusahaan r Lr!.r.i (ercn-oar Ie mr SiDku SI klu Kepetnitkian Dalafier ICerlilas a fanda Dahat Pensaha / I'll8 l) Akte Pend)nar Pelsahaan dan Petu)tahal f] NPIIP ! siuP/NrE D Slral (etsaDsan O -, ,\"rrr*- p\" er'draa'arqa'\\' - 'jooo'eD\"A - ,\"pe, e,i,,&,. %z.s e .\" \"\"; is a '' E'o 'e \\\"s\" a' 0e \" ' ' 1 , \"a'd Calatan irJlaldakil:rdaLii.rai oeh!rek3 i\"l'ift:atarr[oin[,r!ilie. 1'\"]Yaiasan PErll EGANG KUASA (YANG M ENANDATANGAN SPPAINL) Ee('\"r'drdt)irlirrirr;rrrrxiraii' repiFp ,2 tl t5 r6 -:1aa Jub o, tn 1,sao,t E > 5oo J- 1^J n>1^r' No Rekening a. Brk wNt tr ffiP D NPlr/P o. eitu wle tr pusspozxruvxir,qs Rekening yg dimilikl pada Banl Dokumen Folo Copy yary haRrs dilamp ,kar' lrl D 3 !LEI]Pi E$]AIENTRAPURNA a2 ALAN1AT OBJEK YANG OITUTUP ASURANSI / 08JEK PERTANGGUNAN (sanrtuEi Alar G!d! r Fe aD.l l Fe(alai i Me5 i I Sloci PANCLONCHARTANA Jl. !-cnrLrgn Pen6ymrkrrin N0.15 Itt,. Lilu*, ii!(. Strtr(grl, (nbtri r,n Dcli Strding, strnnkri Olr.n 20t21 l0ho \\r\\ rrrRl.\\r. Rr\\(;t \\\\\\ 03 PENGGUNAAN EANGUNAN (OKUPASII SeL,L tai u : arta pergrun;aoiair se a r &n9gr !ar l otrrpssr uiarna 04 NILA OBJE( PERTANGGUNGAN OBJEK PERTANGG I]NGAN hARGA PERTANGGUNGAN b PeiabotBumah Taruq;t d SlockBaGnq oagangan irp 50't5tiruc! TOIAL tu Dr \"r Fp -Ifu\\ad!',! / rhusus unrrl sub J b, ( dipal d Uuat rncran daam ampran teGendi bar mer qena Lrmah ma!pun har9a tap unit/item b Diiding O7 POSIS] BANG UNAN IERNAOAP AREASEKITARNYA b Seberair r€na; l(drnaq Kztd-. 6n -12 m Ot T PEIlIAOAIIYANGTERSEDIA/TERPASANG c Water Srppy 10, PERLUASAN JAIIIJNAN ASU RANSI (EBAKARAN YANGOIKEHENDAK] rcnEuhan, Peinog oka n dar Akiba I Angin Topan, Badat Baiitdan DI SIhHUSUS UNTUh PENTANGGUNGAN ATAS NILANGNYA UANG SEWA Jangka Wakt\\ Xantrck sewa nenleM Besanya Uang Sewa pehuhn / tahun E yr E ro,qr",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_bank_tabungan_negara_kc_medan_chunk1",
+        "index": 1,
+        "text": "unit/item b Diiding O7 POSIS] BANG UNAN IERNAOAP AREASEKITARNYA b Seberair r€na; l(drnaq Kztd-. 6n -12 m Ot T PEIlIAOAIIYANGTERSEDIA/TERPASANG c Water Srppy 10, PERLUASAN JAIIIJNAN ASU RANSI (EBAKARAN YANGOIKEHENDAK] rcnEuhan, Peinog oka n dar Akiba I Angin Topan, Badat Baiitdan DI SIhHUSUS UNTUh PENTANGGUNGAN ATAS NILANGNYA UANG SEWA Jangka Wakt\\ Xantrck sewa nenleM Besanya Uang Sewa pehuhn / tahun E yr E ro,qr I n YA dr;; DyeEflox I ln rA E T oAK l1 ]2 APAKAN OBJEI( PERTANGGUNGAN INIJUGA DIASURANSIKAN PADAPER USAHAAN ASI]RANSILAIN b Perusalra Asu;Ni NO JUMLAH UNIT KETERANGAN P0stsl 06, LUAS BANGLJNAN Lairaioasar 180m2 09, PERIOOE PE RTANGGU NGAN AS URANSI ' t1 1o2S ,\\!e7e 3lh _b Jang(a Waktu Peilanggu rgan -/_/_ s/d _/_/_ P] 05, RINCIAN KONTRUKSI BANGUNAN -m2 13, ALAI\\4A] PENGIRII{AN POLIS ASURANSI ] IiETIRANGAN . IETERANGAN DAN PERINCIAN I]ARTA BENDA D]DALAM SURAI PERIVI NIAqN PENI]TUPAN ASURANSI INI '6V 6'. D-\\,\\ L\\' +oo.\\BEr qo.For,.a\\,+\\G_ r,J.\\DA\\{,ohti;r;\\,i 2, TERLA]!]P R (AMI SAMPAIKAN FoTo BAG A\\ BANGIJNAN oEPAN BELAhANG SAIVIPING (BILA ADA), BAG]A\\ DALAIyI DAN 0E -r dt\\,\\,'d .6\\ 'vE\\ aD oE r.. otoial\\br it\\ rAl\\ J hlM sETrliu SLIRAT PERr\\/rrNTA,aN 'ENLITLT'AN Asu BANS' rNr MENJAD DA.AR DAN BAGTAN DAarpoL s yANc DrTERBrTrvqN SENL]BUNGAN DENGAN PERIIOI]ONAN KAI,I INI 4. PERIANGGUNGAN INI HANYA AKAN BERLA(U SETELAH ADANYA PERSETUJUAN DAR] P]HAK ASURANSI 5 SAYA SETUJU PENUTUPAN iN O]LA(UT,AN OLEH PERUSAHIdN ASURANS] REKA,\\AN PTSINASENTFA PI]RNA DENGAN INI KAI{I IV]ENYATAKAN EAHWA L,len PT, B NASE +lfR4 [,]!dan, 04 D€sember 2025 DIISIOLEh PERUSAHAAN I eeunyirremi 13l t-- I",
+        "n_words": 246
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 3,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Medan /foto/foto1.png",
+        "width": 483,
+        "height": 332,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_medan/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Medan /foto/foto2.png",
+        "width": 483,
+        "height": 332,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_medan/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Medan /foto/foto3.png",
+        "width": 483,
+        "height": 332,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_medan/foto3.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "pt_bank_tabungan_negara_kc_medan",
+    "query": "PT Bank Tabungan Negara Kc Medan",
+    "kelas_konstruksi": 2,
+    "query_source": "nama_kasus",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "318",
+        "keterangan": "Gambir, barang-barang ditempat terbuka",
+        "score": 50.847457627118644,
+        "keyword_overlap": 0.0,
+        "rerank_score": 30.51
+      },
+      {
+        "kode": "3031",
+        "keterangan": "Kopi tanpa rumah pengeringan",
+        "score": 49.12280701754386,
+        "keyword_overlap": 0.0,
+        "rerank_score": 29.47
+      },
+      {
+        "kode": "310",
+        "keterangan": "Perkebunan serat,serat campuran dan kapok yang belum terproses",
+        "score": 45.0,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.0
+      },
+      {
+        "kode": "3073",
+        "keterangan": "Gedung pengeringan dengan pengering buatan",
+        "score": 44.15584415584416,
+        "keyword_overlap": 0.0,
+        "rerank_score": 26.49
+      },
+      {
+        "kode": "282",
+        "keterangan": "Nuclear power stations",
+        "score": 44.0,
+        "keyword_overlap": 0.0,
+        "rerank_score": 26.4
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "medium",
+    "klausul_khusus": "1.\nAll Other Contents (Limit IDR 100,000,000 in aggregate)\n\n2.\nAlteration Clause\n\n3.\nAppraisement Clause (5% of TSI)\n\n4.\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n\n5.\nAsbestos Exclusion Clause\n\n6.\nAutomatic Reinstatement of Sum Insured Clause (Subject to additional premium)\n\n7.\nAutomatic Renewal Clause\n\n8.\nAverage Relief Clause (85%)\n\n9.\nAwnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR. 25,000,000 any one occurrence)\n\n10.\nBankers Clause PT. Bank Tabungan Negara (Persero),Tbk\n\n11.\nBrand and Label Clause (Stock Only)\n\n12.\nBroad and Pair Set Clause\n\n13.\nBursting / Overflowing of Water Tanks Endorsement\n\n14.\nCancellation 30 Days Clause\n\n15.\nCapital Addition Clause (10% of TSI)\n\n16.\nCivil Authorities Clause\n\n17.\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\n\n18.\nCommunicable Disease Endorsement – LMA 5393\n\n19.\nComputer Records Clause (Limit IDR 50,000,000)\n\n20.\nContract Price Clause\n\n21.\nCost of Re-erection Clause\n\n22.\nCost of Re-Writing Records and Claim Preparation Clause\n\n23.\nCyber Loss Limited Exclusion Clause - LMA 5410\n\n24.\nCyber Risk Exclusion Clause - NMA 2915\n\n25.\nDesignation of Property Clause\n\n26.\nDISPUTE CLAUSE (AAUI NO.16/AAUI/2012)\n\n27.\nDuties and Tax Clause (limit 0.5% of SI)\n\n28.\nEarthquake Exclusion Clause\n\n29.\nElectrical Installation Clause\n\n30.\nElectrical Short Circuit Clause (As per PSAKI)\n\n31.\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n\n32.\nEmployee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n\n33.\nError and Omission Clause\n\n34.\nEscalation Clause (10% of TSI)\n\n35.\nExpediting Expenses Clause (25% of Claim)\n\n36.\nExtra Contractual Obligation Exclusion Endorsement\n\n37.\nFire Brigade Charge Clause (Max 5% of TSI)\n\n38.\nFire Extinguishing Cost Clause (Max 5% of TSI)\n\n39.\nGeneral Interest Clause\n\n40.\nImpact by Own Vehicle Clause\n\n41.\nIndustries, Seepage, Pollution & Contamination Exclusion Clause - NMA 1685\n\n42.\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\n\n43.\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electromagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n\n44.\nInternal Removal Clause\n\n45.\nLeased Property Clause (if any)\n\n46.\nLoss Notification Clause (90 days)\n\n47.\nLoss of Damaged Good Clause (Stock Only)\n\n48.\nMinor Alterations and Repairs Clause\n\n49.\nMisdescription Clause\n\n50.\nNew Replacement Value Clause\n\n51.\nNOMINATED LOSS ADJUSTERS CLAUSE - PT. Mc Larcens Young Internasional Indonesia - PT. Utama Nilai Sentosa - PT. Royal Conocean International Adjusment - PT. Axis International Indonesia\n\n52.\nNotification Clause\n\n53.\nNuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n\n54.\nOutbuildings Clause\n\n55.\nPayment on Account Clause (25%)\n\n56.\nPremises Clause\n\n57.\nProperty Damage Clause\n\n58.\nProrate Refund Premium Clause (STNC)\n\n59.\nPublic Authorities Clause\n\n60.\nReinstatement Value Clause\n\n61.\nRemoval of Debris Clause (10% of CLAIM)\n\n62.\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\n\n63.\nSanction Limitation Exclusion Clause\n\n64.\nSeepage and Pollution Risks\n\n65.\nSelling Price Clause\n\n66.\nServices Clause\n\n67.\nSpecial Electrical Short Circuit Clause\n\n68.\nSprinkler Leakage Clause (if any)\n\n69.\nStock Declaration Clause (75%) if any\n\n70.\nStructural Alteration Clause\n\n71.\nTemporary Removal Clause (Subject to : 1st class construction , not flood prone area)\n\n72.\nTerrorism and Sabotage Exclusion Clause\n\n73.\nTIME ADJUSTMENT CLAUSE (72 HOURS)\n\n74.\nTransmission and Distribution Lines Exclusion Clause\n\n75.\nTyphoon, Storm, Flood and Water Damage Endorsement (TSFWD 4.3A)\n\n76.\nVehicle Impact Clause\n\n77.\nVehicle Load Clause\n\n78.\nWaiver Clause\n\n79.\nWar and Civil War Exclusion Clause – NMA 464\n\n80.\nWarranty Payment Clause (60 days) sejak tanggal terbit polis\n\n81.\nWorkmen's Clause",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_bank_tabungan_negara_kc_medan.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

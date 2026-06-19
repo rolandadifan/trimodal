@@ -1,0 +1,186 @@
+{
+  "case_id": "rumah_dinas_rohendy",
+  "nama_objek": "Rumah Dinas Rohendy",
+  "status": "partial",
+  "missing": [
+    "foto<3",
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "ocr",
+        "n_ocr_pages": 3
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "PerbanYan",
+      "jenis_konstruksi": {
+        "lantai": "B DINDING",
+        "dinding": "CATATAN",
+        "atap": "KERANGKA ATAP"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "Catatan : (“) Jika tidak ditandatangani oleh Direksi — (\") Perusahaan Non Mikro/Kecil (\"\") Yayasan",
+        "Catatan :",
+        "(SEPERTI KEBAKARAN/PELEDAKAN DLL)",
+        "a Risiko Gempa Bumi & Tsunami",
+        "b Hydrant",
+        "e Mobil Pemadam Kebakaran 0",
+        "f Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor)",
+        "a Nomor Polis Catatan :"
+      ]
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "rumah_dinas_rohendy_chunk0",
+        "index": 0,
+        "text": "PT. BINASENTRA PURNA INSURANCE BROKER NG ASURANSI kaga akta ti yan ip DIISI OLEH PT, BINASENTRA PURNA INSURANCE BROKER Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 2232 3915 (Hunting) Fax : (021) 2232 3916 NOMOR SPPA Email : bsp@binasentra.co.id Website : www.binasentra.co.id Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi PAR dengan data sebagai berikut : 01. IDENTITAS TERTANGGUNG : A. TERTANGGUNG PERORANGAN Berikan tanda x untuk kotak pilihan anda 1 Nama 2 Jenis Kelamin Oi Laki LI Perempuan Status CI Kawin L) Tidak 3 Tempat Tanggal Lahir 1 Usia ttm 4 Nomor KTP 5 Alamat sesuai KTP 6 Alamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP) 7 Telepon Rumah No HP 8 Pekerjaan 9 Alamat Pekerjaan 10 Telepon Kantor No.Facsimile 11 Penghasilan Rata / Tahun Mx 100 Juta 2100 yt-500Ut K2 500 Jt-1M O21M 12 Sumber Pendanaan O'Tabungan DI Pinjaman Li Lainnya 13 Rekening yg dimiliki pada Bank No.Rekening 14 NPWP 15 Kewarganegaraan O wu LI WWA, Sebutkan 16 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI: OI KTP DI NPWP b. Bila WNA: LI Passpor/KIMS/KITAS B. TERTANGGUNG PERUSAHAAN / YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL / PERWAKILAN NEGARA ASING Berikan tanda x untuk kotak pilihan anda 1 Nama PT Ban Syanah Nastonal 2 Alamat (Terkini) 1. Raya Pasar Minggu No. UM 16 Box 6 & H, Tancoran, Vota Javarta Selakan 14780 3 Telepon Kantor OM 199 2662 No.Facsimile 4 Bidang Usaha / Kegiatan PerbanYan No.Izin Usaha 5 Sumber Pendanaan LD Tabungan Li Pinjaman Di Lainnya 6 Rekening yg dimiliki pada Bank —— No.Rekening 7 Tempat Tanggal Pendirian —— 8 NPWP skala Usaha — 9 Dokumen Foto Copy yang harus dilampirkan : U Npwp CJ Tanda Daftar Perusahaan / NIB LX Laporan Keuangan Terkini, Struktur Menejemen, DI SIUP/NIB DI Akte Pendirian Perusahaan dan Perubahan Struktur Kepemilikian, Dokumen Identitas UI Surat Keterangan — II Surat Kuasa dan Spesimen tanda tangan () Anggota Direksi (\"') Domisili UI SK Persetujuan Pendirian Perusahaan dari 1D Izin Bidang Kegiatan,Deskripsi Kegiatan, Struktur MenKeu Pengunis (\"\") Catatan : (“) Jika tidak ditandatangani oleh Direksi — (\") Perusahaan Non Mikro/Kecil (\"\") Yayasan PEMEGANG KUASA (YANG MENANDATANGANI SPPA INI) N Berikan tanda x untuk kotak pilihan anda 10 Nama Rohenay 11 Alamat (Term) Nia NOW OX O01/ Wo Ke Gorora Depot gaktibaya SUkwaonya — TepiHP 12 Tempat Tanggal Lahir Jakarta, 12811071978 Usia AI ttm 13 Jabatan dalam Perusahaan Depuky Branch Manager Supporting — 14 Nomor KTP 22760S1NO18 0010 NPWP 15 Jumlah Penghasilan/tahun Ox 100 Jua Td» 100 vt- 50046 M2 500 Je-1M O21M 16 Rekening yg dimiliki pada Bank No.Rekening Dokumen Foto Copy yang harus dilampirkan a. Bila WNI: LIKTP CINPWP b. Bila WNA: LJ Passpor/KIMS/KITAS DPP/FORM-SPPA-02 J/14/08/2023) 1) 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNGAN Rumah peruntukan Sewa Dinas 03. PENGGUNAAN BANGUNAN (OKUPASI ) Rumah dinas 04, ALAMAT OBJEK PERTANGGUNGAN 05. RUANG LINGKUP BISNIS TERTANGGUNG 06. KEDUDUKAN HUKUM TERTANGGUNG DENGAN OBJEK PERTANGGUNGAN 07. PIHAK PIHAK YANG BERKEPENTINGAN TERHADAP OBJEK PERTANGGUNGAN 08. NILAI OBJEK PERTANGGUNGAN : OBJEK PERTANGGUNGAN Bangunan Perabot Rumah Tangga Peralatan & Mesin",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "rumah_dinas_rohendy_chunk1",
+        "index": 1,
+        "text": "WNA: LJ Passpor/KIMS/KITAS DPP/FORM-SPPA-02 J/14/08/2023) 1) 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNGAN Rumah peruntukan Sewa Dinas 03. PENGGUNAAN BANGUNAN (OKUPASI ) Rumah dinas 04, ALAMAT OBJEK PERTANGGUNGAN 05. RUANG LINGKUP BISNIS TERTANGGUNG 06. KEDUDUKAN HUKUM TERTANGGUNG DENGAN OBJEK PERTANGGUNGAN 07. PIHAK PIHAK YANG BERKEPENTINGAN TERHADAP OBJEK PERTANGGUNGAN 08. NILAI OBJEK PERTANGGUNGAN : OBJEK PERTANGGUNGAN Bangunan Perabot Rumah Tangga Peralatan & Mesin Stock Barang HARGA PERTANGGUNGAN 109. 000.000 T t a b Cc d e Lain-ain (.- TOTAL 09. PERIODE ASURANSI CATATAN Rinclan Harga Stock Barang Dagangan : - Bahan Baku/Dasar Rp. - Setengah Jadi Rp. — - Barang Jadi Rp. . Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga tiap unit / item 10 7017 2026 gg 187017 2027 1 m0 p 10. URAIAN OBJEK PERTANGGUNGAN (Wajib dilampirkan dengan gambar/fotoNayout/denah bangunan lengkap dengan jarak & ukurannya) a Lantai b Dinding Catatan : c d Atap Kerangka Atap 11. POSISI BANGUNAN TERHADAP AREA SEKITARNYA POSISI a Sebelah Kiri b Sebelah Kanan c Sebelah Depan d Sebelah Belakang 12. DALAM 5 TAHUN TERAKHIR PERNAHKAH OBJEK PERTANGGUNGAN MENGALAMI KERUGIAN/ KERUSAKAN KARENA SUATU PERISTIWA KECELAKAAN (SEPERTI KEBAKARAN/PELEDAKAN DLL) Jika YA, isikan : a.Kapan b. Jumlah Rp. CI yA Gd ripak 13. PERLUASAN JAMINAN ASURANSI PAR YANG DIKEHENDAKI a Risiko Gempa Bumi & Tsunami (On Opa b T Business Interruption (Loss Of Profit) mulai berdiri usaha Gd ya D Toak Lampirkan Laporan Keuangan 3 (tiga) tahun terakhir c Third Party Liabiliti Kerusakan Harta Benda IE) ya LI TIDAK Insurance untuk maksimum jumlahganti rugi d J Lainnya luka Badanfkematian CX ya DI pak DPPIFORM-SPPA-02 J/14/08/2023) ie) 14. ALAT PEMADAM YANG TERSEDIA NO NAMA ALAT JUMLAH UNIT KETERANGAN a Sprinkler b Hydrant f! Tabung Pemadam c d Water Supply e Mobil Pemadam Kebakaran 0 f Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor) 15. APAKAH OBJEK PERTANGGUNGAN INI JUGA Uya Ompoak DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN 2 Jika YA, Isikan data dibawah ini : In Jangka Waktu c. HP a. Nama (Io sa 1 .Rp. 16. ALAMAT PENGIRIMAN POLIS a Kepada Ia Bank Syanoh Nasipnal KC Javarta Pasar Minggu Telp / HP le 11799 2662 b Alamat (IL Raya Pasar Minggu No. UM 16 Bov C4 H, fancoran, Kota Jovarta selatan 127896 DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI . SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA INSURANCE BROKER YAITU ? acc ppovsentapseeenatn enek Jakarta IN Janvarn 2026 Mengetahui, PT. BINASENTRA PURNA INSURANCE BROKER Rohendy Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi DPP/FORM-SPPA-02 J(14/08/20231 3)",
+        "n_words": 490
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 1,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Rumah Dinas Rohendy/foto/foto1.png",
+        "width": 351,
+        "height": 606,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/rumah_dinas_rohendy/foto1.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "rumah_dinas_rohendy",
+    "query": "PerbanYan",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "317",
+        "keterangan": "Tembakau",
+        "score": 47.05882352941177,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.24
+      },
+      {
+        "kode": "264",
+        "keterangan": "(anyaman bambu)",
+        "score": 45.45454545454545,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.27
+      },
+      {
+        "kode": "311",
+        "keterangan": "Pabrik tapioka di perkebunan",
+        "score": 41.1764705882353,
+        "keyword_overlap": 0.0,
+        "rerank_score": 24.71
+      },
+      {
+        "kode": "3032",
+        "keterangan": "Dengan rumah pengeringan",
+        "score": 38.70967741935484,
+        "keyword_overlap": 0.0,
+        "rerank_score": 23.23
+      },
+      {
+        "kode": "3031",
+        "keterangan": "Kopi tanpa rumah pengeringan",
+        "score": 37.83783783783784,
+        "keyword_overlap": 0.0,
+        "rerank_score": 22.7
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "low",
+    "klausul_khusus": "\"1. All Other Contents Clause (Max IDR 10,000,000.00 a.o.a and in aggregate)\n2. Alteration Clause\n3. Appraisement Clause (10% of TSI)\n4. Architects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n5. Asbestos Exclusion Clause\n6. 7. 9. Automatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nAutomatic Renewal Clause (as per Wording PAR)\n8. Average Relief Clause (85%)\nAwnings, Blinds, Signs, or Other Outdoor Fittings of Every Description Clause\n10. Banker Clause\n11. 12. Brand and Label Clause (Stock Only)\nBroad and Pair Set Clause\n13. Cancellation 30 Days Clause\n14. Capital Addition Clause (10% of TSI)\n15. Civil Authorities Clause\n16. Claim Settlement Clause (30 day's)\n17. Communicable Disease Exclusion - LMA 5393\n18. Computer Record Clause (10% of Claim, Max. IDR 5,000,000.00)\n19. Cost of Re-erection Clause\n20. Cost of Rewriting and Claim Preparation Clause (5% of Claim, Max. IDR 50,000,000.00)\n21. Cyber Exclusion Clause - NMA 2915\n22. Cyber Loss Limited Exclusion Clause - LMA 5410\n23. Designation Clause\n24. Dispute Clause\n25. Duties and Tax Clause (limit 0.5% of SI)\n26. Electrical Installation Clause\n27. 28. Electrical Short Circuit Clause (As per PSAKI)\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n29. Errors and Omissions Clause\n30. Expediting Expense Clause (5% of Claim)\n31. 32. 33. Extra Contractual Obligation Exclusion Clause\nFire Brigades Clause (5% of TSI or IDR. 50,000,000.00 Whichever is lesser)\nFire Extinguishing Clause (5% of TSI or IDR 50,000,000.00 Whichever is lesser)\n34. General Interest Clause\n35. 36. 37. Impact by Own Vehicle Clause\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n38. Internal Removal Clause\n39. 40. 41. 42. Loss Notification Clause (30 days)\nLoss of Damaged Good Clause (Stock Only)\nloss ratio nil in the past 5 years\nMinor Alteration and Repair Clause (2.5% of TSI or IDR. 50,000,000.00 Whichever is\nlesser)\n43. Misdescription Clause\n44. NOMINATED LOSS ADJUSTERS CLAUSE\n- PT. Mc Larcens Young Internasional Indonesia\n- PT. Utama Nilai Sentosa\n- PT. Royal Conocean International Adjusment\n- PT. Axis International Indonesia\n45. Notification Clause\n46. 48. Nuclear Energy Risks Excl. Clause 1994 – NMA 1975 (a)\n47. Outbuilding Clause\nPayment on Account Clause (25%)\n49. Premises Clause\n50. Property Damage Clause\n51. Prorata Return Premium Clause (subject to no claim)\n52. Public Authorities Clause\n53. Reinstatement Value Clause\n54. 55. Removal of Debris Clause (10% of CLAIM)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement (4.1B)\n56. Sanction Limitation Exclusion Clause\n57. Seepage and Pollution Risk – NMA 1685\n58. Seepage and Pollution Risks\n59. Selling Price Clause\n60. Services Clause\n61. 62. 63. 64. Special Electrical Short Circuit Clause (Max. IDR 50,000,000.00)\nSprinkler Leakage Clause (if any)\nSTNC up to binding date\nStock Declaration Clause (75%) if any\n65. Structural Alteration Clause\n66. 67. 68. 69. Temporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nTerrorism and Sabotage Exclusion Clause\nTime Adjustment Clause (72 hours) - for TSFWD\nTransmission & Distribution Lines Exclusion Clause\n70. Vehicle Impact Clause (5% of TSI, Max IDR 25,000,000.00)\n71. Vehicle Load Clause\n72. War and Civil War Exclusion Clause - NMA 464\n73. Workmen's Clause\n74. WPC 60 days sejak tanggal terbit Polis\"",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "low",
+    "risk_source": "label",
+    "deductible": "10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian",
+    "subjectivity": [],
+    "extensions": [
+      "Automatic Renewal Clause",
+      "Minor Alteration and Repair Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian\n\nPerluasan jaminan:\n  - Automatic Renewal Clause\n  - Minor Alteration and Repair Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/rumah_dinas_rohendy.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

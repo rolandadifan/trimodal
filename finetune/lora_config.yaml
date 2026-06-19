@@ -14,8 +14,11 @@ data: "finetune/data"            # berisi train.jsonl, valid.jsonl (opsional tes
 adapter_path: "finetune/adapters"
 fine_tune_type: lora             # lora | dora | full
 
-# --- Anggaran latih (kecil = hindari overfit) ---
-iters: 300
+# --- Anggaran latih (ANTI-OVERFIT untuk dataset kecil) ---
+# Catatan: pada run 300-iter sebelumnya, val loss terendah di ~iter 150 lalu NAIK
+# (train loss -> 0.018 = overfit). Maka iters diturunkan ke 150 dan save_every=25
+# agar checkpoint di sekitar titik optimal ikut tersimpan.
+iters: 150                       # berhenti dekat titik optimal (sebelumnya 300)
 batch_size: 1
 num_layers: 16                   # jumlah lapisan transformer teratas yang diberi LoRA
 max_seq_length: 2048
@@ -25,13 +28,13 @@ seed: 42
 
 # --- Pelaporan & evaluasi ---
 steps_per_report: 10
-steps_per_eval: 50
+steps_per_eval: 25               # pantau val loss lebih sering (sebelumnya 50)
 val_batches: -1                  # -1 = pakai seluruh valid set
-save_every: 100
+save_every: 25                   # simpan checkpoint tiap 25 iter (sebelumnya 100)
 
-# --- Parameter LoRA ---
+# --- Parameter LoRA (regularisasi dinaikkan) ---
 lora_parameters:
-  rank: 8                        # rank kecil untuk data sedikit
-  scale: 20.0
-  dropout: 0.05
+  rank: 4                        # diturunkan dari 8 -> kapasitas lebih kecil, kurang menghafal
+  scale: 16.0                    # alpha; turun mengikuti rank
+  dropout: 0.1                   # dinaikkan dari 0.05 untuk regularisasi
   # keys: ["self_attn.q_proj", "self_attn.v_proj"]   # opsional, batasi modul target

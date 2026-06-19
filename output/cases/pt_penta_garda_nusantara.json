@@ -1,0 +1,261 @@
+{
+  "case_id": "pt_penta_garda_nusantara",
+  "nama_objek": "PT Penta Garda Nusantara",
+  "status": "complete",
+  "missing": [],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "ocr",
+        "n_ocr_pages": 3
+      }
+    ],
+    "entities": {
+      "okupasi_teks": ") RUMAH TINGGAI",
+      "jenis_konstruksi": {
+        "lantai": "MARMER LOKAL C",
+        "dinding": "BATA RINGAN D KERANG",
+        "atap": "DAK BETON",
+        "kerangka": "BAJA RINGAN"
+      },
+      "kelas_konstruksi": 1,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "Catatan (\") Jika tidak ditandatangani oleh Direksi — (““) Perusahaan Non Mikro/Kecil (““) Yayasan",
+        "OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN",
+        "Catatan :",
+        "L (SEPERTI KEBAKARAN/PELEDAKAN DLL)",
+        "r a Risiko Gempa Bumi & Tsunami D va CO ipar",
+        "b Hydrant Mn",
+        "Mob Pomadan Kebakaran aa",
+        ". Nat Peringatan Dini Bahaya Kebakaran (Smoke Detektor) d N",
+        "a Nomor Polis Catatan"
+      ]
+    },
+    "n_chunks": 3,
+    "chunks": [
+      {
+        "chunk_id": "pt_penta_garda_nusantara_chunk0",
+        "index": 0,
+        "text": "PT. BINASENTRA PURNA INSURANCE BROKER KONSULTAN DAN PIALANG ASURANSI NO. IZIN OJK : SI/KMK.017/1994 Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 2232 3915 (Hunting) Fax: (021) 2232 3916 Email: bsp@binasentra.co.id Website : www.binasentra.co.id SURAT PERMINTAAN PENUTUPAN ASURANSI PROPERTY ALL RISK (PAR Yang bertanda tangan dibawah ini kami/saya sebagai DIISI OLEH PT. BINASENTRA PURNA INSURANCE BROKER NOMOR SPPA ) Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi PAR dengan data sebagai berikut 01. IDENTITAS TERTANGGUNG : A. TERTANGGUNG PERORANGAN 2 . Berikan tanda x untuk kotak pilihan anda #1 Nama — 2 Jenis Kelamin O Laki LC) Perempuan Status '” CJ Kawin CI Tidak i 3 Tempat Tanggal Lahir —— Usia — tm ! 4 NomorKkTP 5 Alamat sesuai KTP 16 Alamat Rumah (Terkini) (Diisi bila tidak sesuai KTP) : 7. Telepon Rumah No HP 8 ' Pekerjaan Alamat Pekerjaan f 10 Telepon Kantor No.Facsimile 11 Penghasilan Rata/ Tahun UI « 100 Juta 2100 tt-500J LIP 500 Jt-1M 2 1M 12 . Sumber Pendanaan Ci Tabungan DO Pinjaman Lainnya 113 Rekening yg dimiliki pada Bank No.Rekening 14 NPWP 15 Kewarganegaraan Own DO WNA, Sebutkan... Ka 16 Dokumen Foto Copy yang harus dilampirkan a. Bila wN:- OkrP DO nPwP b. Bila WNA - LI Passpor/KIMS/KITAS J PERWAKILAN NEGARA ASING . TERTANGGUNG PERUSAHAAN YAYASAN / LEMBAGA ATAU INSTA NSI PEMERINTAH / LEMBAGA INTERNASIONAL / Berikan tanda x untuk kotak pilihan anda 1 Nama PT PENTA GAROA NUSANTARA PN 12 Alamat (Terkini) KOMPLEK GRIYA SALAK ASRI BLOK H4 NO 7-9, KELURAHAN CINANGKA, KECAMATAN ! CIAMPEA, KABUPATEN BOGOR 3 Telepon Kantor No.Facsimile 4 Bidang Usaha / Kegiatan No.Izin Usaha 0220106462088 5 , Sumber Pendanaan W tabungan O Pinjaman Otainnya 6 Rekening yg dimiliki pada Bank No Rekening 7 Tempat Tanggal Pendirian ! ea aa Ha . . Npwp 76.526.074.0-403.000 skala Usaha — 9 . Dokumen Foto Copy yang harus dilampirkan ! v NPWP Tanda Daftar Perusahaan / NIB CJ Laporan Keuangan Terkini, Struktur Menejemen, Y SIUP/NIB LI Akte Pendirian Perusahaan dan Perubahan Struktur Kepemilikian, Dokumen Identitas CI Surat Keterangan CD) Surat Kuasa dan Spesimen tanda tangan (\") Anggota Direksi (\"\") Domisili (DO SK Persetujuan Pendinan Perusahaan dari UD Izin Bidang Kegiatan, Deskripsi Kegiatan, Struktur MenKeu Pengurus (”\") Catatan (\") Jika tidak ditandatangani oleh Direksi — (““) Perusahaan Non Mikro/Kecil (““) Yayasan PEMEGANG KUASA (YANG MENANDATANGANI SPA INI) 0... Berikan tanda x untuk kotak pilihan anda 10 Nama BANK BTN KCS JAKARTA PASAR MINGGU (Ibu Harsanty Purwaningtyas) 11 Alamat (Terkini) RUKO GRAND PALACE BLOK G8H, JL. RAYA PASAR MINGGU KM.16 JAKARTA SELATAN. DKI JAKARTA Telp/ HP tp Tempat Tanggal Lahir BLORA W011988 usia ttm 13 Jabatan dalam Perusahaan BRANCH MANAGER 14 Nomor KTP 3316094904850001 NPWP 145 Jumlah Penghasilan/tahun CO «100 Juta gr Jt-500Jt CI 500 Je-1M O-1M 16 Rekening yg dimiliki pada Bank - No.Rekening — 17 Dokumen Foto Copy yang harus dilampirkan Bila WNI: W KTP CI NPWP b. Bila WNA Passpor/KIMS/KITAS DPPIFORM-SPPA-02 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK RUMAH TINGGAI. PERTANGGUNGAN 03. PENGGUNAAN BANGUNAN (OKUPASI ) RUMAH TINGGAI 0 ALAMAT OBJEK PERTANGGUNGAN KOMPLEK BPPH, BLOK P3 RT 0 08, KELURAHAN PASIR” MUIYA. KECAMATAN",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_penta_garda_nusantara_chunk1",
+        "index": 1,
+        "text": "CI 500 Je-1M O-1M 16 Rekening yg dimiliki pada Bank - No.Rekening — 17 Dokumen Foto Copy yang harus dilampirkan Bila WNI: W KTP CI NPWP b. Bila WNA Passpor/KIMS/KITAS DPPIFORM-SPPA-02 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK RUMAH TINGGAI. PERTANGGUNGAN 03. PENGGUNAAN BANGUNAN (OKUPASI ) RUMAH TINGGAI 0 ALAMAT OBJEK PERTANGGUNGAN KOMPLEK BPPH, BLOK P3 RT 0 08, KELURAHAN PASIR” MUIYA. KECAMATAN BOGOR BARAT, KOTA BOGOR 05. RUANG LINGKUP BISNIS TERTANGGUNG Oitmtuker — Tekabi - 08. KEDUDUKAN HUKUM TERTANGGUNG DENGAN OBJEK” PEMILIK —.. PERTANGGUNGAN 01. PIHAK PIHAK YANG BERKEPENTINGAN TERHADAP OBJEK YANK BIN KCS JAKARTA PASAR MINGGU PERTANGGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN f a Bangunan 4499.238492- “ Rincian Harga Stock Barang Dagangan : b Perabot Rumah Tangga Bahan Baku/Dasar Rp. Cc Peralatan & Mesin Setengah Jadi Rp td Stock Barang Barang Jadi Rp. & Lain-lain “Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran ToTaL 4499238 492 tersendiri baik mengenai jumlah maupun harga tiap unit / item 09. PERIODE ASURANSI Vi SMU 9 Ti W209 8, On 10. URAIAN OBJEK PERTANGGUNGAN (Wajib dilampirkan dengan gambarifoto/layou/denah bangunan lengkap dengan jarak & ukurannya) Pa Lantai MARMER LOKAL c— Atap DAK BETON b Dinding BATA RINGAN d Kerangka Atap BAJA RINGAN (ATAP GENTENG) t Catatan : ! t ! 11. POSISI BANGUNAN TERHADAP AREA SEKITARNYA po Posisi JARAK C Sebelah Kiri RUMAH TINGGAL lb Sebelah Kanan RUMAH TINGGAL Cc Sebelah Depan JALAN LINGKUNGAN 8, Sebelah Belakang RUMAH TINGGAL 12. DALAM 5 TAHUN TERAKHIR PERNAHKAH OBJEK Jika YA, isikan PERTANGGUNGAN MENGALAMI KERUGIAN/ Oa ai Kapan KERUSAKAN KARENA SUATU PERISTIWA KECELAKAAN (5 rina b.Jumiah 7 Rp L (SEPERTI KEBAKARAN/PELEDAKAN DLL) — 13. PERLUASAN JAMINAN ASURANSI PAR YANG DIKEHENDAKI r a Risiko Gempa Bumi & Tsunami D va CO ipar b ana Interruption (Loss Of Profit) mulai berdiri DO va O npak Lampirkan Laporan Keuangan 3 (tiga) tahun terakhir c Third Party Liabilit 1 Kerusakan For Bantia Oo YA Oo TIDAK PT“ ——“—— Insurance untuk maksimum — 2 P —— —A jumlahganti rugi Luka Badan/kematan DJ ya DO rioar : 0 Oo) ! d Lainnya Hi Aa 14. ALAT PEMADAM YANG TERSEDIA \"No NAMA ALAT JUMLAH UNIT KETERANGAN 2. Sprinkler b Hydrant Mn ic Tabung Pemadam Mob Pomadan Kebakaran aa . Nat Peringatan Dini Bahaya Kebakaran (Smoke Detektor) d N 15. APAKAH OBJEK PERTANGGUNGAN INI JUGA Uya Onoar DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN Jika YA, Isikan data dibawah ini Ta Nama b Jangka Waktu 1 (sg Ka AN Le. HP Rp 16. ALAMAT PENGIRIMAN POLIS Alamat a Kepada Telp/ HP 8 b ! : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA INSURANCE BROKER YAITU Mengetahui, PT. BINASENTRA PURNA INSURANCE BROKER Harsanty Purwaningtyas Tanda Tangan / Nama Tertanggung DIISI OLEH",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_penta_garda_nusantara_chunk2",
+        "index": 2,
+        "text": "2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA INSURANCE BROKER YAITU Mengetahui, PT. BINASENTRA PURNA INSURANCE BROKER Harsanty Purwaningtyas Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis Catatan b Besarnya Premi DPPJFORM-SPPA-02 )(14/0812 8",
+        "n_words": 75
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 8,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Penta Garda Nusantara/foto/foto1.png",
+        "width": 323,
+        "height": 230,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_penta_garda_nusantara/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Penta Garda Nusantara/foto/foto2.png",
+        "width": 323,
+        "height": 230,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_penta_garda_nusantara/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Penta Garda Nusantara/foto/foto3.png",
+        "width": 323,
+        "height": 230,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_penta_garda_nusantara/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Penta Garda Nusantara/foto/foto4.png",
+        "width": 323,
+        "height": 230,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_penta_garda_nusantara/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Penta Garda Nusantara/foto/foto5.png",
+        "width": 343,
+        "height": 258,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_penta_garda_nusantara/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Penta Garda Nusantara/foto/foto6.png",
+        "width": 343,
+        "height": 258,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_penta_garda_nusantara/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto7.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Penta Garda Nusantara/foto/foto7.png",
+        "width": 317,
+        "height": 235,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_penta_garda_nusantara/foto7.npy",
+        "error": null
+      },
+      {
+        "filename": "foto8.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Penta Garda Nusantara/foto/foto8.png",
+        "width": 361,
+        "height": 272,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_penta_garda_nusantara/foto8.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "pt_penta_garda_nusantara",
+    "query": ") RUMAH TINGGAI",
+    "kelas_konstruksi": 1,
+    "query_source": "label",
+    "matched_kode": "2976",
+    "matched_keterangan": "Dwelling houses not classified as shop houses (ruko) not exceeding 3 storeys",
+    "score": 81.57894736842105,
+    "rerank_score": 83.95,
+    "tarif_bawah": 0.294,
+    "tarif_atas": 0.328,
+    "candidates": [
+      {
+        "kode": "2976",
+        "keterangan": "Dwelling houses not classified as shop houses (ruko) not exceeding 3 storeys",
+        "score": 81.57894736842105,
+        "keyword_overlap": 1.0,
+        "rerank_score": 83.95
+      },
+      {
+        "kode": "29761",
+        "keterangan": "Dwelling house for boarding house/kos- kosan",
+        "score": 81.57894736842105,
+        "keyword_overlap": 1.0,
+        "rerank_score": 83.95
+      },
+      {
+        "kode": "2977",
+        "keterangan": "Dwelling houses buildings floating on the river/sea shore (regardless of constructional class)",
+        "score": 81.57894736842105,
+        "keyword_overlap": 1.0,
+        "rerank_score": 83.95
+      },
+      {
+        "kode": "2978",
+        "keterangan": "Independent analytical laboratories",
+        "score": 56.25,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.25
+      },
+      {
+        "kode": "2812",
+        "keterangan": "PLTG",
+        "score": 53.211009174311926,
+        "keyword_overlap": 0.5,
+        "rerank_score": 49.43
+      }
+    ],
+    "matched": true
+  },
+  "label": {
+    "kelas_risiko": "low",
+    "klausul_khusus": "\"1. All Other Contents Clause (Max IDR 10,000,000.00 a.o.a and in aggregate)\n2. Alteration Clause\n3. Appraisement Clause (10% of TSI)\n4. Architects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n5. Asbestos Exclusion Clause\n6. 7. 9. Automatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nAutomatic Renewal Clause (as per Wording PAR)\n8. Average Relief Clause (85%)\nAwnings, Blinds, Signs, or Other Outdoor Fittings of Every Description Clause\n10. Banker Clause\n11. 12. Brand and Label Clause (Stock Only)\nBroad and Pair Set Clause\n13. Cancellation 30 Days Clause\n14. Capital Addition Clause (10% of TSI)\n15. Civil Authorities Clause\n16. Claim Settlement Clause (30 day's)\n17. Communicable Disease Exclusion - LMA 5393\n18. Computer Record Clause (10% of Claim, Max. IDR 5,000,000.00)\n19. Cost of Re-erection Clause\n20. Cost of Rewriting and Claim Preparation Clause (5% of Claim, Max. IDR 50,000,000.00)\n21. Cyber Exclusion Clause - NMA 2915\n22. Cyber Loss Limited Exclusion Clause - LMA 5410\n23. Designation Clause\n24. Dispute Clause\n25. Duties and Tax Clause (limit 0.5% of SI)\n26. Electrical Installation Clause\n27. 28. Electrical Short Circuit Clause (As per PSAKI)\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n29. Errors and Omissions Clause\n30. Expediting Expense Clause (5% of Claim)\n31. 32. 33. Extra Contractual Obligation Exclusion Clause\nFire Brigades Clause (5% of TSI or IDR. 50,000,000.00 Whichever is lesser)\nFire Extinguishing Clause (5% of TSI or IDR 50,000,000.00 Whichever is lesser)\n34. General Interest Clause\n35. 36. 37. Impact by Own Vehicle Clause\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n38. Internal Removal Clause\n39. 40. 41. 42. Loss Notification Clause (30 days)\nLoss of Damaged Good Clause (Stock Only)\nloss ratio nil in the past 5 years\nMinor Alteration and Repair Clause (2.5% of TSI or IDR. 50,000,000.00 Whichever is\nlesser)\n43. Misdescription Clause\n44. NOMINATED LOSS ADJUSTERS CLAUSE\n- PT. Mc Larcens Young Internasional Indonesia\n- PT. Utama Nilai Sentosa\n- PT. Royal Conocean International Adjusment\n- PT. Axis International Indonesia\n45. Notification Clause\n46. 48. Nuclear Energy Risks Excl. Clause 1994 – NMA 1975 (a)\n47. Outbuilding Clause\nPayment on Account Clause (25%)\n49. Premises Clause\n50. Property Damage Clause\n51. Prorata Return Premium Clause (subject to no claim)\n52. Public Authorities Clause\n53. Reinstatement Value Clause\n54. 55. Removal of Debris Clause (10% of CLAIM)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement (4.1B)\n56. Sanction Limitation Exclusion Clause\n57. Seepage and Pollution Risk – NMA 1685\n58. Seepage and Pollution Risks\n59. Selling Price Clause\n60. Services Clause\n61. 62. 63. 64. Special Electrical Short Circuit Clause (Max. IDR 50,000,000.00)\nSprinkler Leakage Clause (if any)\nSTNC up to binding date\nStock Declaration Clause (75%) if any\n65. Structural Alteration Clause\n66. 67. 68. 69. Temporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nTerrorism and Sabotage Exclusion Clause\nTime Adjustment Clause (72 hours) - for TSFWD\nTransmission & Distribution Lines Exclusion Clause\n70. Vehicle Impact Clause (5% of TSI, Max IDR 25,000,000.00)\n71. Vehicle Load Clause\n72. War and Civil War Exclusion Clause - NMA 464\n73. Workmen's Clause\n74. WPC 60 days sejak tanggal terbit Polis\"",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "low",
+    "risk_source": "label",
+    "deductible": "10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian",
+    "subjectivity": [],
+    "extensions": [
+      "Automatic Renewal Clause",
+      "Minor Alteration and Repair Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian\n\nPerluasan jaminan:\n  - Automatic Renewal Clause\n  - Minor Alteration and Repair Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "low",
+    "prob_low": 0.4620388448238373,
+    "prob_medium": 0.39450734853744507,
+    "prob_high": 0.14345386624336243,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_penta_garda_nusantara.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.3407,
+    "damage_severity_score": 0.1435,
+    "damage_level": "minor",
+    "risk_visual": "low",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

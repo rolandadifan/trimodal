@@ -29,6 +29,8 @@ from __future__ import annotations
 import argparse
 import sys
 from pathlib import Path
+from dotenv import load_dotenv
+load_dotenv()
 
 # --------------------------------------------------------------------------- #
 # Bootstrap: dukung DUA cara menjalankan
@@ -80,6 +82,18 @@ def build_config(args: argparse.Namespace) -> config.PipelineConfig:
         cfg.text.tessdata_prefix = args.tessdata
     if args.no_preprocess_foto:
         cfg.visual.save_preprocessed = False
+    if args.embed_text:
+        cfg.text_embedding.compute_text_embedding = True
+    if args.indobert:
+        cfg.text_embedding.model_name = args.indobert
+    if args.embed_image:
+        cfg.visual.compute_vit_embedding = True
+    if args.vit_model:
+        cfg.visual.vit_model_name = args.vit_model
+    if args.augment:
+        cfg.visual.augment = True
+    if args.to_db:
+        cfg.to_db = True
     return cfg
 
 
@@ -95,6 +109,19 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--tessdata", help="Path TESSDATA_PREFIX untuk bahasa OCR.")
     ap.add_argument("--no-preprocess-foto", action="store_true",
                     help="Lewati penyimpanan tensor 224x224 (hanya catat metadata foto).")
+    ap.add_argument("--embed-text", action="store_true",
+                    help="Hitung embedding teks IndoBERT (token CLS). Butuh torch+transformers.")
+    ap.add_argument("--indobert", help="Override nama model IndoBERT "
+                    "(default indobenchmark/indobert-base-p1).")
+    ap.add_argument("--embed-image", action="store_true",
+                    help="Hitung embedding visual ViT (token CLS) per foto + agregat kasus. "
+                         "Butuh torch+timm.")
+    ap.add_argument("--vit-model", help="Override nama model ViT (default vit_base_patch16_224).")
+    ap.add_argument("--augment", action="store_true",
+                    help="Aktifkan augmentasi/rotasi ringan pada tensor foto (untuk data latih).")
+    ap.add_argument("--to-db", action="store_true",
+                    help="Simpan tiap kasus LANGSUNG ke MySQL saat diekstrak (butuh pymysql; "
+                         "kredensial via env MYSQL_HOST/PORT/USER/PASSWORD/DB).")
     return ap.parse_args()
 
 

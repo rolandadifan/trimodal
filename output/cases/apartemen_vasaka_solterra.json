@@ -3,8 +3,7 @@
   "nama_objek": "Apartemen Vasaka Solterra",
   "status": "partial",
   "missing": [
-    "tanpa_dokumen",
-    "label_belum_lengkap"
+    "tanpa_dokumen"
   ],
   "text": {
     "n_documents": 0,
@@ -18,7 +17,17 @@
       "catatan_surveyor": []
     },
     "n_chunks": 0,
-    "chunks": []
+    "chunks": [],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "teks kosong"
+    }
   },
   "visual": {
     "n_images": 8,
@@ -29,6 +38,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto1.npy",
         "error": null
       },
@@ -38,6 +48,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto2.npy",
         "error": null
       },
@@ -47,6 +58,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto3.npy",
         "error": null
       },
@@ -56,6 +68,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto4.npy",
         "error": null
       },
@@ -65,6 +78,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto5.npy",
         "error": null
       },
@@ -74,6 +88,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto6.npy",
         "error": null
       },
@@ -83,6 +98,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto7.npy",
         "error": null
       },
@@ -92,10 +108,22 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/apartemen_vasaka_solterra/foto8.npy",
         "error": null
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
   },
   "occupancy": {
     "case_id": "apartemen_vasaka_solterra",
@@ -105,40 +133,99 @@
     "matched_kode": "2971",
     "matched_keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
     "score": 80.76923076923077,
+    "rerank_score": 83.46,
     "tarif_bawah": 0.497,
     "tarif_atas": 0.621,
     "candidates": [
       {
         "kode": "2971",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
-        "score": 80.76923076923077
+        "score": 80.76923076923077,
+        "keyword_overlap": 1.0,
+        "rerank_score": 83.46
       },
       {
         "kode": "2972",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
-        "score": 80.76923076923077
+        "score": 80.76923076923077,
+        "keyword_overlap": 1.0,
+        "rerank_score": 83.46
       },
       {
         "kode": "2973",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
-        "score": 80.76923076923077
+        "score": 80.76923076923077,
+        "keyword_overlap": 1.0,
+        "rerank_score": 83.46
       },
       {
         "kode": "2975",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
-        "score": 80.76923076923077
+        "score": 80.76923076923077,
+        "keyword_overlap": 1.0,
+        "rerank_score": 83.46
       },
       {
         "kode": "312",
         "keterangan": "Damar dan terpentin",
-        "score": 47.82608695652174
+        "score": 47.82608695652174,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.7
       }
     ],
     "matched": true
   },
   "label": {
-    "kelas_risiko": "",
-    "klausul_khusus": "",
+    "kelas_risiko": "medium",
+    "klausul_khusus": "Alteration Clause\nBankers Clause PT. Bank Tabungan Negara (Persero),Tbk \nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\nAsbestos Exclusion Clause\nBursting / Overflowing of Water Tanks Endorsement\nAppraisement Clause (5% of TSI)\nBrand and Label Clause (Stock Only)\nCommunicable Disease Endorsement – LMA 5393\nComputer Records Clause (Limit IDR 50,000,000)\nAutomatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nBroad and Pair Set Clause\nContract Price Clause\nDuties and Tax Clause (limit 0.5% of SI)\nCost of Re-erection Clause \nElectrical Installation Clause\nDISPUTE CLAUSE (AAUI NO.16/AAUI/2012) \nExpediting Expenses Clause (25% of Claim)\nFire Brigade Charge Clause (Max 5% of TSI)\nAutomatic Renewal Clause \nCapital Addition Clause (10% of TSI)\nEarthquake Exclusion Clause\nExtra Contractual Obligation Exclusion Endorsement\nAverage Relief Clause (85%)\nCivil Authorities Clause\nAll Other Contents (Limit IDR 100,000,000 in aggregate)\nEscalation Clause (10% of TSI)\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nCyber Loss Limited Exclusion Clause - LMA 5410\nNew Replacement  Value Clause\nProrate Refund Premium Clause (STNC)\nCancellation 30 Days Clause\nCost of Re-Writing Records and Claim Preparation Clause\nAwnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR. 25,000,000 any one occurrence)\nLeased Property Clause (if any)\nNuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electromagnetic Weapons Exclusion Clause 10/11/03 - CL 370\nElectrical Short Circuit Clause (As per PSAKI)\nNOMINATED LOSS ADJUSTERS CLAUSE -      PT. Mc Larcens Young Internasional Indonesia -      PT. Utama Nilai Sentosa -      PT. Royal Conocean International Adjusment -      PT. Axis International Indonesia\nFire Extinguishing Cost Clause (Max 5% of TSI)\nServices Clause\nTransmission and Distribution Lines Exclusion Clause\nLoss Notification Clause (90 days)\nCyber Risk Exclusion Clause - NMA 2915\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nEmployee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\nPublic Authorities Clause\nSpecial Electrical Short Circuit Clause\nImpact by Own Vehicle Clause\nMinor Alterations and Repairs Clause\nTyphoon, Storm, Flood and Water Damage Endorsement (TSFWD 4.3A)\nRemoval of Debris Clause (10% of CLAIM)\nStock Declaration Clause (75%) if any\nPremises Clause\nSeepage and Pollution Risks\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\nVehicle Load Clause\nGeneral Interest Clause\nLoss of Damaged Good Clause (Stock Only)\nOutbuildings Clause\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nDesignation of Property Clause\nError and Omission Clause\nPayment on Account Clause (25%)\nSanction Limitation Exclusion Clause\nTerrorism and Sabotage Exclusion Clause\nInternal Removal Clause \nNotification Clause\nReinstatement Value Clause\nSprinkler Leakage Clause (if any)\nWarranty Payment Clause (60 days) sejak tanggal terbit polis\nTemporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nVehicle Impact Clause\nWar and Civil War Exclusion Clause – NMA 464 \nIndustries, Seepage, Pollution & Contamination Exclusion Clause - NMA 1685\nStructural Alteration Clause\nWaiver Clause\nMisdescription Clause\nProperty Damage Clause\nSelling Price Clause\nTIME ADJUSTMENT CLAUSE (72 HOURS)\nWorkmen's Clause",
     "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause",
+      "Loss of Rent Clause",
+      "Public Authorities Clause",
+      "Bankers Clause",
+      "All Other Contents (limit agregat)"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [
+      "hotel|penginapan|apartemen|apartment|kondominium",
+      "bank|kantor|office|finansial"
+    ],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n  - Loss of Rent Clause\n  - Public Authorities Clause\n  - Bankers Clause\n  - All Other Contents (limit agregat)\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "medium",
+    "prob_low": 0.2780437171459198,
+    "prob_medium": 0.4278983473777771,
+    "prob_high": 0.2940579354763031,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/apartemen_vasaka_solterra.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.508,
+    "damage_severity_score": 0.2941,
+    "damage_level": "minor",
+    "risk_visual": "medium",
+    "model_version": "fusion-crossattn-v1"
   }
 }

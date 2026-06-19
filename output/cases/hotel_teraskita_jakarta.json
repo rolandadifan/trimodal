@@ -3,7 +3,7 @@
   "nama_objek": "Hotel Teraskita Jakarta",
   "status": "partial",
   "missing": [
-    "label_belum_lengkap"
+    "okupasi_tak_match"
   ],
   "text": {
     "n_documents": 1,
@@ -37,7 +37,17 @@
         "text": "Property All Risks (PAR). \"\") Apabila menggunakan metode pembayaran secara Installment, mekanisme pembayaran akan disampaikan kemudian. Apabila PT.Waskita Karya Realty menyetujui penawaran kami tersebut diatas, mohon kiranya agar melengkapi dokumen persyaratan yang diperlukan untuk proses penutupan Asuransi sebagai berikut: a. Data Appraisal Terbaru Jika Ada Perubahan Harga Pertanggungan. b. Formulir Persetujuan Penutupan Property All Risk (PAR), Machinery Breakdown (MB), Gempa Bumi (EAVET) dan Public Liability (PL) diisi dan ditandatangani (terlampir). Selanjutnya perkenankanlah kami agar dapat diberikan kesempatan untuk melakukan penjelasan atau presentasi lebih lanjut. Besar harapan kami permohonan ini kiranya mendapat tanggapan positif untuk dapat bekerjasama dengan PT. Waskita Karya Realty. Bilamana Bapak membutuhkan informasi lebih lanjut dapat menghubungi kami melalui PIC PT.Waskita Karya Realty yang ditunjuk, melalui nomor telepon sebagai berikut: 1. Toni Purnomo, No. Hp: 0857-2869-5005 2. Arinka Ratri K., No. Hp: 0851-5608-7117 Demikian kami sampaikan atas perhatian dan perkenan Bapak kami ucapkan terima kasih. 1 Hormat Kami, PT. BINASENTRA PURNA J4 Yuliati Hastiwulan Pravasta Rifsyansyah Business Technical Operations Department Head Department Head",
         "n_words": 165
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
   },
   "visual": {
     "n_images": 10,
@@ -48,6 +58,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto1.npy",
         "error": null
       },
@@ -57,6 +68,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto2.npy",
         "error": null
       },
@@ -66,6 +78,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto3.npy",
         "error": null
       },
@@ -75,6 +88,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto4.npy",
         "error": null
       },
@@ -84,6 +98,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto5.npy",
         "error": null
       },
@@ -93,6 +108,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto6.npy",
         "error": null
       },
@@ -102,6 +118,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto7.npy",
         "error": null
       },
@@ -111,6 +128,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto8.npy",
         "error": null
       },
@@ -120,6 +138,7 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto9.npy",
         "error": null
       },
@@ -129,53 +148,117 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/hotel_teraskita_jakarta/foto10.npy",
         "error": null
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
   },
   "occupancy": {
     "case_id": "hotel_teraskita_jakarta",
     "query": "gedung hotel tower",
     "kelas_konstruksi": 2,
     "query_source": "text",
-    "matched_kode": "2927",
-    "matched_keterangan": "Radio broadcasting, television broadcasting & relay stations, transmission tower including microwave transmission tower and relay tower",
-    "score": 62.244897959183675,
-    "tarif_bawah": 0.885,
-    "tarif_atas": 1.106,
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
     "candidates": [
       {
         "kode": "2927",
         "keterangan": "Radio broadcasting, television broadcasting & relay stations, transmission tower including microwave transmission tower and relay tower",
-        "score": 62.244897959183675
+        "score": 62.244897959183675,
+        "keyword_overlap": 0.3,
+        "rerank_score": 47.85
       },
       {
         "kode": "2971",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
-        "score": 53.65853658536585
+        "score": 53.65853658536585,
+        "keyword_overlap": 0.3,
+        "rerank_score": 42.7
       },
       {
         "kode": "2972",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
-        "score": 53.333333333333336
+        "score": 53.333333333333336,
+        "keyword_overlap": 0.3,
+        "rerank_score": 42.5
       },
       {
-        "kode": "2974",
-        "keterangan": "Convention halls and other multi purpose buildings (but excluding exhibition)",
-        "score": 53.179190751445084
+        "kode": "2973",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
+        "score": 52.94117647058823,
+        "keyword_overlap": 0.3,
+        "rerank_score": 42.26
       },
       {
-        "kode": "2929",
-        "keterangan": "Telecommunication operator engaged in furnishing telephone voice and data communication including their telephone transmission such as optical fiber and microwave or satellite facilities",
-        "score": 53.03030303030303
+        "kode": "2975",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
+        "score": 52.525252525252526,
+        "keyword_overlap": 0.3,
+        "rerank_score": 42.02
       }
     ],
-    "matched": true
+    "matched": false
   },
   "label": {
-    "kelas_risiko": "",
-    "klausul_khusus": "",
+    "kelas_risiko": "medium",
+    "klausul_khusus": "Warranty Payment Clause (45 days)  Since Policy Received\nMinor Alteration and Repair Clause\nStructural Alteration Clause\nFire Extinguishing Cost Clause (Max 5% of TSI)\nReinstatement Value Clause\nAverage Relief Clause (85%)\nMinor Alteration and Repairs Clause\nFire Brigade Charges Clause (Max 5% of TSI)\nVehicle Load Clause Limit\nAverage Relief Clause (85%)\nReinstatement Value Clause\nNominated Loss Adjuster :  - PT. McLarens Young Internasional Indonesia  - PT. Bahtera Arthaguna Parama  - PT. Utama Nilai Sentosa\nReinstatement Value Clause\nNotification Clause\nCivil Authorities Clause\nCost of Re-erection Clause\nImpact by Own Vehicle Clause\nSpecial Electrical Short Circuit Clause\nMinor Alteration and Repair Clause\nAlteration Clause\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\nAwnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR. 25,000,000.- any one occurrence). \nWorkmen’s Clause\nTemporary Removal Clause\nDISPUTE CLAUSE (AAUI NO.16/AAUI/2012) \nVehicle Load Clause Limit\nPublic Authorities Clause\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement\nMisdescription Clause\nClaim Preparation and Cost of Rewriting Records Clause\nAll Professional Fees Clause (Limit 10% of TSI)\nFire Extinguishing Cost Clause (Max 5% of TSI)\nInternal Removal Clause\nTIME ADJUSTMENT CLAUSE (72 HOURS)\nNominated Loss Adjuster :  - PT. McLarens Young Internasional Indonesia  - PT. Bahtera Arthaguna Parama  - PT. Utama Nilai Sentosa\nOutbuilding Clause\nReinstatement Value Clause\nDesignation of Property Clause\nCapital Additions Clause (Max 10% of TSI)\nRemoval of Debris Clause (Limit 10% of TSI)\nTyphoon, Storm, Flood and Water Damage End. (Code: 4.3)\nAppraisement Clause (Limit 5% of TSI)\nServices Clause\nStructural Alteration Clause\nMisdescription Clause\nEmployee Personal Effects Clause \nAverage Relief Clause (85%)\nLoss Notification Clause (365 days)\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nBursting/ Overflowing of Water Tanks Endorsement\nOutbuildings Clause\nMisdescription Clause\nFire Brigade Charges Clause (Max 5% of TSI)\nGeneral Interest Clause\nWarranty Payment Clause (45 days)  Since Policy Received\nAll Other Contents Clause (Max Limit  IDR.  10,000,000.- per item)\nAll Other Contents Clause (Max Limit  IDR.  10,000,000.- per item)\nCivil Authorities Clause\nCapital Additions Clause (Max 10% of TSI)\nAppraisement Clause (Limit 5% of TSI)\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nAwnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR. 25,000,000.- any one occurrence). \nInternal Removal Clause\nCost of Re-erection Clause\nTIME ADJUSTMENT CLAUSE (72 HOURS)\nRemoval of Debris Clause (Limit 10% of TSI)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement\nEmployee Personal Effects Clause \nBursting/ Overflowing of Water Tanks Endorsement\nOutbuildings Clause\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\nOutbuilding Clause\nWorkmen’s Clause\nAutomatic Renewal Clause\nServices Clause\nMisdescription Clause\nTyphoon, Storm, Flood and Water Damage End. (Code: 4.3)\nGeneral Interest Clause\nPublic Authorities Clause\nFire Extinguishing Cost Clause (Max 5% of TSI)\nLoss Notification Clause (365 days)\nAlteration Clause\nReinstatement Value Clause\nMisdescription Clause\nAverage Relief Clause (85%)\nReinstatement Value Clause\nClaim Preparation and Cost of Rewriting Records Clause\nTemporary Removal Clause\nSpecial Electrical Short Circuit Clause\nAverage Relief Clause (85%)\nMinor Alteration and Repairs Clause\nMisdescription Clause\nDesignation of Property Clause\nNotification Clause\nAutomatic Renewal Clause\nFire Extinguishing Cost Clause (Max 5% of TSI)\nImpact by Own Vehicle Clause\nDISPUTE CLAUSE (AAUI NO.16/AAUI/2012) \nAll Professional Fees Clause (Limit 10% of TSI)\nAverage Relief Clause (85%)",
     "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/hotel_teraskita_jakarta.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
   }
 }

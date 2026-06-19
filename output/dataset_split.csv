@@ -1,0 +1,61 @@
+case_id,nama_objek,split,stratum,dup_group,is_eligible,has_label
+bhaskara_alfanoya,Bhaskara Alfanoya,test,risk_low,,1,1
+hotel_teraskita_jakarta,Hotel Teraskita Jakarta,test,risk_medium,,1,1
+pt_addni_technologi,PT Addni Technologi,test,risk_high,,1,1
+pt_bank_tabungan_negara_kanwil_jawa_barat,PT Bank Tabungan Negara Kanwil Jawa Barat,test,risk_medium,,1,1
+pt_bank_tabungan_negara_kc_agung_sendayu,PT Bank Tabungan Negara Kc Agung Sendayu,test,risk_high,,1,1
+pt_bank_tabungan_negara_persero_tbk_kantor_cabang_bumi_serpong_damai,PT BANK TABUNGAN NEGARA (PERSERO) TBK KANTOR CABANG BUMI SERPONG DAMAI,test,risk_high,,1,1
+pt_btn_kc_jakarta_cawang,PT BTN Kc Jakarta Cawang,test,risk_medium,,1,1
+sherly_luvita,Sherly Luvita,test,risk_high,,1,1
+yayasan_al_ahkam,Yayasan AL Ahkam,test,risk_high,,1,1
+yayasan_santika_bakti_bergizi,Yayasan Santika Bakti Bergizi,test,risk_high,,1,1
+ahmed_sanjaya,AHMED SANJAYA ,train,risk_low,,0,1
+andhika_aulia_rezaprasga,ANDHIKA AULIA REZAPRASGA,train,risk_low,,0,1
+apartemen_vasaka_solterra,Apartemen Vasaka Solterra,train,risk_medium,,0,1
+bali_tower,bali tower,train,risk_medium,,1,1
+bayu_priyandika,Bayu Priyandika,train,risk_low,,1,1
+bsn_karawang,BSN karawang,train,risk_low,,0,1
+dorlina,Dorlina,train,risk_low,dup01,0,1
+dorlina_asset_2,Dorlina Asset 2,train,risk_low,dup01,0,1
+edwin_madyan,Edwin Madyan,train,risk_low,,0,1
+emrus,Emrus,train,risk_medium,,0,1
+erik_kaisar,erik kaisar,train,risk_medium,,1,1
+johanes_sianipar,Johanes Sianipar,train,risk_low,,0,1
+kcp_graha_bintaro,KCP Graha Bintaro ,train,risk_medium,,1,1
+mumtazanisa_faurizen,MUMTAZANISA FAURIZEN,train,risk_low,,1,1
+nanik,Nanik,train,risk_low,,1,1
+nur_aini_agustina,Nur Aini Agustina,train,risk_low,,0,1
+pt_agung_graha_persada_utam,PT AGUNG GRAHA PERSADA UTAM,train,risk_medium,dup02,1,1
+pt_agung_graha_persada_utama,PT Agung Graha Persada Utama,train,occ_K2_m,dup02,1,0
+pt_anugrah_prima_plasindo,PT Anugrah Prima Plasindo,train,risk_high,,1,1
+pt_bank_btn_kantor_cabang_pembantu_uin,PT Bank BTN Kantor Cabang Pembantu UIN,train,risk_medium,,1,1
+pt_bank_tabungan_negara_kc_cibubur,PT Bank Tabungan Negara Kc Cibubur,train,risk_medium,,1,1
+pt_bank_tabungan_negara_kc_medan,PT Bank Tabungan Negara Kc Medan ,train,risk_medium,,1,1
+pt_blambangan_sejahtera_uatam,PT Blambangan Sejahtera uatam,train,risk_high,,0,1
+pt_energi_nusantara_perkasa,PT Energi Nusantara Perkasa,train,risk_medium,,1,1
+pt_gastiasih_caraka_gudang_bekasi,PT Gastiasih Caraka Gudang Bekasi,train,risk_high,,1,1
+pt_langit_bintang_utara,PT Langit Bintang Utara,train,risk_high,,0,1
+pt_lapanca_jaya_bersama,PT Lapanca Jaya Bersama,train,risk_medium,,1,1
+pt_limus_indo_persada,PT Limus Indo Persada,train,risk_high,,1,1
+pt_penta_garda_nusantara,PT Penta Garda Nusantara,train,risk_low,,1,1
+pt_prospek_duta_sukses,PT Prospek Duta Sukses,train,risk_medium,dup03,1,1
+pt_prospek_duta_sukses_copy,PT Prospek Duta Sukses copy,train,occ_K2_u,dup03,1,0
+pt_sarana_multigriya_finansial_gedung_smf_3,PT Sarana Multigriya Finansial Gedung SMF 3,train,risk_medium,,0,1
+reffendi_novianto,Reffendi Novianto,train,risk_medium,,0,1
+rumah_dinas_rohendy,Rumah Dinas Rohendy,train,risk_low,,0,1
+sholahuddin,SHOLAHUDDIN,train,risk_low,,1,1
+sppg_jatimulyo_2,SPPG Jatimulyo 2,train,risk_high,,1,1
+sppg_subang_patok_beuis_rancabango,SPPG SUBANG PATOK BEUIS RANCABANGO,train,risk_high,,1,1
+susilo,Susilo,train,risk_medium,,1,1
+tri_wahyuni,Tri Wahyuni,train,risk_medium,,1,1
+yayasan_ababil_generasi_emas,Yayasan Ababil Generasi Emas,train,risk_high,,0,1
+yayasan_annur_al_laili,Yayasan Annur Al-Laili,train,risk_high,,1,1
+yayasan_cahaya_sosial_abadi,Yayasan Cahaya Sosial Abadi,train,risk_high,,1,1
+yayasan_fraha_sari_boga,Yayasan Fraha Sari Boga,train,risk_high,dup04,0,1
+yayasan_graha_sari_boga, YAYASAN GRAHA SARI BOGA,train,risk_high,dup04,0,1
+yayasan_indonesia_emas,Yayasan Indonesia Emas,train,risk_high,dup05,1,1
+yayasan_indonesia_emas_banjar_baru,Yayasan Indonesia Emas Banjar Baru,train,risk_high,dup05,1,1
+yayasan_kesenian_sadewa_bali,YAYASAN KESENIAN SADEWA BALI,train,risk_high,,0,1
+yayasan_pendidikan_cakra_cemerlang_internasional,Yayasan Pendidikan Cakra Cemerlang Internasional ,train,risk_high,,0,1
+yayasan_pilar_emas,Yayasan Pilar Emas,train,risk_high,,0,1
+yayasan_sarining_merta_dewata,Yayasan Sarining Merta Dewata,train,risk_high,,0,1

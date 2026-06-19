@@ -55,6 +55,8 @@ def build_record(
     occupancy: CaseOccupancy,
     meta_path: Path,
     cfg: config.PipelineConfig,
+    text_embedding=None,
+    visual_embedding=None,
 ) -> dict:
     label = _load_label(meta_path)
 
@@ -87,11 +89,28 @@ def build_record(
             "entities": dataclasses.asdict(entities),
             "n_chunks": len(chunks),
             "chunks": [dataclasses.asdict(c) for c in chunks],
+            # Embedding IndoBERT (token CLS). Vektor mentah TIDAK ditaruh di JSON
+            # (disimpan terpisah sebagai .npy / di kolom DB); di sini hanya metadata.
+            "embedding": (text_embedding.as_metadata()
+                          if text_embedding is not None else
+                          {"has_embedding": False, "model_name": cfg.text_embedding.model_name,
+                           "dim": cfg.text_embedding.embedding_dim, "pooling": cfg.text_embedding.pooling,
+                           "embedding_path": None,
+                           "note": "compute_text_embedding=False (aktifkan untuk menjalankan IndoBERT)"}),
         },
         # ---- MODALITAS VISUAL ----
         "visual": {
             "n_images": visual.n_images,
             "images": [dataclasses.asdict(im) for im in visual.images],
+            # Embedding ViT (token CLS) + agregat per kasus. Vektor mentah disimpan
+            # terpisah (.npy / kolom DB); di sini hanya metadata.
+            "embedding": (visual_embedding.as_metadata()
+                          if visual_embedding is not None else
+                          {"has_embedding": False, "model_name": cfg.visual.vit_model_name,
+                           "dim": cfg.visual.embedding_dim, "pooling": cfg.visual.vit_pooling,
+                           "agg_method": cfg.visual.agg_method, "case_embedding_path": None,
+                           "images": [],
+                           "note": "compute_vit_embedding=False (aktifkan --embed-image untuk ViT)"}),
         },
         # ---- MODALITAS OKUPASI (referensi okupasi.pdf) ----
         "occupancy": dataclasses.asdict(occupancy),

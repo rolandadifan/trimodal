@@ -1,0 +1,181 @@
+{
+  "case_id": "edwin_madyan",
+  "nama_objek": "Edwin Madyan",
+  "status": "partial",
+  "missing": [
+    "foto<3",
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "(OKUPAS )",
+      "jenis_konstruksi": {
+        "dinding": "BATU BATA",
+        "atap": "SENG I",
+        "kerangka": "BAJA RINGAN"
+      },
+      "kelas_konstruksi": 2,
+      "nilai_pertanggungan": 200000000,
+      "catatan_surveyor": [
+        "Yang bertanda tangan dibawah ini kami/saya sebaEai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran",
+        "10, PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI",
+        "Catatan :"
+      ]
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "edwin_madyan_chunk0",
+        "index": 0,
+        "text": "PT. BINASENTRA PURNA BROKER II{SURANCE NO. IZIN oJK : 5l4lK11IK.0l 7/1994 Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone: (021i 2237391,5 {Hunting) Fax: {021} 27321976 DIISI OLEH PT. BINASENTRA PURNA a.co.id Website : www.binasentra.co.id Yang bertanda tangan dibawah ini kami/saya sebaEai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran dengan data sebagai berikut: 01. IDENTITA$ TERTANGGUNG : A. TERTANGGUNG FERORANGAN Berikan tanda x untuk kotak pilihan anda B. TERTANGGUNG PERUSAHAAN I YAYASAN I LEMBAGA ATAU INSTANSI PEI4ERINTAH I LEI'BAGA INTERNASIONAL / PERWAKILAN NEGARA ASING Beikan tanda x untuk kotak pilihan ancla PEMEGANG KUASA {YANG MENANDATANGANI SPPA Berikan tanda x untuk kotak 07106t 1978 JL TUTWURI KOMPLEK DIKNAS RT 13 RW OO KEL SURABAYA KEC. SUNGAI SERUT KOTA BENGKULU Alamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP ) JL TUTWURI KOMPLEK DIKNAS RT 13 RW OO KEL SURABAYA J11oo Juta 8r,oo Jt-500Jt 3> soo Lt-tu Tulepcn Kantor Penghasilan Rata / Tahun Rekening yg dimiliki pada Bank Dokumen Foto Copy yang harus dilampirkan b. Bila WNA . J Passpor/KtMSlK/fAS a Bita wNt I xtp z wpwp Rekening yg dimiliki pada Bank Dokumen Foto Copy yang harus dilampirkan : Tanda Daftar Perusahaan / NIB Akte Pendinan Perusahaan dan Perubahan Sural Kuasa dan Spesimen tanda tangan (*) SK Persetujuan Pendiian Ferusahaan dari MenKeu J Lapomn KeuanganTerl4ni, Struktur Strul<tur Kepem ilikian, Dokumen ldentlas Anggota Direksi {-) D tzin Bidang Kegiatan,Deskipsi Kegiatan, Pengurus (*\"*) Telp / HP J1100 Juta l)>100 Jt-saalt f)>s0a Lt-*,t flrlM Rekening yg dimiliki pada Bank b. Bila WNA '. C, Passpor/KtMYKlfAS a. Bita wNt . s) KTP J XpWp Dokumen Foto Copy yang harus dilampirkan tll oleh Direksi (-.) Perusahaan Non Mikro/Kecil 02, ALAMAT OBJEK YANG DITUTUP ASURANSI I OBJEK PERTANGGUNAN (Bangunan Atau Gedung + Perabotl Peralatan I Mesin I Stock Barang Dagangan Dll) JL TUTWURI KOMPLEK DIKNAS RT 13 RW OO KEL SURABAYA KEC. SUNGAI SERUT KOTA BENGKULU 03. PENGGUNAAN BANGUNAN (OKUPAS ) Sebutkan bila ada penggunaan lain selain penggunaan i okupasi utama RUMAH TINGGAL & PANGKALAN GAS LPG 3KG 20 nZ 04. NILAIOBJEKPERTAI{GGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN a Bangunan Rp. 200.000.000,- Rincian Stock Barang Dagangan : - Bahan BakulDasar Rp. - Setengah Jadr Rp._ - Barang Jadi Rp / Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga tiap unit / ilem b Perabot Rumah Tanggal Rp. c Peralatan & Mesin Rp: d Stock Barang Dagangan Rp Lain-lain Rp. TOTAL Rp. 200.000.000,- 05. RINCIAN KONTRUKSI BANGUNAN a LANIAi I KERAMIK I c Atap SENG I\\4ULTIROOF b Dinding BATU BATA d Kerangka Atap BAJA RINGAN 06. LUAS BANGUNAN Lantai 2 I -m2 1 Lantai 3dst t _n2 'l\", 07. POSISI BANGUNAN TERHAOAP AREA SEKITARNYA POSISI JARAK a Sebelah Kiri RUMAH WARGA 1m b Sebelah Kanan RUMAH WARGA 1m c Sebelah Depan JALAN RAYA '1 m d Sebelah Belakang RUMAH WARGA 1m 08. ALAT PEMADAM YANG TERSEDIA / TERPASANG NO NAMA ALAT JUMLAH UNIT KETERANGAN a Tabung PemaCam b Hydrant Water Supply d Lain-lain, 09. PERIODE PERTANGGUNGANASURANSI 01 I 04 I 2026 std 01 I 04 I 2031 i 05 tahun 10, PERLUASAN JAMINAN ASURANSI",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "edwin_madyan_chunk1",
+        "index": 1,
+        "text": "WARGA 1m b Sebelah Kanan RUMAH WARGA 1m c Sebelah Depan JALAN RAYA '1 m d Sebelah Belakang RUMAH WARGA 1m 08. ALAT PEMADAM YANG TERSEDIA / TERPASANG NO NAMA ALAT JUMLAH UNIT KETERANGAN a Tabung PemaCam b Hydrant Water Supply d Lain-lain, 09. PERIODE PERTANGGUNGANASURANSI 01 I 04 I 2026 std 01 I 04 I 2031 i 05 tahun 10, PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI d Kerusuhan, Pemogokan dan Akibat Perbuatan Jahat tI vn I lonx c Gempa Bumi dan Letusan Gunung Berapi _ - L l vn ?lhronx _:_l Angin Topan, Badai, Banjir dan Kerusakan Akibat Air f vn I rronr Tanah Longsor I ve Sroex 11. DIISI KHUSUS UNTUK PERTANGGUNGAN ATAS HILANGNYA UANG SEWA Nama Penyewa Jangka Waktu Kontrak sewa menyewa Besarnya Uang Sewa perbulan / tahun 12. APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHMN ASURANSI LAIN a Nomor Polis b Perusahaan Asuransi C d Jangka Waktu Fertanggungan Harga Pertanggungan ___l_ _l__ sld __1_l__ Rp. th bt t21 13, ALAMAT PENGIRIMAN POLIS ASURANSI a Kepada Broker Staff- BAIiK BTN KC BENGKULU b Alamat JL LETJEND SOEPRAPTO NO 07-08 KEL. PENGANTUNGAN KEC. RATU AGUNG BENGKULU 38221 DENGAN INI KAMI MENYATAKAN BAHWA: 1. KETERANGAN - KETERAhIGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LEI.IGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2, TERLAMPIR KAMI SAMPAIKAN FOTO BAGIAN BANGUNAN : DEPAN, BELAKANG. SAMPING (BILA ADA), BAGIAN DALAM DAN OBJEK LAINNYA YANG MENJADI OBJEK PERTANGGUNGAN. 3. KAMI SETUJU SURAT PERMINTMN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEFI PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ASURANSI BINAGRIYA Tanda Tan{an / Nama Te(anggung DIISIOLEH PERUSAHAAN 131 a Nomor Polis Catatan : b Besarnya Premi",
+        "n_words": 308
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 1,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Edwin Madyan/foto/foto1.png",
+        "width": 545,
+        "height": 342,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/edwin_madyan/foto1.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "edwin_madyan",
+    "query": "(OKUPAS )",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "301",
+        "keterangan": "Coklat",
+        "score": 54.54545454545455,
+        "keyword_overlap": 0.0,
+        "rerank_score": 32.73
+      },
+      {
+        "kode": "300",
+        "keterangan": "Kina",
+        "score": 44.44444444444444,
+        "keyword_overlap": 0.0,
+        "rerank_score": 26.67
+      },
+      {
+        "kode": "316",
+        "keterangan": "Kelapa sawit",
+        "score": 35.294117647058826,
+        "keyword_overlap": 0.0,
+        "rerank_score": 21.18
+      },
+      {
+        "kode": "313",
+        "keterangan": "Cengkeh dan rempah- rempah",
+        "score": 31.578947368421055,
+        "keyword_overlap": 0.0,
+        "rerank_score": 18.95
+      },
+      {
+        "kode": "317",
+        "keterangan": "Tembakau",
+        "score": 30.769230769230774,
+        "keyword_overlap": 0.0,
+        "rerank_score": 18.46
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "low",
+    "klausul_khusus": "1. All Other Contents Clause (Max IDR 10,000,000.00 a.o.a and in aggregate)\n2. Alteration Clause\n3. Appraisement Clause (10% of TSI)\n4. Architects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n5. Asbestos Exclusion Clause\n6. 7. 9. Automatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nAutomatic Renewal Clause (as per Wording PAR)\n8. Average Relief Clause (85%)\nAwnings, Blinds, Signs, or Other Outdoor Fittings of Every Description Clause\n10. Banker Clause\n11. 12. Brand and Label Clause (Stock Only)\nBroad and Pair Set Clause\n13. Cancellation 30 Days Clause\n14. Capital Addition Clause (10% of TSI)\n15. Civil Authorities Clause\n16. Claim Settlement Clause (30 day's)\n17. Communicable Disease Exclusion - LMA 5393\n18. Computer Record Clause (10% of Claim, Max. IDR 5,000,000.00)\n19. Cost of Re-erection Clause\n20. Cost of Rewriting and Claim Preparation Clause (5% of Claim, Max. IDR 50,000,000.00)\n21. Cyber Exclusion Clause - NMA 2915\n22. Cyber Loss Limited Exclusion Clause - LMA 5410\n23. Designation Clause\n24. Dispute Clause\n25. Duties and Tax Clause (limit 0.5% of SI)\n26. Electrical Installation Clause\n27. 28. Electrical Short Circuit Clause (As per PSAKI)\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n29. Errors and Omissions Clause\n30. Expediting Expense Clause (5% of Claim)\n31. 32. 33. Extra Contractual Obligation Exclusion Clause\nFire Brigades Clause (5% of TSI or IDR. 50,000,000.00 Whichever is lesser)\nFire Extinguishing Clause (5% of TSI or IDR 50,000,000.00 Whichever is lesser)\n34. General Interest Clause\n35. 36. 37. Impact by Own Vehicle Clause\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n38. Internal Removal Clause\n39. 40. 41. 42. Loss Notification Clause (30 days)\nLoss of Damaged Good Clause (Stock Only)\nloss ratio nil in the past 5 years\nMinor Alteration and Repair Clause (2.5% of TSI or IDR. 50,000,000.00 Whichever is\nlesser)\n43. Misdescription Clause\n44. NOMINATED LOSS ADJUSTERS CLAUSE\n- PT. Mc Larcens Young Internasional Indonesia\n- PT. Utama Nilai Sentosa\n- PT. Royal Conocean International Adjusment\n- PT. Axis International Indonesia\n45. Notification Clause\n46. 48. Nuclear Energy Risks Excl. Clause 1994 – NMA 1975 (a)\n47. Outbuilding Clause\nPayment on Account Clause (25%)\n49. Premises Clause\n50. Property Damage Clause\n51. Prorata Return Premium Clause (subject to no claim)\n52. Public Authorities Clause\n53. Reinstatement Value Clause\n54. 55. Removal of Debris Clause (10% of CLAIM)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement (4.1B)\n56. Sanction Limitation Exclusion Clause\n57. Seepage and Pollution Risk – NMA 1685\n58. Seepage and Pollution Risks\n59. Selling Price Clause\n60. Services Clause\n61. 62. 63. 64. Special Electrical Short Circuit Clause (Max. IDR 50,000,000.00)\nSprinkler Leakage Clause (if any)\nSTNC up to binding date\nStock Declaration Clause (75%) if any\n65. Structural Alteration Clause\n66. 67. 68. 69. Temporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nTerrorism and Sabotage Exclusion Clause\nTime Adjustment Clause (72 hours) - for TSFWD\nTransmission & Distribution Lines Exclusion Clause\n70. Vehicle Impact Clause (5% of TSI, Max IDR 25,000,000.00)\n71. Vehicle Load Clause\n72. War and Civil War Exclusion Clause - NMA 464\n73. Workmen's Clause\n74. WPC 60 days sejak tanggal terbit Polis",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "low",
+    "risk_source": "label",
+    "deductible": "10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian",
+    "subjectivity": [],
+    "extensions": [
+      "Automatic Renewal Clause",
+      "Minor Alteration and Repair Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian\n\nPerluasan jaminan:\n  - Automatic Renewal Clause\n  - Minor Alteration and Repair Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.263304203748703,
+    "prob_medium": 0.32976850867271423,
+    "prob_high": 0.40692731738090515,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/edwin_madyan.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5718,
+    "damage_severity_score": 0.4069,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

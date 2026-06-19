@@ -1,0 +1,241 @@
+{
+  "case_id": "pt_limus_indo_persada",
+  "nama_objek": "PT Limus Indo Persada",
+  "status": "partial",
+  "missing": [
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "IJTAMA)",
+      "jenis_konstruksi": {
+        "atap": "DIMING"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "Kebakaran dengan data seh,agai berikut:",
+        "Catatan : {*} Perusahaan Non Mikro/ Kecil {* *}",
+        "S U RAT PERMI NTAAN P EN UTU PAN ASURAN SI KEBAKARAN"
+      ]
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "pt_limus_indo_persada_chunk0",
+        "index": 0,
+        "text": "FT. BINASEI\\TIRAPURNA KONSUL1AH OAII PTAIAFIG ASURANSI Jl.0r. Sahari0 N6.5? PararManggis Setiahudi JakaKa $elatan 129?0 Fhone : {021) 23113915{Hnntin$Fax: {02I} 23113915 E-r,lail : iwebsite: ilIISIOLEI{ PT. BNASENTRA PURNA NOMOR SPPA Yang bertanda tangan dibawah ini karni/saya sebagai Tertanggung mengajukan Pemohonan Penutupan (Pertanggungan) Asuransi Kebakaran dengan data seh,agai berikut: 01. xAlrT0R PUSAT/ lflNT0R CABANG }ffi }IIOR CABANG PEM BANTU KANTORKAS: f; 1 lNama fr- :' iliamairriitiiiiil Telepon Kantor Bid;g ur;h, / xeiiatan surniuip.nirn\"* - - -- net eririvg Oiriliki pada Bank TempatTanggal Pendirian Dokumen Folo Copyyang harus dilampirkan ; J I PWP n landaDaftarPessahaat J StUp A Al*Pe,?ditianPewsahaanda*Perubahan A SantKetemngao J fainnya,Setuflae homisiti D $l{Ferce*gaan PendiianPemsahaandari MesKeu Catatan : {*} Perusahaan Non Mikro/ Kecil {* *} Yayasan . Lrtvlus lNOo 4 ioiot:@_laT; *T 2o,r/&u !? lce!, toraceho ke;.- 6\"efost*-{ebf.o No,Facsimile No,lzin Usaha J Lainnya No.Rekening Jrrb,,rg* -tr Pt,fy1! PEMEGANG KUASA (YANG MB,IANDATANGAI,II SPPA INU 11 Alamat {terkini) 12 TernpatTanggalLahir Veht vrtta 6avx3 btov h? lzo Kfoos/ot3 )akq ------:*bekg -setMt J lapora n l{eua t€a n lerkini, Stntktur Menejenen, Sttuktur Kepemilikian, Ookumen ldentitas Anggob akeksi f) J lzin Eidang Kegratan,Dxkripsi Kegiatan, S&uktilrFenguxss {**) Bu;*, tr-rdu, Telp./ HP o9t3l_Pg q+e Usia 9S thn 13 L4 15 t6 Jabatan darnm Perusahaun ___,1__0!!lS_!_. -'LA.p_ \" g!ny-A_ NoiliriTP ',,{zaso Vlztz lOoo ss Npwp jumtitrienehisiilrltad; ---.A s too na D {wo t-siott-C> s-ao tt- rM -;3; iM **',tsrso$il,.f- lgli _---__:--,@elitry lEi 6ssa;ti 77 DokumenFotooopyyangharusdilampir*an a\" BitaWNt : R XfpJ gfWp b. BitaWNl :l) passpoy'KlMS/KtTAS 02. ALAMAT 0BJEKYANG Dtrurup ASt RAt\\lSty' 0BJEK PERTANGGUNGAN (Bangunan Atau Gedung + Perabot ,r Peralatail ,/ Mesin / Stock Sarang Dagangan Dll) 03. STATUS KEPEMILIIGN n Miliksendiri J Sewa/Konbak 04. DIISI KHUSUS UNTUKJAMINAI{ ASURANSI ATAS HILANGNYA UANG SETryA a. NamaPenyewa t, r1q\"-y{Sjl1t\"k rrrlrr r\"rt * c BesamyaUangSewap$bulanltahun 05, PENGGUNAAN BANGUNAN (OKUPASI IJTAMA) Sebutkan bila ada penggunaan lain selain penggunaail / okupasi utama DPP/F0R[ 'SPPA0 t ll1 ltoatfr17l -m2 t1l S U RAT PERMI NTAAN P EN UTU PAN ASURAN SI KEBAKARAN 3 4 6 t 7 tt B q tz- t2- ( -m2 t QQ LILY MUSIRIN BANK BTN KC. BEKASI JL. JENDRAL SUDIRMAN N0.19 HARAPAN MULYA , KEC. MEDAN SATRIA, KOTA BEKASI 17143 021-8840649 06. PIRIODEASURANSI zU-g:*tp?' s/d 2-,*!,, zq13 I tn 'u 07, NII.AI OBJEK PERTANGGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN a Bangunan Rp. r' Rincian dapatdibuatdalarn lampirantersendiri baik mengenai jumlah maupun harga tiap unit / item b Perabot Kantor/ Rudin fip. c Pevalatan & Mesin Kantor Rp. d Uang Sewa Hp. Lain-lain fip. TOTAL ftp. 08. RIHCIAN KONTRUITSI BANGUNAN a .iurnlah Lantai *[-lantai b Lantai d Atap DiMing e Kerangka Atap 09. POSISI BANGUNAN IERHADAP AREA SEXITARI{YA Posrsr JAflAK a Sebelah Kiri m b Sebelah Franar m c Sebelah Depan ffi d Sebelah Belakang m 10. AIAT PEMADAM YANG TERSEDIA I IERPASANG NO NAMAALAT JUMI.4H UNII KETERANQAN Tabung Pemadam b Hydrant c WaterSupply d Lain-lain, 11. PERLUASAN JAMINAN ASURANSI IffiBAIGNAN YAIIG DIKEHENDAKI a Kerusuhan, Pemogokan dan Akibat Pettuatan Jahat X vr X xoax Gempa Bumi dan Letusan Gunung Berapi lI vn [] unnx b Angin Topan, Badai, Baniirdan Kerusakan AkibatAir IUIlOg11 d TanahLongsor I vr Irnm 12. APAIGI{ OBJEK PERTANGGUNIGAN INIJUGA DIASURANSIKAN PADA",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_limus_indo_persada_chunk1",
+        "index": 1,
+        "text": "TERSEDIA I IERPASANG NO NAMAALAT JUMI.4H UNII KETERANQAN Tabung Pemadam b Hydrant c WaterSupply d Lain-lain, 11. PERLUASAN JAMINAN ASURANSI IffiBAIGNAN YAIIG DIKEHENDAKI a Kerusuhan, Pemogokan dan Akibat Pettuatan Jahat X vr X xoax Gempa Bumi dan Letusan Gunung Berapi lI vn [] unnx b Angin Topan, Badai, Baniirdan Kerusakan AkibatAir IUIlOg11 d TanahLongsor I vr Irnm 12. APAIGI{ OBJEK PERTANGGUNIGAN INIJUGA DIASURANSIKAN PADA PERUSA}.IAAN ASURANSI I.AIN a Nomor Polis b Perusahaau Asuransi Jangka WaKu Pertanggungan $ld _J_J- _ th _br d Harga Pe*angguggn Rp\" tr DpP'F0Rf*SPpA.i I lttlfiUutn a 2,924,000,000.00 2,924,000,000.00 26 1 7 13. ATAMAT PENGIRIMAI\\I POTIS ASIJRAI.ISI Kepada b Alarnat DENGAN INI KAMI MENYATAKAN BAHIIVA: 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGFTAHUAN DAN KEYAKINAN KAMI, 2, KAMI SEIUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN EAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI 4. SAYA SETUJU PENUTUPAN INI DII.AKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PIHAK PT Mengetahui , Irt rrtrrrrrrrrtrrtr! & oe ) Tanda Tangan ma Teftanggung l l 1 l : , teh/nP I { ) ( NOTE : COVER ASURANSI OLEH BINAGRIYA UPAKARA",
+        "n_words": 205
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 7,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Limus Indo Persada/foto/foto1.png",
+        "width": 400,
+        "height": 260,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_limus_indo_persada/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Limus Indo Persada/foto/foto2.png",
+        "width": 400,
+        "height": 260,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_limus_indo_persada/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Limus Indo Persada/foto/foto3.png",
+        "width": 400,
+        "height": 260,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_limus_indo_persada/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Limus Indo Persada/foto/foto4.png",
+        "width": 400,
+        "height": 260,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_limus_indo_persada/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Limus Indo Persada/foto/foto5.png",
+        "width": 400,
+        "height": 260,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_limus_indo_persada/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Limus Indo Persada/foto/foto6.png",
+        "width": 386,
+        "height": 260,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_limus_indo_persada/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto7.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Limus Indo Persada/foto/foto7.png",
+        "width": 386,
+        "height": 260,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_limus_indo_persada/foto7.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "pt_limus_indo_persada",
+    "query": "IJTAMA)",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "317",
+        "keterangan": "Tembakau",
+        "score": 42.857142857142854,
+        "keyword_overlap": 0.0,
+        "rerank_score": 25.71
+      },
+      {
+        "kode": "300",
+        "keterangan": "Kina",
+        "score": 40.0,
+        "keyword_overlap": 0.0,
+        "rerank_score": 24.0
+      },
+      {
+        "kode": "309",
+        "keterangan": "Gula bibit",
+        "score": 37.5,
+        "keyword_overlap": 0.0,
+        "rerank_score": 22.5
+      },
+      {
+        "kode": "264",
+        "keterangan": "(anyaman bambu)",
+        "score": 31.578947368421055,
+        "keyword_overlap": 0.0,
+        "rerank_score": 18.95
+      },
+      {
+        "kode": "3032",
+        "keterangan": "Dengan rumah pengeringan",
+        "score": 28.57142857142857,
+        "keyword_overlap": 0.0,
+        "rerank_score": 17.14
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "high",
+    "klausul_khusus": "1.\nBankers Clause PT. Bank Tabungan Negara (Persero),Tbk\n\n2.\nFire Extinguishing Cost Clause (Reasonable Cost)\n\n3.\nLoss Notification Clause (30 days)\n\n4.\nOutbuilding Clause\n\n5.\nPOLIS STANDAR ASURANSI KEBAKARAN INDONESIA\n\n6.\nReinstatement Value Clause\n\n7.\nRemoval of Debris Clause (10% of CLAIM)\n\n8.\nWPC 60 days sejak tanggal terbit Polis",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "high",
+    "risk_source": "label",
+    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
+      "Warranty Payment Clause (30 hari sejak polis diterima)",
+      "Self insured retention / co-insurance untuk peril utama"
+    ],
+    "extensions": [],
+    "exclusions": [
+      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi"
+    ],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_limus_indo_persada.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

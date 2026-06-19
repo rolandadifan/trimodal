@@ -1,10 +1,8 @@
 {
   "case_id": "pt_lapanca_jaya_bersama",
   "nama_objek": "PT Lapanca Jaya Bersama",
-  "status": "partial",
-  "missing": [
-    "label_belum_lengkap"
-  ],
+  "status": "complete",
+  "missing": [],
   "text": {
     "n_documents": 1,
     "source_method": "native",
@@ -55,7 +53,17 @@
         "text": "ALAMAT PENGIRIMAN POLIS a Kepada Telp / HP b Alamat DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ……………………………………………………………………… Mengetahui, …………...……....…, ……....……….. PT. BINASENTRA PURNA ( __________________ ) ( ALVIN AZHAR ) Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi",
         "n_words": 119
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
   },
   "visual": {
     "n_images": 4,
@@ -66,6 +74,7 @@
         "width": 780,
         "height": 1040,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_lapanca_jaya_bersama/foto1.npy",
         "error": null
       },
@@ -75,6 +84,7 @@
         "width": 780,
         "height": 1040,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_lapanca_jaya_bersama/foto2.npy",
         "error": null
       },
@@ -84,6 +94,7 @@
         "width": 1040,
         "height": 780,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_lapanca_jaya_bersama/foto3.npy",
         "error": null
       },
@@ -93,10 +104,22 @@
         "width": 843,
         "height": 1024,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_lapanca_jaya_bersama/foto4.npy",
         "error": null
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
   },
   "occupancy": {
     "case_id": "pt_lapanca_jaya_bersama",
@@ -106,40 +129,97 @@
     "matched_kode": "2046",
     "matched_keterangan": "Terminals for Liquefied Gases",
     "score": 74.19354838709677,
+    "rerank_score": 70.77,
     "tarif_bawah": 2.275,
     "tarif_atas": 2.844,
     "candidates": [
       {
         "kode": "2046",
         "keterangan": "Terminals for Liquefied Gases",
-        "score": 74.19354838709677
-      },
-      {
-        "kode": "2327",
-        "keterangan": "Liquefaction of petroleum gases",
-        "score": 54.11764705882353
-      },
-      {
-        "kode": "2333",
-        "keterangan": "Liquefied Gases (non terminal)",
-        "score": 53.164556962025316
-      },
-      {
-        "kode": "2326",
-        "keterangan": "Liquefaction of natural gas",
-        "score": 51.21951219512195
+        "score": 74.19354838709677,
+        "keyword_overlap": 0.75,
+        "rerank_score": 70.77
       },
       {
         "kode": "2041",
         "keterangan": "Exploration and Production for Crude Petroleum, on shore only",
-        "score": 50.0
+        "score": 50.0,
+        "keyword_overlap": 0.5,
+        "rerank_score": 47.5
+      },
+      {
+        "kode": "2042",
+        "keterangan": "Crude Petroleum Pipe Lines including pump station, on shore only",
+        "score": 50.0,
+        "keyword_overlap": 0.5,
+        "rerank_score": 47.5
+      },
+      {
+        "kode": "2043",
+        "keterangan": "Exploration and Production for Natural gas and geothermal, on shore",
+        "score": 50.0,
+        "keyword_overlap": 0.5,
+        "rerank_score": 47.5
+      },
+      {
+        "kode": "2044",
+        "keterangan": "Natural Gas Transmission and distribution including geothermal (including pipelines and pump stations), on shore only",
+        "score": 50.0,
+        "keyword_overlap": 0.5,
+        "rerank_score": 47.5
       }
     ],
     "matched": true
   },
   "label": {
-    "kelas_risiko": "",
-    "klausul_khusus": "",
+    "kelas_risiko": "medium",
+    "klausul_khusus": "1.\nAll Other Contents (Limit IDR 100,000,000 in aggregate)\n\n2.\nAlteration Clause\n\n3.\nAppraisement Clause (5% of TSI)\n\n4.\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n\n5.\nAsbestos Exclusion Clause\n\n6.\nAutomatic Reinstatement of Sum Insured Clause (Subject to additional premium)\n\n7.\nAutomatic Renewal Clause\n\n8.\nAverage Relief Clause (85%)\n\n9.\nAwnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR. 25,000,000 any one occurrence)\n\n10.\nBankers Clause PT. Bank Tabungan Negara (Persero),Tbk\n\n11.\nBrand and Label Clause (Stock Only)\n\n12.\nBroad and Pair Set Clause\n\n13.\nBursting / Overflowing of Water Tanks Endorsement\n\n14.\nCancellation 30 Days Clause\n\n15.\nCapital Addition Clause (10% of TSI)\n\n16.\nCivil Authorities Clause\n\n17.\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\n\n18.\nCommunicable Disease Endorsement – LMA 5393\n\n19.\nComputer Records Clause (Limit IDR 50,000,000)\n\n20.\nContract Price Clause\n\n21.\nCost of Re-erection Clause\n\n22.\nCost of Re-Writing Records and Claim Preparation Clause\n\n23.\nCyber Loss Limited Exclusion Clause - LMA 5410\n\n24.\nCyber Risk Exclusion Clause - NMA 2915\n\n25.\nDesignation of Property Clause\n\n26.\nDISPUTE CLAUSE (AAUI NO.16/AAUI/2012)\n\n27.\nDuties and Tax Clause (limit 0.5% of SI)\n\n28.\nEarthquake Exclusion Clause\n\n29.\nElectrical Installation Clause\n\n30.\nElectrical Short Circuit Clause (As per PSAKI)\n\n31.\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n\n32.\nEmployee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n\n33.\nError and Omission Clause\n\n34.\nEscalation Clause (10% of TSI)\n\n35.\nExpediting Expenses Clause (25% of Claim)\n\n36.\nExtra Contractual Obligation Exclusion Endorsement\n\n37.\nFire Brigade Charge Clause (Max 5% of TSI)\n\n38.\nFire Extinguishing Cost Clause (Max 5% of TSI)\n\n39.\nGeneral Interest Clause\n\n40.\nImpact by Own Vehicle Clause\n\n41.\nIndustries, Seepage, Pollution & Contamination Exclusion Clause - NMA 1685\n\n42.\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\n\n43.\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electromagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n\n44.\nInternal Removal Clause\n\n45.\nLeased Property Clause (if any)\n\n46.\nLoss Notification Clause (90 days)\n\n47.\nLoss of Damaged Good Clause (Stock Only)\n\n48.\nMinor Alterations and Repairs Clause\n\n49.\nMisdescription Clause\n\n50.\nNew Replacement Value Clause\n\n51.\nNOMINATED LOSS ADJUSTERS CLAUSE - PT. Mc Larcens Young Internasional Indonesia - PT. Utama Nilai Sentosa - PT. Royal Conocean International Adjusment - PT. Axis International Indonesia\n\n52.\nNotification Clause\n\n53.\nNuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n\n54.\nOutbuildings Clause\n\n55.\nPayment on Account Clause (25%)\n\n56.\nPremises Clause\n\n57.\nProperty Damage Clause\n\n58.\nProrate Refund Premium Clause (STNC)\n\n59.\nPublic Authorities Clause\n\n60.\nReinstatement Value Clause\n\n61.\nRemoval of Debris Clause (10% of CLAIM)\n\n62.\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\n\n63.\nSanction Limitation Exclusion Clause\n\n64.\nSeepage and Pollution Risks\n\n65.\nSelling Price Clause\n\n66.\nServices Clause\n\n67.\nSpecial Electrical Short Circuit Clause\n\n68.\nSprinkler Leakage Clause (if any)\n\n69.\nStock Declaration Clause (75%) if any\n\n70.\nStructural Alteration Clause\n\n71.\nTemporary Removal Clause (Subject to : 1st class construction , not flood prone area)\n\n72.\nTerrorism and Sabotage Exclusion Clause\n\n73.\nTIME ADJUSTMENT CLAUSE (72 HOURS)\n\n74.\nTransmission and Distribution Lines Exclusion Clause\n\n75.\nTyphoon, Storm, Flood and Water Damage Endorsement (TSFWD 4.3A)\n\n76.\nVehicle Impact Clause\n\n77.\nVehicle Load Clause\n\n78.\nWaiver Clause\n\n79.\nWar and Civil War Exclusion Clause – NMA 464\n\n80.\nWarranty Payment Clause (60 days) sejak tanggal terbit polis\n\n81.\nWorkmen's Clause",
     "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan",
+      "Izin & uji kelaikan instalasi gas/kimia terbaru"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [
+      "Ledakan proses (process explosion) kecuali diperluas khusus"
+    ],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [
+      "gas|lpg|elpiji|kimia|chemical|bahan bakar|spbu"
+    ],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n  - Izin & uji kelaikan instalasi gas/kimia terbaru\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nPengecualian:\n  - Ledakan proses (process explosion) kecuali diperluas khusus\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "medium",
+    "prob_low": 0.23594993352890015,
+    "prob_medium": 0.516875147819519,
+    "prob_high": 0.24717481434345245,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_lapanca_jaya_bersama.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5056,
+    "damage_severity_score": 0.2472,
+    "damage_level": "minor",
+    "risk_visual": "medium",
+    "model_version": "fusion-crossattn-v1"
   }
 }

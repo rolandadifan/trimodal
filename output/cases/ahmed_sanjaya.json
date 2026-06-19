@@ -1,0 +1,214 @@
+{
+  "case_id": "ahmed_sanjaya",
+  "nama_objek": "AHMED SANJAYA ",
+  "status": "partial",
+  "missing": [
+    "foto<3",
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 6,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": null,
+      "jenis_konstruksi": {
+        "lantai": "KEWRQT RC",
+        "atap": "BOOR",
+        "kerangka": "BOOR"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": 130000000,
+      "catatan_surveyor": [
+        "Catatan : (.) Jika tidak ditandatangani oleh Direksi (-') Perusahaan Non Mikro/Kecil (---) Yayasan",
+        "Catatan :",
+        "(SEPERTI KEBAKARAN/PELEDAKAN DLL}",
+        "Risiko Gempa Bumi & Tsunami",
+        "Mobil Pemadam Kebakaran",
+        "Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor)",
+        "Catatan : (-) Jika tidak ditandatangani oleh Direksi (-*) Perusahaan Non Mikro/Kecil (--.) Yayasan",
+        "02. RINCIAN POLIS YANG MENUTUP ASURANSI KEBAKARAN :"
+      ]
+    },
+    "n_chunks": 5,
+    "chunks": [
+      {
+        "chunk_id": "ahmed_sanjaya_chunk0",
+        "index": 0,
+        "text": "G Nomor Lampiran Kepada Yth, : 047/UPB-BRU1IV12026 : 01 (Satu)Set Bengkulu,2T Apnl2026 PT. Binasentra Purna Jl. Dr. Saharjo No.52 Pasar Manggis - Setiabudi Jakarta Selatan 12970 Perihal Dengan hormat, Bersama sebagaiberikut: a r Permintaan Penutupan Asuransi PAR & Gempa Bumian. Ahmed Sanjaya ini saya sampaikan Surat Permintaan Penutupan Asuransi PAR & Gempa Bumi dengan data-data 1. Nama 2. Alamat Agunan 3. Jangka Waktu 4. Okupasi 5. Harga Pertanggungan 6. Jenis Pertanggungan 7. Dokumen tambahan :Ahmed Sanjaya : Perum Pondok lndah Merapi Blok C No 09 kelurahan Tebeng Kecamatan Ratu Agung Kota Bengkulu38223 : 27 Apnl 2026 - 27 April 2027 (01 Tahun) : Rumah Tinggal :Rp. 130.000.000,- : PAR dan Gempa Bumi :Terlampir Demikian yang dapat saya sampaikan, atas perhatian dan kerjasamanya saya ucapkan terimakasih. Business Broker Officer (BBO) JL. Letjend. Soeprapto No 07-08 Ratu Samban Bengkulu 38221 Tel p. (0736) 349503, 2087 5 Fax. {07 36l. 2087 4 E-ma i I : u pb-bengku lu@ bi nasentra.co. id Unit Pelaksana Administrasi PT. BINASENTRA PURNA KONSULTAN DAN PIAI,ANC ASURANSI N0. IZIN OJK:51,1/KMK.0 7n 994 DIISI OLEH PT. BINASENTRA PURNA ,& hep Il. Dr. Saharjo No.saJakarte selatan 12970 NOHOR SppA Phone: {021) 2232 391\"5 {Hunting) Fax; (O21) 2232 3916 Email : bsp@binasentra.co.id Website : www.binasentra.co.id Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung nengajukan Permohonan Penutupan (Pe(anggungan) Asuransi PAR dengan data sebagai berikut : 01. IDENTITASTERTANGGUNG : A. TERTANGGUNG PERORANGAN Berikan tanda x untuk kctak anda 1 Nama AHMED SANJAYA 2 Jenis Kelamin W ram l) Perenpuan Status W Kawin l) fidat< 3 Tempat Tanggal Lahir PADANG . 30 / 03 I 1993 Usia 33 thn 4 Nomor KTP 1 371 023003S30003 5 Alamat sesuai KTP JATI KAMPUNG PINANG NO 228 RT 01 RWOS KEL. JATI KEC. PADANG TIMUR - KOTA PADANG b Alamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP ) PERUM PONDOK INDAH MERAPI BLOK C I{O 09 KEL. TEBENG KEC. RATU AGUNG - KOTA BENGKULU 7 Telepon Rumah No HP 081 3-7801-6205 B Pekerjaan KARYAWAN BUMN I Alamat Pekerjaan BANK BTN KC BENGKULU JL, LETJEND SOEPRAPTO NO 07.08 RATU SAMBAN - KOTA BENGKULU 3821 1 10 Telepon Kantor 0736-20875 No.Facsimile 11 Penghasilan Rata / Tahun J5100 luta & r,oo Jt-salJt J> soo Lt-tu l)> 1M 1? Sumber Pendanaan Tabungan l) Pinlaman D Lainnya 13 Rekening yg dimiliki pada Bank BTN No.Rekening 04ffi7.41.54\"057803.5 tq NPWP I 371023003930003 15 Kewarganegaraan WNI n wNA, Sebutkan to Dokumen Foto Copy yang harus dilampirkan I a. Bila WNI : f KTP i) NPWP b. Bila WNA :J Passpor/KIMS/K/IAS B. TERTANGGUNG PERUSAHAAN / YAYASAN I LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL I PERWAKILAN NEGAM ASING Beikan tand, x untuk kotak pilihan anda 1 Nama I Alamat (Terkini) 3 Telepon Kantor No.Facsimile 4 Bidang Usaha I Kegiatan No.lzin Usaha 5 Sumber Pendanaan L-) labungan L_) Pnlaman f) Lainnya 6 Rekening yg dimiliki pada Bank No.Rekening 7 Tempat Tanggal Pendirian 8 NPWP Skala Usaha I Dokumen Foto Copy yang harus dilampirkan : l) NPWP ll TandaDaftarPerusahaan/NtB 17 LaporanKeuanganTerkrni,StruklurMenejemen, J StUp t WA J Ane Pendirian Perusahaan dan Perubahan Struktur Kepemilikian, Dokumen ldentitas l) SuratKeterangan I SuralKuasadanSpesimentandatangan(-)",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "ahmed_sanjaya_chunk1",
+        "index": 1,
+        "text": "No.Facsimile 4 Bidang Usaha I Kegiatan No.lzin Usaha 5 Sumber Pendanaan L-) labungan L_) Pnlaman f) Lainnya 6 Rekening yg dimiliki pada Bank No.Rekening 7 Tempat Tanggal Pendirian 8 NPWP Skala Usaha I Dokumen Foto Copy yang harus dilampirkan : l) NPWP ll TandaDaftarPerusahaan/NtB 17 LaporanKeuanganTerkrni,StruklurMenejemen, J StUp t WA J Ane Pendirian Perusahaan dan Perubahan Struktur Kepemilikian, Dokumen ldentitas l) SuratKeterangan I SuralKuasadanSpesimentandatangan(-) - AnggotaDireksi(.) Domisiti D SKperseluTuanpendiianperusahaandari llzinBidangKegiatan,DeskipsiKegiatan,Struktur MenKeu Pengurus (*.) Catatan : (.) Jika tidak ditandatangani oleh Direksi (-') Perusahaan Non Mikro/Kecil (---) Yayasan PEMEGANG KUASA (YANG MENANDATANGANI SPPA Beikan tanda x ntuk kotak pilihan anda ln Nama 11 Alamat (Terkini) _.T r.rpTHF*f\" 12 Tempat Tanggal Lahir t t iusia thn 13 Jabatan dalam Perusahaan t4 Nomor KTP NPWP dur r ildr I F EI tut tostat L) < lUU JUTA L) ' IUU JT_ CUU JT L) 2 CUU JT* lIW L-J > 1 IW to Rekening yg dimiliki pada Bank No.Rekening 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI . [f Xf p 17 tttpWp b. Bila WNA .17 Passpor/KtMS/K/IAS t1l DPPTF0RM-SPPA.02 111 4t 08t28231 SURAT PERMINTAAN PENUTUPAN ASURANSI PROPERTY ALL RISK &2, NAMA OBJEKYANGDITUTUPASURANSI'OBJEK PERTANGGUNGAN RUMAH TINGGAL 03. PENGGUNMN BANGUNAN (OKUPASI) RUMAH TINGGAL 04. ALAMAT OBJEK PERTANGGUNGAN PTRIjM PONDOK IIIDAH MERAPI BLOK C NO 09 KEL. TEBENJG KEC, RATU AGUNG _ KOTA BENGKULU 05. RUANG LINGKUP BISNIS TERTANGGUNG PERBANKAN 06. KEDUDUKAN HUKUMTERTANGGUNGDEHGANOBJEK PERTANGGUNGAN OWNER 07- PIHAK PIHAK YANG BERKEPENTINGAN TERHADAP OBJEK PERTANGGUNGAN 08. IILAI OBJEK PERTANGGUNGAN : OBJEKPERTANGGUNGAN HARGAPERTANGGUNGAN CATATAN a lBangunan 1130.000.000,- r- b I Perabot Rumah Tangga .. c lPeralatan&Mesin - tt d istoclc8arang I - e I Laintain I TOTAL 130.000.000,- Rincian Harga Stock Barang Dagangan : - Bahan BakulDasar Rp. - Seiengah Jadi Rp._ - Barang Jadi Rp.__ / Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga tiap unit i item 09. PERIODEASURANSI 27 I A4 I 2026 sld 27 I 04 I 2026 01 th - bl 10. URAIAN OBJEK PERTANGGUNGAN (Wajib dilampirkan dengan gambar/fotollayoutldenah bangunan lengkap dengan jarak & ukurannya) a Lantai KEWrqt rc c Atap ,e46 ryol rt b Dinding 8,4'ru t\\,+rr'/ d Kerangka Atap Boor* Catatan : 1 1. POSISI BANGUNAN TERHADAP AREA SEK]TARNYA POSISt JARAK a Sebelah Kiri RUI\\4AH WARGA 1m b Sebelah Kanan RUMAH WARGA '1 m c Sebelah Depan JALAN RAYA. UMUM 1m d Sebelah Belakang RUMAH WARGA 1m 12. BALAftI 5 TAHUN TERAKHIR PERNAHKAH OBJEK PERTANGGUNGAN MENGALAMI KERUGIAN/ KERUSAKAN KARENA SUATU PERISTIIffA KECELAKAAN (SEPERTI KEBAKARAN/PELEDAKAN DLL} fl vn ffirronx (_v Jika YA, isikan : a. Kapan b. Jumlah Rp. 13. PERLUASAN JAMINAN ASURANSI PAR YANG DIKEHENDAKI a Risiko Gempa Bumi & Tsunami @vn I lonx b Business lnterruption (Loss Of Frofit) mulai berdiri usaha I vn []loax l-ampirkan Laporan Keuangan 3 (tiga) tahun terakhtr c Ilr:9J,?Y\"llxbiTI:\".\" \", jumlahganti rugi Kerusakan Harta Benda Luka Badanlkematian il vn f rronx I vn f] roer A Lainnya.. 121 DPP/FORM-SPPA-02 lll 41 08120231 NO NAMA ALAT JUMLAH UNIT KETERANGAN a Sprinkler b Hydrant C Tabung Pemadam d Water Supply Mobil Pemadam Kebakaran I Alat Peringatan Dini Bahaya",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "ahmed_sanjaya_chunk2",
+        "index": 2,
+        "text": "Of Frofit) mulai berdiri usaha I vn []loax l-ampirkan Laporan Keuangan 3 (tiga) tahun terakhtr c Ilr:9J,?Y\"llxbiTI:\".\" \", jumlahganti rugi Kerusakan Harta Benda Luka Badanlkematian il vn f rronx I vn f] roer A Lainnya.. 121 DPP/FORM-SPPA-02 lll 41 08120231 NO NAMA ALAT JUMLAH UNIT KETERANGAN a Sprinkler b Hydrant C Tabung Pemadam d Water Supply Mobil Pemadam Kebakaran I Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor) 14, ALATPEMADAMYANGTERSEDIA 15. APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN [I vn $ r,ouo Jika YA, lsikan data dibawah ini : a. Nama b. Janqka Waku sld -l-l- c. HP Rp. 16. ALAMAT PENGIRIMAN POLIS b , Alarnat r JL. LETJEND S0EPRAPTO N0 07-08 RATU SAMBAN - KOTA BENGKULU 38221 DENGAN INI KAMI MENYATAKAN BAHWA: 1. KETERANGAN . KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINITMN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3, PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHMN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : BINAGRIYA UPAKARA YANG Tanda Tangan / Nama Tertanggung Mengetahui, .//,. DIISIOLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi t3l DPPIFORM-SPPA-02 111 41 08l20nj { AFIMED SANJAYA ) PT. BINASENTRA PURNA KONSULI'AN DAN PIALANG ASUR{NSI NO. lZlN OJK: s14/Kl\\1K.017/1994 DIISI OLEH PT. BINASENTRA PURNA Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 NOMOR SppA Phone: (021) 27323915 (Hunting) Fax: {021) 22373916 Email : bsp@binasentra.co.id Website : www.binasentra.co.id Yang bertanda tangan dibawah ini kamilsaya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Gempa Bumi dengan data sebagai berikut : 01. IDENTITASTERTANGGUNG : A. TERTANGGUNG PERORANGAN TERTANGGUNG PERORANGAN Beikan tanda x untuk kotak pilihan anda 4 I Nama AHMED SANJAYA Jenis Kelamin 8 ta*i-ta*i f} Perempuan Status Q9awrn lf ridar 3 Tempat Tanggal Lahir PADANG 30 I 03 / 1993 Usia 33 thn 4 Nomor KTP 1 371 023003S30003 E Alamat sesuai KTP JATI KAMPUNG PINANG NO 228 RT 01 RWOB KEL. JATI KEC. PADANG TIMUR - KOTA PADANG 6 Alamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP ) PERUM PONDOK INDAH MERAPI BLOK C NO 09 KEL. TEBENG KEC. RATU AGUNG - KOTA BENGKULU 38223 7 Telepon Rumah No HP 0813-7801-6205 B Pekerjaan KARYAWAN BUMN o Alamat Pekerjaan BANK BTN KC BENGKULU JL. LETJEND SOEPRAPTO NO 07-08 RATU SAMBAN - KOTA BENGKULU 3821,I 10 Telepon Kantor 0736-20875 No.Facsimile tt Penghasilan Rata / Tahun J<fio Juta I roo Jr-sooJr D> soo a-w l)> 1M IL Sumber Pendanaan 'abungan J Pinlaman J Lainnya IJ Rekening yg dimiliki pada Bank 8IIV No.Rekening 00ffi7.A1.50.057803.5 14 NPWP 1 371 023003930003 Kewarganegaraan WNI I wNA, Sebutkan '16 Dokumen Foto Copy yang harus dilampirkan j a. Bila WNI :fiXIP lf WpWp b. Bila WNA : l) Passpor/KIMS/KITAS B, TERTANGGUNG PERUSAHAAN I YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH I LEMBAGA INTERNASIONAL I PERWAKILAN NEGARA ASING Berikan tanda x ntuk kotak pllihan anda 1 Nama I Alamat (Terkini) J Telepon Kantor No.Facsimile 4 Bidang Usaha I",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "ahmed_sanjaya_chunk3",
+        "index": 3,
+        "text": "371 023003930003 Kewarganegaraan WNI I wNA, Sebutkan '16 Dokumen Foto Copy yang harus dilampirkan j a. Bila WNI :fiXIP lf WpWp b. Bila WNA : l) Passpor/KIMS/KITAS B, TERTANGGUNG PERUSAHAAN I YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH I LEMBAGA INTERNASIONAL I PERWAKILAN NEGARA ASING Berikan tanda x ntuk kotak pllihan anda 1 Nama I Alamat (Terkini) J Telepon Kantor No.Facsimile 4 Bidang Usaha I Kegiatan No.lzin Usaha EJ Sumber Pendanaan l) Tabungan l) Pinlaman l) Lainnya 6 Rekening yg dimiliki pada Bank No.Rekening 7 Tempat Tanggal Pendirian __J_J_ 8 NPWP Skala Usaha I Dokumen Foto Copy yang harus dilampirkan : [] upwp [f tanda1artarPerusahaan/N/B D LaporunKeuanganTerkini,struHurMenelemen, I StUp t N,tS J *te Pendiian Perusahaan dan Perubahan Struktur Kepemilikian. Dakumen ldentttas J SuratKeterangan X SurafKuasadanSpeslmen tandatangan(*) * AnggotaDireksi() Domisiti f1 SX persetulu an pendiian peruuhaan dan l) lzin Bidang Kegiatan,Deskripsi Kegiatan, Struktur MenKeu pengurus {..\") Catatan : (-) Jika tidak ditandatangani oleh Direksi (-*) Perusahaan Non Mikro/Kecil (--.) Yayasan PEMEGANG KUASA {YANG MENANDATANGANI SPPA Berikan tanda x untuk kotak pilihan anda 10 Nama 11 Alamat (Tertini) Telp I HP t1 Tempat Tanggal Lahir _l_l_ I Usia thn 13 Jabatan dalam Perusahaan 14 15 lilomor KTP Jumlah Penghasilan/tahun NPWP l)11AA luh cJ> 10l. Jt-50AJt J> 500 Lt-',tU n, 1M to Rekening yg dimiliki pada Bank No.Rekening 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI , L KTP J NPWP b. Bila WNA .l) Passpar/KIMSlKIIAS l1l DPP/FORM,SPPA.03 l[14/08/2023] ,!,&\\H SURAT PERMINTAAN PENUTUPAN ASURANSI GEMPA BUMI INDONESIA 02. RINCIAN POLIS YANG MENUTUP ASURANSI KEBAKARAN : a Nomor Polis b Perusahaan Asuransi C Jangka Waktu Pertanggungan s/d _/_l_ th bt d Harga Pertanggungan Rp. 03. ALAMAT OBJEK YANG DITUTUP ASURANSI I OBJEK PERTANGGU}'IGAN PERUM PONDOK INDAH MERAPI BLOK C NO 09 KEL. TEBENG KEC. RATU AGUNG - KOTA BENGKULU 38223 04. RINCIAN KONTRUKSI BANGUNAN a Tinggi Bangunan 3.5 meter atau 01 Tingkat b Konstruksi strukiur Bangunan, bilamana ada Ll Besi saja [I Beion saja QQombinasi besi dan beton c Dinding Bangunan terbuat dari @rt, I Kayu I Bata dan Kayu 05. JANGKA WAKTU PERTANGGUNGAN 27 I 04 I 2426 s1d 27 I A4 ! 2427 01 th bl 06, NILAIOBJEKPERTANGGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN a Bangunan 130.000.000,- Rincian Harga Stock Barang Dagangan : - Bahan BakuiDasar Rp._ - Setengah Jadi Rp - Barang Jadi Rp _ / Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga tiap unit I item b Perabot Rumah Tangga C Peralatan & Mesln d Stock Barang Dagangan I-ain-lain TOTAL 130.000.000.- 07, PERNAHKAH MENGAJUKAN PERMOHONAN PENUTUPAN ASURANSI GEMPA But'llYANG BITOLAK OLEH PENANGGUNG tr yn JELASKAN: I rtonr 08. ALAMAT PENGIRIMAN POLIS b Alamat iL. LETJEND SOEPRAPTO NO 07-08 RATU SAMBAN - KOTA BENGKULU 38221 DENGAN INI KAMI MENYATAKAN BAHWA: 1\" KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTMN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3 PERTANGGUNGAN INI HANYAAKAN BERLAKU SETELAH ADANYA",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "ahmed_sanjaya_chunk4",
+        "index": 4,
+        "text": "RATU SAMBAN - KOTA BENGKULU 38221 DENGAN INI KAMI MENYATAKAN BAHWA: 1\" KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTMN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3 PERTANGGUNGAN INI HANYAAKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAKASURANSI 4, SAYASETUJU PENUTUPAN IN' DILAKUKA$I OLEH PERUSAHAAN ASURANS REKANAN PT BINASENTRA PURNA YAITU : BINAGRIYA UPAKARA Benokrrlrr 27 Aarl 2426 (AYEP FTRMAN ) cqs ( AHMED SANJAYA ) DPPIFORM-SPPA-03 I[1 4/0812023] DIISIOLEH PERUSAHAAN d Nomor Polis Catatan : b Besarnya Fremi t2l Kepada PT. BI",
+        "n_words": 112
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 2,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/AHMED SANJAYA /foto/foto1.png",
+        "width": 513,
+        "height": 308,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/ahmed_sanjaya/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/AHMED SANJAYA /foto/foto2.png",
+        "width": 513,
+        "height": 308,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/ahmed_sanjaya/foto2.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "ahmed_sanjaya",
+    "query": "kantor rumah pasar mesin",
+    "kelas_konstruksi": 2,
+    "query_source": "text",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "2976",
+        "keterangan": "Dwelling houses not classified as shop houses (ruko) not exceeding 3 storeys",
+        "score": 63.73626373626374,
+        "keyword_overlap": 0.4,
+        "rerank_score": 52.24
+      },
+      {
+        "kode": "2977",
+        "keterangan": "Dwelling houses buildings floating on the river/sea shore (regardless of constructional class)",
+        "score": 62.56410256410256,
+        "keyword_overlap": 0.4,
+        "rerank_score": 51.54
+      },
+      {
+        "kode": "29761",
+        "keterangan": "Dwelling house for boarding house/kos- kosan",
+        "score": 62.4390243902439,
+        "keyword_overlap": 0.4,
+        "rerank_score": 51.46
+      },
+      {
+        "kode": "2975",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
+        "score": 53.84615384615385,
+        "keyword_overlap": 0.3,
+        "rerank_score": 42.81
+      },
+      {
+        "kode": "2973",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
+        "score": 53.271028037383175,
+        "keyword_overlap": 0.3,
+        "rerank_score": 42.46
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "low",
+    "klausul_khusus": "1. All Other Contents Clause (Max IDR 10,000,000.00 a.o.a and in aggregate)\n2. Alteration Clause\n3. Appraisement Clause (10% of TSI)\n4. Architects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n5. Asbestos Exclusion Clause\n6. 7. 9. Automatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nAutomatic Renewal Clause (as per Wording PAR)\n8. Average Relief Clause (85%)\nAwnings, Blinds, Signs, or Other Outdoor Fittings of Every Description Clause\n10. Banker Clause\n11. 12. Brand and Label Clause (Stock Only)\nBroad and Pair Set Clause\n13. Cancellation 30 Days Clause\n14. Capital Addition Clause (10% of TSI)\n15. Civil Authorities Clause\n16. Claim Settlement Clause (30 day's)\n17. Communicable Disease Exclusion - LMA 5393\n18. Computer Record Clause (10% of Claim, Max. IDR 5,000,000.00)\n19. Cost of Re-erection Clause\n20. Cost of Rewriting and Claim Preparation Clause (5% of Claim, Max. IDR 50,000,000.00)\n21. Cyber Exclusion Clause - NMA 2915\n22. Cyber Loss Limited Exclusion Clause - LMA 5410\n23. Designation Clause\n24. Dispute Clause\n25. Duties and Tax Clause (limit 0.5% of SI)\n26. Electrical Installation Clause\n27. 28. Electrical Short Circuit Clause (As per PSAKI)\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n29. Errors and Omissions Clause\n30. Expediting Expense Clause (5% of Claim)\n31. 32. 33. Extra Contractual Obligation Exclusion Clause\nFire Brigades Clause (5% of TSI or IDR. 50,000,000.00 Whichever is lesser)\nFire Extinguishing Clause (5% of TSI or IDR 50,000,000.00 Whichever is lesser)\n34. General Interest Clause\n35. 36. 37. Impact by Own Vehicle Clause\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n38. Internal Removal Clause\n39. 40. 41. 42. Loss Notification Clause (30 days)\nLoss of Damaged Good Clause (Stock Only)\nloss ratio nil in the past 5 years\nMinor Alteration and Repair Clause (2.5% of TSI or IDR. 50,000,000.00 Whichever is\nlesser)\n43. Misdescription Clause\n44. NOMINATED LOSS ADJUSTERS CLAUSE\n- PT. Mc Larcens Young Internasional Indonesia\n- PT. Utama Nilai Sentosa\n- PT. Royal Conocean International Adjusment\n- PT. Axis International Indonesia\n45. Notification Clause\n46. 48. Nuclear Energy Risks Excl. Clause 1994 – NMA 1975 (a)\n47. Outbuilding Clause\nPayment on Account Clause (25%)\n49. Premises Clause\n50. Property Damage Clause\n51. Prorata Return Premium Clause (subject to no claim)\n52. Public Authorities Clause\n53. Reinstatement Value Clause\n54. 55. Removal of Debris Clause (10% of CLAIM)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement (4.1B)\n56. Sanction Limitation Exclusion Clause\n57. Seepage and Pollution Risk – NMA 1685\n58. Seepage and Pollution Risks\n59. Selling Price Clause\n60. Services Clause\n61. 62. 63. 64. Special Electrical Short Circuit Clause (Max. IDR 50,000,000.00)\nSprinkler Leakage Clause (if any)\nSTNC up to binding date\nStock Declaration Clause (75%) if any\n65. Structural Alteration Clause\n66. 67. 68. 69. Temporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nTerrorism and Sabotage Exclusion Clause\nTime Adjustment Clause (72 hours) - for TSFWD\nTransmission & Distribution Lines Exclusion Clause\n70. Vehicle Impact Clause (5% of TSI, Max IDR 25,000,000.00)\n71. Vehicle Load Clause\n72. War and Civil War Exclusion Clause - NMA 464\n73. Workmen's Clause\n74. WPC 60 days sejak tanggal terbit Polis",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "low",
+    "risk_source": "label",
+    "deductible": "10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian",
+    "subjectivity": [],
+    "extensions": [
+      "Automatic Renewal Clause",
+      "Minor Alteration and Repair Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian\n\nPerluasan jaminan:\n  - Automatic Renewal Clause\n  - Minor Alteration and Repair Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.2638351321220398,
+    "prob_medium": 0.32767143845558167,
+    "prob_high": 0.4084934890270233,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/ahmed_sanjaya.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5723,
+    "damage_severity_score": 0.4085,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

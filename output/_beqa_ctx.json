@@ -1,0 +1,102 @@
+[
+ {
+  "case_id": "bhaskara_alfanoya",
+  "nama_objek": "Bhaskara Alfanoya",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": "Sebutkan bila ada penggunaan lain selain",
+  "kelas_konstruksi": 1,
+  "nilai": 300000000,
+  "n_foto": 7
+ },
+ {
+  "case_id": "hotel_teraskita_jakarta",
+  "nama_objek": "Hotel Teraskita Jakarta",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": null,
+  "kelas_konstruksi": 2,
+  "nilai": null,
+  "n_foto": 10
+ },
+ {
+  "case_id": "pt_addni_technologi",
+  "nama_objek": "PT Addni Technologi",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": null,
+  "kelas_konstruksi": 2,
+  "nilai": null,
+  "n_foto": 4
+ },
+ {
+  "case_id": "pt_bank_tabungan_negara_kanwil_jawa_barat",
+  "nama_objek": "PT Bank Tabungan Negara Kanwil Jawa Barat",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": "Per caphun",
+  "kelas_konstruksi": 2,
+  "nilai": null,
+  "n_foto": 6
+ },
+ {
+  "case_id": "pt_bank_tabungan_negara_kc_agung_sendayu",
+  "nama_objek": "PT Bank Tabungan Negara Kc Agung Sendayu",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": "MS TAULANT",
+  "kelas_konstruksi": 2,
+  "nilai": null,
+  "n_foto": 4
+ },
+ {
+  "case_id": "pt_bank_tabungan_negara_persero_tbk_kantor_cabang_bumi_serpong_damai",
+  "nama_objek": "PT BANK TABUNGAN NEGARA (PERSERO) TBK KANTOR CABANG BUMI SERPONG DAMAI",
+  "okupasi_kode": "2976",
+  "okupasi_ket": "Dwelling houses not classified as shop houses (ruko) not exceeding 3 storeys",
+  "okupasi_teks": null,
+  "kelas_konstruksi": 2,
+  "nilai": null,
+  "n_foto": 3
+ },
+ {
+  "case_id": "pt_btn_kc_jakarta_cawang",
+  "nama_objek": "PT BTN Kc Jakarta Cawang",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": "Sebutkan bila ada penggunaan lain selain",
+  "kelas_konstruksi": 2,
+  "nilai": null,
+  "n_foto": 5
+ },
+ {
+  "case_id": "sherly_luvita",
+  "nama_objek": "Sherly Luvita",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": "BA",
+  "kelas_konstruksi": 2,
+  "nilai": null,
+  "n_foto": 6
+ },
+ {
+  "case_id": "yayasan_al_ahkam",
+  "nama_objek": "Yayasan AL Ahkam",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": "DAPUR MBG",
+  "kelas_konstruksi": 2,
+  "nilai": 2714535000,
+  "n_foto": 10
+ },
+ {
+  "case_id": "yayasan_santika_bakti_bergizi",
+  "nama_objek": "Yayasan Santika Bakti Bergizi",
+  "okupasi_kode": null,
+  "okupasi_ket": null,
+  "okupasi_teks": "DAPUR MBG",
+  "kelas_konstruksi": 2,
+  "nilai": null,
+  "n_foto": 3
+ }
+]

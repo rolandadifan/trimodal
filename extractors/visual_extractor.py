@@ -30,6 +30,25 @@ from ..utils.logging_conf import get_logger
 log = get_logger(__name__)
 
 
+# Leksikon untuk menebak JENIS foto sesuai Bab III (eksterior, interior,
+# proteksi kebakaran, lingkungan). Best-effort dari nama file; "unknown" bila
+# tak terdeteksi (banyak file bernama generik foto1..N).
+_TYPE_KEYWORDS = {
+    "eksterior": ("ekster", "exterior", "tampak", "depan", "fasad", "facade", "gedung", "atap", "roof"),
+    "interior": ("interior", "dalam", "ruang", "lobby", "lobi", "lift", "plafon", "lantai", "kamar", "office"),
+    "proteksi_kebakaran": ("apar", "hydrant", "hidran", "fire", "kebakaran", "sprinkler", "smoke", "alarm", "proteksi"),
+    "lingkungan": ("lingkungan", "sekitar", "jalan", "akses", "halaman", "parkir", "environment"),
+}
+
+
+def classify_image_type(filename: str) -> str:
+    low = filename.lower()
+    for t, kws in _TYPE_KEYWORDS.items():
+        if any(k in low for k in kws):
+            return t
+    return "unknown"
+
+
 @dataclasses.dataclass
 class ImageRecord:
     filename: str
@@ -37,6 +56,7 @@ class ImageRecord:
     width: int
     height: int
     ok: bool
+    image_type: str = "unknown"        # eksterior|interior|proteksi_kebakaran|lingkungan|unknown
     preprocessed_path: str | None = None
     error: str | None = None
 
@@ -57,10 +77,19 @@ class VisualExtractor:
         self.cfg = cfg or config.VisualConfig()
         self.preprocessed_root = preprocessed_root
 
-    def _preprocess_array(self, img: Image.Image) -> np.ndarray:
-        """Resize -> [0,1] -> normalisasi ImageNet -> CHW float32."""
+    def _preprocess_array(self, img: Image.Image, augment: bool = False) -> np.ndarray:
+        """Resize 224x224 -> [0,1] -> normalisasi ImageNet -> CHW float32.
+
+        Bila augment=True, terapkan rotasi ringan (Bab III) untuk memperkaya data
+        latih. Untuk ekstraksi fitur deterministik, augment=False (default).
+        """
         size = self.cfg.image_size
-        img = ImageOps.exif_transpose(img).convert("RGB").resize((size, size))
+        img = ImageOps.exif_transpose(img).convert("RGB")
+        if augment and self.cfg.augment:
+            import random
+            deg = random.uniform(-self.cfg.augment_rotation_deg, self.cfg.augment_rotation_deg)
+            img = img.rotate(deg, resample=Image.BILINEAR, expand=False)
+        img = img.resize((size, size))
         arr = np.asarray(img, dtype=np.float32) / 255.0           # HWC, [0,1]
         mean = np.array(self.cfg.mean, dtype=np.float32)
         std = np.array(self.cfg.std, dtype=np.float32)
@@ -80,7 +109,8 @@ class VisualExtractor:
                 with Image.open(p) as img:
                     w, h = img.size
                     rec = ImageRecord(filename=p.name, path=str(p),
-                                      width=w, height=h, ok=True)
+                                      width=w, height=h, ok=True,
+                                      image_type=classify_image_type(p.name))
                     if out_dir is not None:
                         arr = self._preprocess_array(img)
                         npy = out_dir / f"foto{idx}.npy"

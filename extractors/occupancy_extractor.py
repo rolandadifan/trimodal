@@ -89,7 +89,9 @@ _STOP = {"dan", "atau", "the", "of", "and", "or", "pt", "untuk", "dengan", "di"}
 class OccupancyCandidate:
     kode: str
     keterangan: str
-    score: float
+    score: float                     # skor fuzzy token_set_ratio (0-100)
+    keyword_overlap: float = 0.0     # rasio kata-kunci jenis bangunan yang cocok (0-1)
+    rerank_score: float = 0.0        # skor gabungan fuzzy + overlap (dasar pemeringkatan)
 
 
 @dataclasses.dataclass
@@ -100,7 +102,8 @@ class CaseOccupancy:
     query_source: str = "none"       # asal query: label | text | nama_kasus | none
     matched_kode: str | None = None
     matched_keterangan: str | None = None
-    score: float = 0.0
+    score: float = 0.0               # skor fuzzy kandidat terpilih
+    rerank_score: float = 0.0        # skor gabungan (fuzzy+overlap) kandidat terpilih
     tarif_bawah: float | None = None  # tarif (‰) sesuai kelas konstruksi
     tarif_atas: float | None = None
     candidates: list[OccupancyCandidate] = dataclasses.field(default_factory=list)
@@ -146,6 +149,20 @@ class OccupancyExtractor:
                 extra.append(v)
         return (norm + " " + " ".join(extra)).strip()
 
+    def _anchor_tokens(self, raw: str) -> set[str]:
+        """Kumpulan token 'jangkar' dari ekspansi kata-kunci jenis bangunan.
+
+        Dipakai untuk re-ranking: kandidat kode yang keterangannya memuat token
+        ini (mis. 'warehouse', 'hotel', 'apartment') diberi bobot lebih, sehingga
+        kode yang relevan secara semantik naik ke atas walau skor fuzzy mirip.
+        """
+        low = raw.lower()
+        toks: set[str] = set()
+        for k, v in _KEYWORD_MAP.items():
+            if re.search(r"\b" + re.escape(k) + r"\b", low):
+                toks.update(self._normalize(v).split())
+        return toks
+
     def _keywords_in(self, text: str) -> list[str]:
         """Saring kata kunci jenis bangunan yang muncul di teks (leksikon = kunci _KEYWORD_MAP)."""
         if not text:
@@ -189,33 +206,63 @@ class OccupancyExtractor:
             return result
 
         query = self._expand_query(query_text)
-        matches = process.extract(
+        anchors = self._anchor_tokens(query_text)
+
+        # Ambil kolam kandidat lebih besar dulu, lalu re-rank dengan overlap kata-kunci.
+        pool = process.extract(
             query, self._choices,
             scorer=fuzz.token_set_ratio,
-            limit=self.cfg.top_k_candidates,
+            limit=max(15, self.cfg.top_k_candidates * 3),
         )
-        # matches: list[(keterangan_norm, score, kode)]
-        for _, score, kode in matches:
+        # pool: list[(keterangan_norm, score, kode)]
+        cand: list[OccupancyCandidate] = []
+        for choice_norm, score, kode in pool:
             code = self.ref.get(kode)
-            result.candidates.append(
-                OccupancyCandidate(kode=kode, keterangan=code.keterangan, score=float(score))
-            )
+            # overlap = berapa banyak token jangkar muncul di keterangan kode
+            if anchors:
+                ctoks = set(choice_norm.split())
+                overlap = len(anchors & ctoks) / len(anchors)
+            else:
+                overlap = 0.0
+            rerank = 0.6 * float(score) + overlap * self.cfg.rerank_keyword_weight
+            cand.append(OccupancyCandidate(
+                kode=kode, keterangan=code.keterangan, score=float(score),
+                keyword_overlap=round(overlap, 3), rerank_score=round(rerank, 2),
+            ))
 
-        if result.candidates and result.candidates[0].score >= self.cfg.min_match_score:
-            best = result.candidates[0]
+        # Urutkan ulang berdasarkan skor gabungan, simpan top_k teratas.
+        cand.sort(key=lambda c: c.rerank_score, reverse=True)
+        result.candidates = cand[: self.cfg.top_k_candidates]
+
+        # Ambang penerimaan SADAR-SUMBER: query dari nama kasus paling tak tepercaya.
+        threshold = (self.cfg.min_score_name_only if source == "nama_kasus"
+                     else self.cfg.min_match_score)
+        best = result.candidates[0] if result.candidates else None
+        # Diterima bila skor gabungan >= ambang. Untuk nama_kasus tanpa overlap
+        # kata-kunci sama sekali, butuh skor fuzzy sangat tinggi (>=85) agar diterima.
+        accept = bool(best) and best.rerank_score >= threshold
+        if (best and source == "nama_kasus" and best.keyword_overlap == 0.0
+                and best.score < 85.0):
+            accept = False
+
+        if accept:
             code = self.ref.get(best.kode)
             tarif = code.tarif_kelas(kelas) or code.tarif_kelas(1)
             result.matched = True
             result.matched_kode = best.kode
             result.matched_keterangan = best.keterangan
             result.score = best.score
+            result.rerank_score = best.rerank_score
             if tarif:
                 result.tarif_bawah, result.tarif_atas = tarif
-            log.info("  kasus '%s' okupasi -> %s '%s' (skor %.0f, sumber=%s, K%d, tarif %s-%s)",
-                     case_id, best.kode, best.keterangan[:38], best.score, source, kelas,
+            log.info("  kasus '%s' okupasi -> %s '%s' (fuzzy %.0f, gabungan %.0f, overlap %.0f%%, "
+                     "sumber=%s, K%d, tarif %s-%s)",
+                     case_id, best.kode, best.keterangan[:38], best.score, best.rerank_score,
+                     best.keyword_overlap * 100, source, kelas,
                      result.tarif_bawah, result.tarif_atas)
         else:
-            top = result.candidates[0].score if result.candidates else 0
-            log.warning("  kasus '%s' okupasi tak match meyakinkan (sumber=%s, skor tertinggi %.0f)",
-                        case_id, source, top)
+            top = best.rerank_score if best else 0
+            log.warning("  kasus '%s' okupasi tak match meyakinkan (sumber=%s, skor gabungan tertinggi %.0f "
+                        "< ambang %.0f) -> perlu verifikasi manual",
+                        case_id, source, top, threshold)
         return result

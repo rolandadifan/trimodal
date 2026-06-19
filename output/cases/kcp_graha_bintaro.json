@@ -1,0 +1,213 @@
+{
+  "case_id": "kcp_graha_bintaro",
+  "nama_objek": "KCP Graha Bintaro ",
+  "status": "complete",
+  "missing": [],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "ocr",
+        "n_ocr_pages": 3
+      }
+    ],
+    "entities": {
+      "okupasi_teks": ") Kantor operasional",
+      "jenis_konstruksi": {
+        "lantai": "B DINDING",
+        "dinding": "CATATAN",
+        "atap": "KEANGKAATP"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": 656370000,
+      "catatan_surveyor": [
+        "Kebakaran dengan data sebagai berikut :",
+        "Catatan: (\") Perusahaan Non Mikro/ Kecil (“”) Yayasan :",
+        "OBJEK PERTANGGUNGAN — HARGA PERTANGGUNGAN CATATAN",
+        "Catatan :",
+        "KEBAKARAN/PELEDAKAN DLL)",
+        "a Risiko Gempa Bumi & Tsunami Aya Omar",
+        "b Hydrant -",
+        "e Mobil Pemadam Kebakaran -",
+        "f Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor) 1"
+      ]
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "kcp_graha_bintaro_chunk0",
+        "index": 0,
+        "text": "Pal Ir PT. BINASENTRA PURNA KONSULTAN DAN PIALANG ASURANSI DIISI OLEH PT. BINASENTRA PURNA $ Jl. Dr. Saharjo No.52 Pasar Manggis Setiabudi Jakarta Selatan 12970 Phone : (021) 23113915 (Hunting) Fax : (021) 23113916 NOMOR SPPA ——---- E-mail : bsp@binasentra.co.id : Website : www.binasentra.co.id SURAT PERMINTAAN PENUTUPAN ASURANSI PROPERTY ALL RISK (PAR) Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran dengan data sebagai berikut : O1. KANTOR PUSAT / KANTOR CABANG / KANTOR CABANG PEMBANTU / KANTOR KAS : 1 Nama KCP GRAHA PARAMITA II BINTARO 2 Alamat (Terkini) Graha Paramita II Bintaro Unit 1st Floor Cafe dan 2”4 Floor Cafe Jl. Boulevard Bintaro Jaya Kel. Pondok Pucung Kota Tangerang Selatan 3 Telepon Kantor 021-22215981 No.Facsimile 4 BidangUsaha / Kegiatan Perbankan No.Izin Usaha 5 Sumber Pendanaan N Tabungan Dl Pinjaman O Lainnya 6 Rekening yg dimiliki pada Bank No.Rekening (7 Tempat Tanggal Pendirian Tangerang Selatan 02/Juni/2025 8 NPWP ngga 9 Dokumen Foto Copy yang harus dilampirkan : UI wpwp O Tanda Daftar Perusahaan CJ Laporan Keuangan Terkini, Struktur Menejemen, O sup DD Akte Pendirian Perusahaan dan Perubahan Struktur Kepemilikian, Dokumen Identitas OI suratketerangan — LI Lainnya, Sebutkan Anggota Direksi (\") Domisili DO SPersetujuan Pendiiian Perusahaan dari 'D zin Bidang Keglatan,Deskripsi Kegiatan, Menkeu Struktur Pengurus (“”) Catatan: (\") Perusahaan Non Mikro/ Kecil (“”) Yayasan : PEMEGANG KUASA (YANG MENANDATANGANI SPPA INI) Berikan tanda x untuk kotak pilihan anda 10 kana 5 Wendy Hutabi ”— me WAP 11 Alamat (Terkini) Ul. Kenanga Blok I No. 39 Perumnas Bandar Jaya Lahat RT 0002 RW 004 Kel. Bandar Jaya Kec. Lahat Sumatera Selatan En Tetp/HP 082132327896 12 Tempat Tanggal Lahir Lahat 05/Oktober/1992 Usia 33 thn 13 Jabatan dalam Perusahaan DBM Service & Collection 14 NomorKTP 1604100510920001 NPWP 15 Jumlah Penghasilan/tahun Os100uta V2 1001-5001 DOrs00on-1m Or1m 1 Rekening yg dimiliki pada Bank No.Rekening Dokumen Foto Copyyang harus dilampirkan a. Bila WNI: V A7P LI NPWP b. Bila WNI: CJ Passpor/KIMS/KITAS 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK KCP GRAHA PARAMITA II BINTARO PERTANGGUNGAN F 03. PENGGUNAAN BANGUNAN (OKUPASI ) Kantor operasional 04. ALAMAT OBJEK PERTANGGUNGAN Graha Paramita II Bintaro Unit 1st Floor Cafe dan 2”4 Floor Cafe Jl. Boulevard Bintaro Jaya Kel. Pondok Pucung Kota Tangerang Selatan 05. RUANG LINGKUP BISNIS TERTANGGUNG Perbankan 06. KEDUDUKAN HUKUM TERTANGGUNG DENGAN OBJEK Perseroan Terbatas PERTANGGUNGAN maan ——— BTN KC BINTARO JAYA : 07. PIHAK PIHAK YANG BERKEPENTINGAN TERHADAP OBJEK DEDTAMPPIINPAN 08. NILAI OBJEK PERTANGGUNGAN : 09. PERIODE ASURANSI OBJEK PERTANGGUNGAN — HARGA PERTANGGUNGAN CATATAN a Bangunan Rp. 656.370.000,- Y Rincian dapat dibuat dalam lampiran tersendiri baik EA — 4—m —— enai jumlah harga tiap unit / item b menta Msi c Uang Sewa Rp. 641.844.000,- @ Lain-lain 01/Jan/2026 sid 01/Jan/2027 Lo. th. —I 10. URAIAN OBJEK PERTANGGUNGAN (Wajib dilampirkan dengan gambar/foto/layout/ denah bangunan lengkap dengan jarak & ukurannya) 2 Lantai b Dinding Catatan : —— Hebel diplesteri aci, kaca PVC c Atap KeangkaAtp d 11. POSISI BANGUNAN TERHADAP AREA SEKITARNYA Sebelah Kiri Sebelah Kanan Sebelah Depan Sebelah Belakang 12. DALAM 5 TAHUN TERAKHIR PERNAHKAH OBJEK PERTANGGUNGAN MENGALAMI KERUGIAN/ KERUSAKAN KARENA SUATU PERISTIWA KECELAKAAN",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "kcp_graha_bintaro_chunk1",
+        "index": 1,
+        "text": "01/Jan/2027 Lo. th. —I 10. URAIAN OBJEK PERTANGGUNGAN (Wajib dilampirkan dengan gambar/foto/layout/ denah bangunan lengkap dengan jarak & ukurannya) 2 Lantai b Dinding Catatan : —— Hebel diplesteri aci, kaca PVC c Atap KeangkaAtp d 11. POSISI BANGUNAN TERHADAP AREA SEKITARNYA Sebelah Kiri Sebelah Kanan Sebelah Depan Sebelah Belakang 12. DALAM 5 TAHUN TERAKHIR PERNAHKAH OBJEK PERTANGGUNGAN MENGALAMI KERUGIAN/ KERUSAKAN KARENA SUATU PERISTIWA KECELAKAAN (SEPERTI KEBAKARAN/PELEDAKAN DLL) b.Jumlah Rp. 13. PERLUASAN JAMINAN ASURANSI PAR YANG DIKEHENDAKI a Risiko Gempa Bumi & Tsunami Aya Omar i i fP: i berdiri Lampirkan Laporan Keua b Tn Interruption (Loss Of Profit) mulai berdiri Du Omar mpirkan Laporan Keuangan 3 (tiga) tahun terakhir c Third Party Liabiliti Kerusakan Harta Benda vya Omoar Insurance untuk maksimum jumlahganti rugi Luka Badan/kematian Oa Onoar 14. ALAT PEMADAM YANG TERSEDIA JUMLAH UNIT a Sprinkler b Hydrant - c Tabung Pemadam 2 d Water Supply - e Mobil Pemadam Kebakaran - f Alat Peringatan Dini Bahaya Kebakaran (Smoke Detektor) 1 15, APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN Dva N TIDAK PADA PERUSAHAAN ASURANSI LAIN Jika YA, Isikan data dibawah ini : a. Nama b.JangkaWaktu 7 7 “ya 7 7” 16. ALAMAT PENGIRIMAN POLIS Wendy Hutabri Sa Aa an 5 Telp/ HP 021-22215981 CBD Bintaro Blok B7 No. A3-04 Kel Pondok Jaya Kec. Pondok Aren Tangerang Selatan DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA Mengetahui, ( WENDY HUTABRI )",
+        "n_words": 299
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 3,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/KCP Graha Bintaro /foto/foto1.png",
+        "width": 550,
+        "height": 737,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/kcp_graha_bintaro/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/KCP Graha Bintaro /foto/foto2.png",
+        "width": 550,
+        "height": 737,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/kcp_graha_bintaro/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/KCP Graha Bintaro /foto/foto3.png",
+        "width": 550,
+        "height": 737,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/kcp_graha_bintaro/foto3.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "kcp_graha_bintaro",
+    "query": ") Kantor operasional",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": "2971",
+    "matched_keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
+    "score": 70.76923076923077,
+    "rerank_score": 77.46,
+    "tarif_bawah": 0.497,
+    "tarif_atas": 0.621,
+    "candidates": [
+      {
+        "kode": "2971",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
+        "score": 70.76923076923077,
+        "keyword_overlap": 1.0,
+        "rerank_score": 77.46
+      },
+      {
+        "kode": "2972",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
+        "score": 70.76923076923077,
+        "keyword_overlap": 1.0,
+        "rerank_score": 77.46
+      },
+      {
+        "kode": "2973",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
+        "score": 70.76923076923077,
+        "keyword_overlap": 1.0,
+        "rerank_score": 77.46
+      },
+      {
+        "kode": "2975",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
+        "score": 70.76923076923077,
+        "keyword_overlap": 1.0,
+        "rerank_score": 77.46
+      },
+      {
+        "kode": "2978",
+        "keterangan": "Independent analytical laboratories",
+        "score": 60.215053763440864,
+        "keyword_overlap": 0.667,
+        "rerank_score": 59.46
+      }
+    ],
+    "matched": true
+  },
+  "label": {
+    "kelas_risiko": "medium",
+    "klausul_khusus": "1. Alteration Clause\n2. 3. Appraisement Clause (5% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n4. Automatic Renewal Clause\n5. Average Relief Clause (85%)\n6. Awnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR.\n25,000,000 any one occurrence)\n7. 8. Bursting / Overflowing of Water Tanks Endorsement\nCapital Additions Clause (Max 10% of TSI)\n9. Civil Authorities Clause\n10. 11. 12. Claim Preparation and Cost of Rewriting Records Clause\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nCommunicable Disease Endorsement - LMA 5393\n13. Cost of Re-erection Clause\n14. Cyber Exclusion Clause - NMA 2915\n15. Designation of Property Clause\n16. DISPUTE CLAUSE (AAUI No.16/AAUI/2012)\n17. Electronic Date Recognition Endorsement A; NMA 2008 11/12/1997\n18. Employee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n19. Fire Brigade Charge Clause (Max 5% of TSI)\n20. Fire Extinguishing Cost Clause (Max 5% of TSI)\n21. General Interest Clause\n22. Impact by Own Vehicle Clause\n23. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n24. Loss Notification Clause (90 days)\n25. Minor Alterations and Repairs Clause\n26. Misdescription Clause\n27. New Replacement Value Clause\n28. Nominated Loss Adjuster:\n- PT McLarens Indonesia\n- PT Utama Nilai Sentosa\n- PT Royal Conocean International Adjustment\n- PT Axist International Indonesia\n29. Notification Clause\n30. Nuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n31. Outbuilding Clause\n32. Public Authorities Clause\n33. 34. 35. Removal of Debris Clause (Max. 10% of TSI)\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nSeepage and Pollution Risks - NMA 1685\nBusiness Licenses MOF Reg.\nBroker Membership Reg.\nKEP-514/KMK.017/1994\n031-1988/APPARINDO\n36. Services Clause\n37. Special Electrical Short Circuit Clause\n38. Structural Alteration Clause\n39. Terrorism and Sabotage Exclusion\n40. TIME ADJUSTMENT CLAUSE (72 HOURS)\n41. Transmission and Distribution Lines Exclusion Clause\n42. War and Civil War Exclusion Clause - NMA 464\n43. Workmen’s Clause\n44. WPC 60 days sejak tanggal terbit Polis\n45. xxxx STNC UP TO 18.12.2025",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause",
+      "Loss of Rent Clause",
+      "Public Authorities Clause",
+      "Bankers Clause",
+      "All Other Contents (limit agregat)"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [
+      "hotel|penginapan|apartemen|apartment|kondominium",
+      "bank|kantor|office|finansial"
+    ],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n  - Loss of Rent Clause\n  - Public Authorities Clause\n  - Bankers Clause\n  - All Other Contents (limit agregat)\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "medium",
+    "prob_low": 0.24074576795101166,
+    "prob_medium": 0.5017810463905334,
+    "prob_high": 0.25747326016426086,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/kcp_graha_bintaro.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5084,
+    "damage_severity_score": 0.2575,
+    "damage_level": "minor",
+    "risk_visual": "medium",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "case_id": "reffendi_novianto",
+  "nama_objek": "Reffendi Novianto",
+  "status": "partial",
+  "missing": [
+    "foto<3",
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "ocr",
+        "n_ocr_pages": 3
+      }
+    ],
+    "entities": {
+      "okupasi_teks": ") Ikanror HUB Express",
+      "jenis_konstruksi": {
+        "lantai": "IKERAWUE",
+        "atap": "OR BETON"
+      },
+      "kelas_konstruksi": 1,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "Catatan : (\") Jika tidak ditandatangani oleh Direksi — (\"\") Perusahaan Non MikroKecil ( \"“) Yayasan”",
+        "OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN”",
+        "b 2 Pemaparan Tangga 2 0 1 - Bahan Baku/Dasar Rp... adam",
+        "Catatan :",
+        "(SEPERTI KEBAKARAN/PELEDAKAN DLL) 55“ —)",
+        "a Risiko Gempa Bumi & Tsunami 0 YA Cemuoar",
+        "Mobil Pemadam Kebakaran",
+        "Alat Peringatan Dini Bahaya Kebakaran (S (Smoke Detektor)",
+        "Nomor Polis AN ' Catatan :"
+      ]
+    },
+    "n_chunks": 3,
+    "chunks": [
+      {
+        "chunk_id": "reffendi_novianto_chunk0",
+        "index": 0,
+        "text": "PT. BINASENTRA PURNA INSURANCE BROKER KONSULTAN DAN PIALANG ASURANSI Lea NO. IZIN OJK : SIAKMK.217/1994 DIISI OLEH PT. BINASENTRA PURNA INSURANCE BROKER lbsp Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 2232 3915 (Hunting) Fax : (021) 2232 3916 NOMOR SPPA - Email : bsp@binasentra.co.id Website : www.binasentra.co.id Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asurarsi C4 dengan data sebagai berikut : 01. IDENTITAS TERTANGGUNG : A TERTANGGUNG PERORANGAN . Bernkan tanda x untuk kotek pilihan enda 1 Nama Rerrewi Nowan — 2 Jenis Kelamin (ui O Perempuan Status Iekewin 0 Tidak 3 Tempat Tanggal Lahir BANYUWANGI 0 2 Di 17 02. (go. Usia A.A tan 4 NomorKTP 33A6202910003 5 Alamat sesuai KTP Dk Candi Jawi No.03 Ptooi/ RW 001 kel: Tamancaru Do Iketi Lanyuwangi Kato: Bany, 6 Alamat Rumah (Terkini) Perumahan “Nara braunjayg Bor Metatt No: CI ka. Masa —kakungan kec Etugal, Kay. Ban NN 1 TeleponRumah No HP 08522021242 B Pekerjaan D0 IKARYANAN Swasta 9 Alamat Pekerjaan rumahan Ttara WrautJaya Bok Mela No-9 Kel. Tn NE ge. Clagah Kab: Lanyuwang. 10 Telepon Kantor No.Fecsimile Nag — PE ih) Penghasilan Rata / Tahun Ox 100 Juta Bs 100 t- sa O»500 d- IM. Os1M 12 ” Sumber Pendanaan . Dotabungan 0 Pinjaman “ OLeinnya Me 13 18 Rekening yg dimiliki pada Bank BCA NoRekening 1800879 144 1 NPWP 0 Ika: Pes. 091. o-taI 00 H. 15 Kewarganegaraan . wi DO WA Sebutkan 16 Dokumen Foto Copyyangharusdilampirkan a. Bila WNI: BeaTP UnPwP D. Bila WNA : Di Passpor/KiMS/KITAS B. TERTANGGUNG PERUSAHAAN YAYASAN LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL PERWAKILAN NEGARA ASING : Berikan tanda » untuk ketac piihangnda. 1 Nama 2 ' Alamat (Terkini) 3 Telepon Kantor AN — NoFacsimie INN 4 Bidang Usaha/Kegiatan Nolzin Usaha r Na 0 ! 5 Sumber Pendanaan” O Tabungan 0 Pinjaman . 0 kainnya 5 6 Rekening yg dimiliki pada Bank 7. Tempat Tanggal Pendirian TEA TN PAN “8 NPWP og 9g ! Dokumen Foto Copy yang harus dilampirkan. : Ol nPwP O Tanda Daftar Perusahaan /NIB ID Laporan Keuangan Terkini, Struktur Menejemen. O siuP/NiB LO Akte Pendirian Perusahaan dan Perubahan Struktur Kepemilikian, Dokumen Identitas O Surat Keterangan — LI Surat Kuasa dan Spesimen tanda tangan (\") Anggota Direksi (\") Domisili DD SK Persetujuan Pendirian Perusahaan dari DD izin Bidang Keaistan, Deskso: Keyiean Sulit MenKeu Pengurus (\"1 Catatan : (\") Jika tidak ditandatangani oleh Direksi — (\"\") Perusahaan Non MikroKecil ( \"“) Yayasan” PEMEGANG KUASA (YANG MENANDATANGANI SPPA INI) IN ... Berikan tanda x untuk kotak pil ihan anda 0 10 Nama (Reerena NDutAnTo 11 Alamat (Terkini) ' rumahan Trara Brautjayp Noor Melapi No: g ee. 0... bawungan kec: Glagah”. Tep/HP (OBSABLDDIAIT 12 Tempat Tangga Lahir Dem twauEi . — EN A /03/ Maa Usia AA thn 18 Jabatan dalam Perusahaan — 0 PN TN Ka h 14 Nomor KTP 38101621 0291 0003 NPwp ba: OOS-D31.O-k27-000 1 Jumlah Penghasilan/tahun Ox 100 Juta Ice 100 It- 500at im) 50 500 dt-1M O-1M 0 16 Rekening yg dimiliki pada Bank ” WCA NoRekering 190097911 — 17 Dokumen Foto Copy yangharus",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "reffendi_novianto_chunk1",
+        "index": 1,
+        "text": "Tangga Lahir Dem twauEi . — EN A /03/ Maa Usia AA thn 18 Jabatan dalam Perusahaan — 0 PN TN Ka h 14 Nomor KTP 38101621 0291 0003 NPwp ba: OOS-D31.O-k27-000 1 Jumlah Penghasilan/tahun Ox 100 Juta Ice 100 It- 500at im) 50 500 dt-1M O-1M 0 16 Rekening yg dimiliki pada Bank ” WCA NoRekering 190097911 — 17 Dokumen Foto Copy yangharus dilampirkan a. Bila WNI : BorTP Dapnp Lb BIA WNA D PasspariiIMSII ITAS. DPP/FORM-SPPA-04 J(14/08/2023) Dipindai dengan CamScanner 02. NAMA OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNGAN 03. PENGGUNAAN BANGUNAN (OKUPASI ) Ikanror HUB Express ALAMAT OBJEK PERTANGGUNGAN “Ik Raya Sthuoondo, Rerumahan Crya 04. Pora wongsoreJd Bok Ri,A! ke. B tumberanyar Ket: Momnsera..r Banyuwang: 05. RUANG LINGKUP BISNIS TERTANGGUNG Ekspedisi 8. KEDUDUKAN HUKUM TERTANGGUNG DENGANOBJEK — Pemilike 0 PERTANGGUNGAN 0 07. PIHAK PIHAK YANG BERKEPENTINGAN TERHADAP OBJEK (kantor HUW Express PERTANGGUNGAN 08. NILAI OBJEK PERTANGGUNGAN : Nan Na OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN” Bangunan 4po-600 \"000 X Rincian Harga Stock Barang Dagangan b 2 Pemaparan Tangga 2 0 1 - Bahan Baku/Dasar Rp... adam Cc Peralatan & Mesin ' PN PN - Setengah Jadi Rp. d Stock Barang - Barang Jadi Rp e Laindain T —— v Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran — TotaL 400: GOS “b0 tersendiri baik mengenai jumlah maupun harga tiap unit / item 09. PERIODE ASURANSI IEe Opi Roas s4 24) Obi 2026 AL 0 410. URAIAN OBJEK PERTANGGUNGAN (Wajib dilampirkan dengan gembartotoayoutsenah bangunan lengkap dengan jarak & ukurannya) a Lantai Ikerawue 6 Atap OR Beton b ' Dinding 0 — Tempok 3 —. Kerangka Atep: Ipangka Besi dau tr Beton Catatan : ! 41. POSISI BANGUNAN TERHADAP AREA SEKITARNYA POSISI” — Jelsesemni Toko Bangunan — —”—H b Sebelah Kanan Sawah 0 MEN f . 2 c Sebelah Depan Jaan kaya Ma d SebelahBelakng “Jawm Perumahan Pan 12. DALAM 5 TAHUN TERAKHIR PERNAHKAH OBJEK Jika YA, isikan ” PERTANGGUNGAN MENGALAMI KERUGIAN/ va (eiaear KERUSAKAN KARENA SUATU PERISTIWA KECELAKAAN (Cripak Eoidumian Rp (SEPERTI KEBAKARAN/PELEDAKAN DLL) 55“ —) 43. PERLUASAN JAMINAN ASURANSI PAR YANG DIKEHENDAKI - Maa — a Risiko Gempa Bumi & Tsunami 0 YA Cemuoar b ' Business Interruption (Loss Of Profit) mulai berdiri TN Tampiten La Laporan 1 Keuangan 3 (toa) tahun Nterakhir usaha Da Doak “ c Third Party Liabiliti Kerusakan Harta Benda — LI YA WTipak r Insurance untuk maksimum — jumlahganti rugi Luka Badan/kematian O ya War 0 d Lainnya Leovetemeke memet eaeaeaaaaan ami 0 PENA NPP/ENRM.SPPB.N9 MAAINRIINIRI Dipindai dengan CamScanner 4. ALAT PEMADAM YANG TERSEDIA NAMA ALAT JUMLAH UNIT KETERANGAN Sprinkler tisdkant TN . Tabung Pemadam Water Supply Mobil Pemadam Kebakaran Alat Peringatan Dini Bahaya Kebakaran (S (Smoke Detektor) 15. APAKAH OBJEK PERTANGGUNGAN INI JUGA Ds YA emoar DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN - ———————————nnn———a Jika YA, 5 Isikan data dibawah ini : a. Nama b. Jangka Waktu Ia Ja —F- c. HP Rp. 16. ALAMAT PENGIRIMAN POLIS a Kepada (REEFENOI NoviaKTO o Tep/HP OSSsa2021227 b Alamat ea Ten Na Slote Melah NO:g kel Bakungan — DENGAN INI KAMI MENYATAKAN BAHWA : 1.",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "reffendi_novianto_chunk2",
+        "index": 2,
+        "text": "15. APAKAH OBJEK PERTANGGUNGAN INI JUGA Ds YA emoar DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN - ———————————nnn———a Jika YA, 5 Isikan data dibawah ini : a. Nama b. Jangka Waktu Ia Ja —F- c. HP Rp. 16. ALAMAT PENGIRIMAN POLIS a Kepada (REEFENOI NoviaKTO o Tep/HP OSSsa2021227 b Alamat ea Ten Na Slote Melah NO:g kel Bakungan — DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI, 2. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 3. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 4. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA INSURANCE BROKER YALTU : Mengetahui, Banyuwangi. (6 Met 2oag PT. BINASENTRA PURNA INSURANCE BROKER (JDA Vuptatousam (KErreNpi OM: ) Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis AN ' Catatan : db Besarnya Premi Dipindai dengan CamScanner",
+        "n_words": 174
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 1,
+    "images": [
+      {
+        "filename": "foto1.jpeg",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Reffendi Novianto/foto/foto1.jpeg",
+        "width": 1280,
+        "height": 960,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/reffendi_novianto/foto1.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "reffendi_novianto",
+    "query": ") Ikanror HUB Express",
+    "kelas_konstruksi": 1,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "2909",
+        "keterangan": "Airport : Others",
+        "score": 40.816326530612244,
+        "keyword_overlap": 0.0,
+        "rerank_score": 24.49
+      },
+      {
+        "kode": "2905",
+        "keterangan": "Airport : Hangars",
+        "score": 40.0,
+        "keyword_overlap": 0.0,
+        "rerank_score": 24.0
+      },
+      {
+        "kode": "2741",
+        "keterangan": "Edible fats producers",
+        "score": 37.83783783783784,
+        "keyword_overlap": 0.0,
+        "rerank_score": 22.7
+      },
+      {
+        "kode": "2325",
+        "keterangan": "Synthetic rubber",
+        "score": 37.735849056603776,
+        "keyword_overlap": 0.0,
+        "rerank_score": 22.64
+      },
+      {
+        "kode": "2399",
+        "keterangan": "Powder, Explosives, Matches and Firework Factories",
+        "score": 37.28813559322034,
+        "keyword_overlap": 0.0,
+        "rerank_score": 22.37
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "medium",
+    "klausul_khusus": "1. Alteration Clause\n2. 3. Appraisement Clause (5% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n4. Automatic Renewal Clause\n5. Average Relief Clause (85%)\n6. Awnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR.\n25,000,000 any one occurrence)\n7. 8. Bursting / Overflowing of Water Tanks Endorsement\nCapital Additions Clause (Max 10% of TSI)\n9. Civil Authorities Clause\n10. 11. 12. Claim Preparation and Cost of Rewriting Records Clause\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nCommunicable Disease Endorsement - LMA 5393\n13. Cost of Re-erection Clause\n14. Cyber Exclusion Clause - NMA 2915\n15. Designation of Property Clause\n16. DISPUTE CLAUSE (AAUI No.16/AAUI/2012)\n17. Electronic Date Recognition Endorsement A; NMA 2008 11/12/1997\n18. Employee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n19. Fire Brigade Charge Clause (Max 5% of TSI)\n20. Fire Extinguishing Cost Clause (Max 5% of TSI)\n21. General Interest Clause\n22. Impact by Own Vehicle Clause\n23. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n24. Loss Notification Clause (90 days)\n25. Minor Alterations and Repairs Clause\n26. Misdescription Clause\n27. New Replacement Value Clause\n28. Nominated Loss Adjuster:\n- PT McLarens Indonesia\n- PT Utama Nilai Sentosa\n- PT Royal Conocean International Adjustment\n- PT Axist International Indonesia\n29. Notification Clause\n30. Nuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n31. Outbuilding Clause\n32. Public Authorities Clause\n33. 34. 35. Removal of Debris Clause (Max. 10% of TSI)\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nSeepage and Pollution Risks - NMA 1685\nBusiness Licenses MOF Reg.\nBroker Membership Reg.\nKEP-514/KMK.017/1994\n031-1988/APPARINDO\n36. Services Clause\n37. Special Electrical Short Circuit Clause\n38. Structural Alteration Clause\n39. Terrorism and Sabotage Exclusion\n40. TIME ADJUSTMENT CLAUSE (72 HOURS)\n41. Transmission and Distribution Lines Exclusion Clause\n42. War and Civil War Exclusion Clause - NMA 464\n43. Workmen’s Clause\n44. WPC 60 days sejak tanggal terbit Polis\n45. xxxx STNC UP TO 18.12.2025",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "low",
+    "prob_low": 0.5490437746047974,
+    "prob_medium": 0.2799120545387268,
+    "prob_high": 0.17104411125183105,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/reffendi_novianto.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.311,
+    "damage_severity_score": 0.171,
+    "damage_level": "minor",
+    "risk_visual": "low",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

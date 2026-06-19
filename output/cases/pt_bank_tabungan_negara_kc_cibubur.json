@@ -1,0 +1,238 @@
+{
+  "case_id": "pt_bank_tabungan_negara_kc_cibubur",
+  "nama_objek": "PT Bank Tabungan Negara Kc Cibubur",
+  "status": "partial",
+  "missing": [
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "Sebutkan bila ada penggunaan lain selain",
+      "jenis_konstruksi": {
+        "lantai": "DASAR"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": 1421200000,
+      "catatan_surveyor": [
+        "SURAT PERMINTAAN PENUTUPAN ASURANSI KEBAKARAN INDONESIA",
+        "Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran",
+        "Catatan : (*) Jika tidak ditandatangani oleh Direksi (**) Perusahaan Non Mikro/Kecil (***) Yayasan",
+        "10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI",
+        "Catatan :"
+      ]
+    },
+    "n_chunks": 3,
+    "chunks": [
+      {
+        "chunk_id": "pt_bank_tabungan_negara_kc_cibubur_chunk0",
+        "index": 0,
+        "text": "[1] PT. BINASENTRA PURNA KONSULTAN DAN PIALANG ASURANSI NO. IZIN OJK : 514/KMK.017/1994 Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 2232 3915 (Hunting) Fax : (021) 2232 3916 Email : bsp@binasentra.co.id Website : www.binasentra.co.id DIISI OLEH PT. BINASENTRA PURNA NOMOR SPPA ______________________________ SURAT PERMINTAAN PENUTUPAN ASURANSI KEBAKARAN INDONESIA Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran dengan data sebagai berikut : 01. IDENTITAS TERTANGGUNG : A. TERTANGGUNG PERORANGAN Berikan tanda x untuk kotak pilihan anda 1 Nama 2 Jenis Kelamin  Laki  Perempuan Status  Kawin  Tidak 3 Tempat Tanggal Lahir ____/____/______ Usia _____ thn 4 Nomor KTP 5 Alamat sesuai KTP 6 Alamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP ) 7 Telepon Rumah No HP 8 Pekerjaan 9 Alamat Pekerjaan 10 Telepon Kantor No.Facsimile 11 Penghasilan Rata / Tahun  < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 12 Sumber Pendanaan  Tabungan  Pinjaman  Lainnya _____________________________ 13 Rekening yg dimiliki pada Bank No.Rekening 14 NPWP 15 Kewarganegaraan  WNI  WNA, Sebutkan __________________________________________ 16 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS B. TERTANGGUNG PERUSAHAAN / YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL / PERWAKILAN NEGARA ASING Berikan tanda x untuk kotak pilihan anda 1 Nama BANK BTN CIBUBUR 2 Alamat (Terkini) Jl. Alternatif Cibubur No.KM. 6, Nagrak, Gn. Putri, Kabupaten Bogor, Jawa Barat. 3 Telepon Kantor (021) 84300071 - 73 No.Facsimile 4 Bidang Usaha / Kegiatan PERBANKAN No.Izin Usaha 5 Sumber Pendanaan  Tabungan  Pinjaman  Lainnya __________________________ 6 Rekening yg dimiliki pada Bank No.Rekening 7 Tempat Tanggal Pendirian ____/____/______ 8 NPWP Skala Usaha 9 Dokumen Foto Copy yang harus dilampirkan :  NPWP  SIUP / NIB  Surat Keterangan Domisili  Tanda Daftar Perusahaan / NIB  Akte Pendirian Perusahaan dan Perubahan  Surat Kuasa dan Spesimen tanda tangan (*)  SK Persetujuan Pendirian Perusahaan dari MenKeu  Laporan Keuangan Terkini, Struktur Menejemen, Struktur Kepemilikian, Dokumen Identitas Anggota Direksi (**)  Izin Bidang Kegiatan,Deskripsi Kegiatan, Struktur Pengurus (***) Catatan : (*) Jika tidak ditandatangani oleh Direksi (**) Perusahaan Non Mikro/Kecil (***) Yayasan PEMEGANG KUASA (YANG MENANDATANGANI SPPA INI) Berikan tanda x untuk kotak pilihan anda 10 Nama EDI 11 Alamat (Terkini) KP. CIBEBER 002/001, CIKAHURIPAN, KLAPANUNGGAL, KAB. BOGOR Telp / HP 12 Tempat Tanggal Lahir SYAHKUDA 28____/__04__/_19 79_____ Usia _56____ thn 13 Jabatan dalam Perusahaan 14 Nomor KTP 3201332804790001 NPWP 46.308.024.2-436.000 15 Jumlah Penghasilan/tahun  < 100 Juta  > 100 Jt – 500 Jt  > 500 Jt – 1M  > 1 M 16 Rekening yg dimiliki pada Bank BTN No.Rekening 13101880000489 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS [2] 02. ALAMAT OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNAN (Bangunan Atau Gedung + Perabot / Peralatan / Mesin / Stock Barang Dagangan Dll) JL RAYA KLAPANUNGGAL, NO.22 RT 002 RW",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_bank_tabungan_negara_kc_cibubur_chunk1",
+        "index": 1,
+        "text": "> 1 M 16 Rekening yg dimiliki pada Bank BTN No.Rekening 13101880000489 17 Dokumen Foto Copy yang harus dilampirkan a. Bila WNI :  KTP  NPWP b. Bila WNA :  Passpor/KIMS/KITAS [2] 02. ALAMAT OBJEK YANG DITUTUP ASURANSI / OBJEK PERTANGGUNAN (Bangunan Atau Gedung + Perabot / Peralatan / Mesin / Stock Barang Dagangan Dll) JL RAYA KLAPANUNGGAL, NO.22 RT 002 RW 001 DESA CIKAHURIPAN, KLAPANUNGGAL, KAN. BOGOR 03. PENGGUNAAN BANGUNAN (OKUPASI) Sebutkan bila ada penggunaan lain selain penggunaan / okupasi utama ____________m2 04. NILAI OBJEK PERTANGGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN a Bangunan Rp. 1.421.200.000 ✓ Rincian Stock Barang Dagangan : - Bahan Baku/Dasar Rp.________________ - Setengah Jadi Rp.________________ - Barang Jadi Rp.________________ ✓ Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai jumlah maupun harga tiap unit / item b Perabot Rumah Tanggal Rp. c Peralatan & Mesin Rp. d Stock Barang Dagangan Rp. e Lain-lain Rp. TOTAL Rp. 1.421.200.000 05. RINCIAN KONTRUKSI BANGUNAN a Lantai c Atap b Dinding d Kerangka Atap 06. LUAS BANGUNAN Lantai Dasar ______m2 Lantai 1 ______m2 Lantai 2 ______m2 Lantai 3 dst ______m2 07. POSISI BANGUNAN TERHADAP AREA SEKITARNYA POSISI JARAK a Sebelah Kiri TOKO BANGUNAN ________ m b Sebelah Kanan JALAN LINGKUNGAN ________ m c Sebelah Depan JALAN LINGKUNGAN ________ m d Sebelah Belakang RUMAH TINGGAL ________ m 08. ALAT PEMADAM YANG TERSEDIA / TERPASANG NO NAMA ALAT JUMLAH UNIT KETERANGAN a Tabung Pemadam b Hydrant c Water Supply d Lain-lain, ___________________________ 09. PERIODE PERTANGGUNGAN ASURANSI ____/____/______ s/d ____/____/______ ______ th _____bl 10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI a Kerusuhan, Pemogokan dan Akibat Perbuatan Jahat  YA  TIDAK c Gempa Bumi dan Letusan Gunung Berapi  YA  TIDAK b Angin Topan, Badai, Banjir dan Kerusakan Akibat Air  YA  TIDAK d Tanah Longsor  YA  TIDAK 11. DIISI KHUSUS UNTUK PERTANGGUNGAN ATAS HILANGNYA UANG SEWA Nama Penyewa Jangka Waktu Kontrak sewa menyewa Besarnya Uang Sewa perbulan / tahun 12. APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN a Nomor Polis b Perusahaan Asuransi c Jangka Waktu Pertanggungan ____/____/______ s/d ____/____/______ ______ th ____bl d Harga Pertanggungan Rp. 14 03 03 14 2026 2027 1 [3] DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi 13. ALAMAT PENGIRIMAN POLIS ASURANSI a Kepada BANK BTN KC CIBUBUR b Alamat Jl. Alternatif Cibubur No.KM. 6, Nagrak, Gn. Putri, Kabupaten Bogor, Jawa Barat. DENGAN INI KAMI MENYATAKAN BAHWA : 1. KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. TERLAMPIR KAMI SAMPAIKAN FOTO BAGIAN BANGUNAN : DEPAN, BELAKANG, SAMPING (BILA ADA), BAGIAN DALAM DAN OBJEK LAINNYA YANG MENJADI OBJEK PERTANGGUNGAN. 3. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ……………………………………………………………………… Mengetahui BOGOR, 13 MARET 2026 PT.",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_bank_tabungan_negara_kc_cibubur_chunk2",
+        "index": 2,
+        "text": "BAGIAN DALAM DAN OBJEK LAINNYA YANG MENJADI OBJEK PERTANGGUNGAN. 3. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU : ……………………………………………………………………… Mengetahui BOGOR, 13 MARET 2026 PT. BINASENTRA PURNA (.........................................) ( ..................................... ) Tanda Tangan / Nama Tertanggung David Dwi Liestoyo Edi",
+        "n_words": 79
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 6,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Cibubur/foto/foto1.png",
+        "width": 371,
+        "height": 263,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_cibubur/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Cibubur/foto/foto2.png",
+        "width": 371,
+        "height": 263,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_cibubur/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Cibubur/foto/foto3.png",
+        "width": 371,
+        "height": 263,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_cibubur/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Cibubur/foto/foto4.png",
+        "width": 371,
+        "height": 263,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_cibubur/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Cibubur/foto/foto5.png",
+        "width": 363,
+        "height": 256,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_cibubur/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Cibubur/foto/foto6.png",
+        "width": 363,
+        "height": 256,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_cibubur/foto6.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "pt_bank_tabungan_negara_kc_cibubur",
+    "query": "Sebutkan bila ada penggunaan lain selain",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "315",
+        "keterangan": "Hortikultura,sayur- sayuran,kentang dan tidak ada pengeringan",
+        "score": 52.083333333333336,
+        "keyword_overlap": 0.0,
+        "rerank_score": 31.25
+      },
+      {
+        "kode": "29384",
+        "keterangan": "Liquid Nature Gas (LNG) Stations for Automobiles",
+        "score": 47.61904761904762,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.57
+      },
+      {
+        "kode": "314",
+        "keterangan": "Padi, tanpa pengerjaan termasuk padi di tempat terbuka",
+        "score": 47.05882352941177,
+        "keyword_overlap": 0.0,
+        "rerank_score": 28.24
+      },
+      {
+        "kode": "310",
+        "keterangan": "Perkebunan serat,serat campuran dan kapok yang belum terproses",
+        "score": 46.15384615384615,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.69
+      },
+      {
+        "kode": "29383",
+        "keterangan": "Petrol / Diesel Fuel Stations",
+        "score": 45.97701149425287,
+        "keyword_overlap": 0.0,
+        "rerank_score": 27.59
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "medium",
+    "klausul_khusus": "1. Alteration Clause\n2. 3. Appraisement Clause (5% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n4. Automatic Renewal Clause\n5. Average Relief Clause (85%)\n6. Awnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR.\n25,000,000 any one occurrence)\n7. 8. Bursting / Overflowing of Water Tanks Endorsement\nCapital Additions Clause (Max 10% of TSI)\n9. Civil Authorities Clause\n10. 11. 12. Claim Preparation and Cost of Rewriting Records Clause\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nCommunicable Disease Endorsement - LMA 5393\n13. Cost of Re-erection Clause\n14. Cyber Exclusion Clause - NMA 2915\n15. Designation of Property Clause\n16. DISPUTE CLAUSE (AAUI No.16/AAUI/2012)\n17. Electronic Date Recognition Endorsement A; NMA 2008 11/12/1997\n18. Employee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n19. Fire Brigade Charge Clause (Max 5% of TSI)\n20. Fire Extinguishing Cost Clause (Max 5% of TSI)\n21. General Interest Clause\n22. Impact by Own Vehicle Clause\n23. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n24. Loss Notification Clause (90 days)\n25. Minor Alterations and Repairs Clause\n26. Misdescription Clause\n27. New Replacement Value Clause\n28. Nominated Loss Adjuster:\n- PT McLarens Indonesia\n- PT Utama Nilai Sentosa\n- PT Royal Conocean International Adjustment\n- PT Axist International Indonesia\n29. Notification Clause\n30. Nuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n31. Outbuilding Clause\n32. Public Authorities Clause\n33. 34. 35. Removal of Debris Clause (Max. 10% of TSI)\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nSeepage and Pollution Risks - NMA 1685\nBusiness Licenses MOF Reg.\nBroker Membership Reg.\nKEP-514/KMK.017/1994\n031-1988/APPARINDO\n36. Services Clause\n37. Special Electrical Short Circuit Clause\n38. Structural Alteration Clause\n39. Terrorism and Sabotage Exclusion\n40. TIME ADJUSTMENT CLAUSE (72 HOURS)\n41. Transmission and Distribution Lines Exclusion Clause\n42. War and Civil War Exclusion Clause - NMA 464\n43. Workmen’s Clause\n44. WPC 60 days sejak tanggal terbit Polis\n45. xxxx STNC UP TO 18.12.2025",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.26088446378707886,
+    "prob_medium": 0.3392949104309082,
+    "prob_high": 0.39982062578201294,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_bank_tabungan_negara_kc_cibubur.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5695,
+    "damage_severity_score": 0.3998,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

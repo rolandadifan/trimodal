@@ -3,7 +3,7 @@
   "nama_objek": "PT Prospek Duta Sukses",
   "status": "partial",
   "missing": [
-    "label_belum_lengkap"
+    "okupasi_tak_match"
   ],
   "text": {
     "n_documents": 1,
@@ -34,7 +34,17 @@
         "text": "PT PROSPEK DUTA SUKSES A subsidiary of PT indonesian Paradise Property Tbk Nomor Lampiran : 0029/PDS-FATP/VIII/2023 Jakarta, 03 Agustus 2023 Kepada Yth. PT. Binasentra Purna Kantor Pusat Jl. Dr. Saharjo No. 52 Pasar Minggu - Setiabudi Jakarta Selatan 12970 Perihal Dengan Hormat Sehubungan dengan adanya Perjanjian antara PT. Prospek Duta Sukses dengan Andika Sefatia Mendrofa terkait dengan Jaminan akan 1 unit Apartmen tipe One Bedroom di Antasari Place, maka dengan ini kami menugaskan PT. Binasentra Purna untuk melaksanakan Pengurusan Pertanggungan Asuransi atas perjanjian tersebut diatas dengan informasi data sebagai berikut: 1. PIHAK PERTAMA a) b) c) d) e) ? 9) Nama Perusahaan Alamat Kantor Bidang Usaha Direktur Utama Direktur Komisaris Key Person 2. PIHAK KEDUA a) b) c) d) Nama Perusahaan NIK Tempat, Tanggal Lahir Alamat Jl. Pangeran Antasari No.45 Kel. Cilandak Barat, Kec. Cilandak Jakarta Selatan : Surat Penugasan Pengurusan Pertanggungan Asuransi : PT. Prospek Duta Sukses : Jl. Pangeran Antasari No 45, Cilandak Barat, Cilandak, Jakarta Selatan : Property (Real Estate yang dimiliki atau disewa sendiri) : A.H. Bimo Suryono : Karel Patipeilohy : Dewi Purnomo Aryanti : A.H. Bimo Suryono : Andika Sefatia Mendrofa :360323080982002 : Gunung Sitoli, 8 September 1982 Jl. Alam Asri VI 34 TH 10 RT 10 RW 15, Pondok Pinang, Kebayoran 2g Jakarta Selatan PT PROSPEK DUTA SUKSES A subsidhary af PT ndonesian Paradise Property Tbk 3. JAMINAN a) Nilai Jaminan b) Jangka Waktu c) Pekerjaan : Rp1.454.166.667,- (satu miliar empat ratus lima puluh empat juta seratus enam puluh enam ribu enam ratus enam puluh tujuh rupiah) : Agustus 2023 s/d Juni 2025 : Penyerahan 1 Unit Apartmen tipe One Bedroom di Antasari Place Demikian kami sampaikan untuk menjadi perhatian PT. Binasentra Purna dalam pelaksanaanya, atas perhatian dan kerjasamanya diucapkan terima kasih. Jl. Pangeran Antasari No.45 Kel. Cilandak Barat, Kec. Cilandak Jakarta Selatan Jakarta, 03 Agustus 2023 PT PROSPEK DUTA SUKSES JAXARTA imo Buyono.g",
         "n_words": 311
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
   },
   "visual": {
     "n_images": 3,
@@ -45,6 +55,7 @@
         "width": 1200,
         "height": 1600,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_prospek_duta_sukses/foto1.npy",
         "error": null
       },
@@ -54,6 +65,7 @@
         "width": 1200,
         "height": 1600,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_prospek_duta_sukses/foto2.npy",
         "error": null
       },
@@ -63,53 +75,117 @@
         "width": 1200,
         "height": 1600,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_prospek_duta_sukses/foto3.npy",
         "error": null
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
   },
   "occupancy": {
     "case_id": "pt_prospek_duta_sukses",
     "query": "kantor pasar",
     "kelas_konstruksi": 2,
     "query_source": "text",
-    "matched_kode": "2978",
-    "matched_keterangan": "Independent analytical laboratories",
-    "score": 58.71559633027523,
-    "tarif_bawah": 1.536,
-    "tarif_atas": 1.92,
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
     "candidates": [
-      {
-        "kode": "2978",
-        "keterangan": "Independent analytical laboratories",
-        "score": 58.71559633027523
-      },
-      {
-        "kode": "2976",
-        "keterangan": "Dwelling houses not classified as shop houses (ruko) not exceeding 3 storeys",
-        "score": 58.208955223880594
-      },
       {
         "kode": "2971",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
-        "score": 56.79012345679013
+        "score": 56.79012345679013,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.57
       },
       {
         "kode": "2972",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
-        "score": 56.79012345679013
+        "score": 56.79012345679013,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.57
       },
       {
         "kode": "2973",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
-        "score": 56.79012345679013
+        "score": 56.79012345679013,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.57
+      },
+      {
+        "kode": "2975",
+        "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
+        "score": 56.79012345679013,
+        "keyword_overlap": 0.5,
+        "rerank_score": 51.57
+      },
+      {
+        "kode": "2978",
+        "keterangan": "Independent analytical laboratories",
+        "score": 58.71559633027523,
+        "keyword_overlap": 0.333,
+        "rerank_score": 46.9
       }
     ],
-    "matched": true
+    "matched": false
   },
   "label": {
-    "kelas_risiko": "",
-    "klausul_khusus": "",
+    "kelas_risiko": "medium",
+    "klausul_khusus": "Alteration Clause\nBankers Clause PT. Bank Tabungan Negara (Persero),Tbk \nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\nAsbestos Exclusion Clause\nBursting / Overflowing of Water Tanks Endorsement\nAppraisement Clause (5% of TSI)\nBrand and Label Clause (Stock Only)\nCommunicable Disease Endorsement – LMA 5393\nComputer Records Clause (Limit IDR 50,000,000)\nAutomatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nBroad and Pair Set Clause\nContract Price Clause\nDuties and Tax Clause (limit 0.5% of SI)\nCost of Re-erection Clause \nElectrical Installation Clause\nDISPUTE CLAUSE (AAUI NO.16/AAUI/2012) \nExpediting Expenses Clause (25% of Claim)\nFire Brigade Charge Clause (Max 5% of TSI)\nAutomatic Renewal Clause \nCapital Addition Clause (10% of TSI)\nEarthquake Exclusion Clause\nExtra Contractual Obligation Exclusion Endorsement\nAverage Relief Clause (85%)\nCivil Authorities Clause\nAll Other Contents (Limit IDR 100,000,000 in aggregate)\nEscalation Clause (10% of TSI)\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nCyber Loss Limited Exclusion Clause - LMA 5410\nNew Replacement  Value Clause\nProrate Refund Premium Clause (STNC)\nCancellation 30 Days Clause\nCost of Re-Writing Records and Claim Preparation Clause\nAwnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR. 25,000,000 any one occurrence)\nLeased Property Clause (if any)\nNuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electromagnetic Weapons Exclusion Clause 10/11/03 - CL 370\nElectrical Short Circuit Clause (As per PSAKI)\nNOMINATED LOSS ADJUSTERS CLAUSE -      PT. Mc Larcens Young Internasional Indonesia -      PT. Utama Nilai Sentosa -      PT. Royal Conocean International Adjusment -      PT. Axis International Indonesia\nFire Extinguishing Cost Clause (Max 5% of TSI)\nServices Clause\nTransmission and Distribution Lines Exclusion Clause\nLoss Notification Clause (90 days)\nCyber Risk Exclusion Clause - NMA 2915\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nEmployee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\nPublic Authorities Clause\nSpecial Electrical Short Circuit Clause\nImpact by Own Vehicle Clause\nMinor Alterations and Repairs Clause\nTyphoon, Storm, Flood and Water Damage Endorsement (TSFWD 4.3A)\nRemoval of Debris Clause (10% of CLAIM)\nStock Declaration Clause (75%) if any\nPremises Clause\nSeepage and Pollution Risks\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\nVehicle Load Clause\nGeneral Interest Clause\nLoss of Damaged Good Clause (Stock Only)\nOutbuildings Clause\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nDesignation of Property Clause\nError and Omission Clause\nPayment on Account Clause (25%)\nSanction Limitation Exclusion Clause\nTerrorism and Sabotage Exclusion Clause\nInternal Removal Clause \nNotification Clause\nReinstatement Value Clause\nSprinkler Leakage Clause (if any)\nWarranty Payment Clause (60 days) sejak tanggal terbit polis\nTemporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nVehicle Impact Clause\nWar and Civil War Exclusion Clause – NMA 464 \nIndustries, Seepage, Pollution & Contamination Exclusion Clause - NMA 1685\nStructural Alteration Clause\nWaiver Clause\nMisdescription Clause\nProperty Damage Clause\nSelling Price Clause\nTIME ADJUSTMENT CLAUSE (72 HOURS)\nWorkmen's Clause",
     "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.26085466146469116,
+    "prob_medium": 0.3394087553024292,
+    "prob_high": 0.39973658323287964,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_prospek_duta_sukses.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5694,
+    "damage_severity_score": 0.3997,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
   }
 }

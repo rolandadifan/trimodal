@@ -1,0 +1,267 @@
+{
+  "case_id": "tri_wahyuni",
+  "nama_objek": "Tri Wahyuni",
+  "status": "partial",
+  "missing": [
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "ocr",
+        "n_ocr_pages": 3
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "Kog- rosa",
+      "jenis_konstruksi": null,
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "SURAT PERMINTAAN PENUTUPAN ASURANSI KEBAKARAN INDONESIA",
+        ", PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI"
+      ]
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "tri_wahyuni_chunk0",
+        "index": 0,
+        "text": "PT. BINASENTRA PURNA — KONSULTAN DAN PALANG AKURANSI DIISI OLEH PT. BNASENTRA PURNA: bsp (PELAN MEMABE SIAK MIK- IN Tong 11. Dr. Saharjo No.53, lakarto Selatan 12970 NOMOR Phone : (021) 2737 3915 (Hunting) Fax : (02172232 3016 N SPA — — 1 — Dhinasentra.coild Website : wae briria seritra co.id SURAT PERMINTAAN PENUTUPAN ASURANSI KEBAKARAN INDONESIA Yana bertanda Lengan Gisawah Ini karisaya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kabekaran Gengan data sebagai berikut O1. IDENTITAS TERTANGGUNG : A. TERTANGGUNG PERORANGAN Berikan tancta x untuk kerak 2 O Lati Bb Perempuan Status Odtowip DI Tidar 3 Tempat Tanggal Lahir 0 Danitut NN D2 MET” 1MBP Usa S8 an 4 Nomor KTP! — Yo1 18740660003 5 Alamat sesuai KTP ln “Tinyanan DT o0L Rw oeo Pierek Perek dn Bath Ot Menyyuterka Ta 6 Mamat Rumah (Terkini) - 1 Dis bila Uk sesuai KTP) 5 Pa 7 Telapan Rumah “Ag No HP (Gen 13 8 Pekerjaan” Noka sala 9 Alamat Pekerjaan 1 3 Saus Peru M0 7 Bangwhario Semar Bonku 10 TelaponKKantor ag NoFacsimis -— - “ Penghasitan Rata Tahun KeA BIS 100 1- 8001 C3 200 u- 1M Osim !2 SumberPendanaan””—— 1 C7 Tabungan Hpiyaman Ci kainnya 18. Roronng ya imikitota Bank Bani Purioh Nerivnel Nofekenng ea? La MA 1. M1. rang ahh 00 2 — 1 15 Kewarganegaraan BANI aa 18 Pa Aa NA b. Bila WNA: DI Pessporkimsurras 8. TERTANGGUNG PERUSAHAAN YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL PERWAKILAN NEGARA ASING 1 No.Facsimile —.. Nelanusaha 2 No.Rekening . Pa MN He: 8 Dokumen Fato Copy yang harus dilampirkan : DO wpwP O) Tanda Daftar Perusahaan /Mig: LC! Laporan Keuangan Terkini Struktur . . SIMPAN 3 petemapiarnentotonir Psu0p-ciky isa 3 Surat Keterangan Kuasa dan Spesimen Anggota Damisii u SK Pesta Beer Penata dn g melati case La Da. Ane ne 1\") Perusahaan Non Mikro/Kecil (\" Yayasan “PEMEGANG KUASA KUASA (YANG MENANDATANGANI SPPA INI) . Berikan lari x untuk kotak pliham anda 10 Nama 1 Alamat (Terktn)”——— ir — n —— Telp HP f 12 Tempat Tanggal Lahir TI gu “Tu am 13 Jabatan dalam Perusahaan 0 TI 15 Jumlah Penghasilanftahun D «100 Juta Or oa-a D2 500 atm UDsim 16 Rekening yg dimiliki pada Bank No.Rekening NN 17 Dokumen Foto Copy yang harus dilampirkan 2 & Bila WNI: DKP DO vP1P b. Bila WNA: CT Passporkims/TAs 1 NN, 02, ALAMAT OBJEK YANG DITUTUP ASURANSI AJI Tenjung Momh RT 201 Dero Kekaukun OBJEK PERTANGGUNAN (Bangunan Atau Awonburio Ukcomefon Sewon Kebudufon Bentul DP Migysikotfo, Gedung # Perabot ! Perafalan / Mesin / Stock Barang Dagangan Dil) 03. PENGGUNAAN BANGUNAN (OKUPASI) Kog- rosa Sebutkan bila ada penggunaan lain selain 2— penggunaan ! okupasi utama ———— 04. NILAI OBJEK PERTANGGUNGAN CATATAN : LM Khusus untuk sub a, b, c dapat dibuat rincian Kan “4 Calam lampiran tersendiri baik mengenai jurniah Sol Io. PT Maupun harga tiap unit / item & Sebelah Kini & an P- & SebelahDepan Bokap oo 09. PERIODE PERTANGGUNGAN ASURANSI ”—” 10/07 Ie1b s4 10,01, 2075 Am , PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI O Pelan endank ya Gotong 0",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "tri_wahyuni_chunk1",
+        "index": 1,
+        "text": "PERTANGGUNGAN CATATAN : LM Khusus untuk sub a, b, c dapat dibuat rincian Kan “4 Calam lampiran tersendiri baik mengenai jurniah Sol Io. PT Maupun harga tiap unit / item & Sebelah Kini & an P- & SebelahDepan Bokap oo 09. PERIODE PERTANGGUNGAN ASURANSI ”—” 10/07 Ie1b s4 10,01, 2075 Am , PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI O Pelan endank ya Gotong 0 Genabadantaian TT ya BTA LN Pe si: —um— b abon jo YA CE pak @ Tanah Longsor DO ya Bf moax 11. DIISI KHUSUS UNTUK PERTANGGUNGAN Maria Penyewa ATAS HILANGNYA UANG SEWA Jangka Waktu Kontrak sewa menyewa ” BNN Besarnya Uang Sewa perbulan /tahun 1z APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN lek 13. ALAMAT PENGIRIMAN POLIS ASURANSI —— DENGAN INI KAMI MENYATAKAN BAHWA : 1 KETERANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI 2 TERLAMPIR KAMI SAMPAIKAN FOTO BAGIAN BANGUNAN : DEPAN, BELAKANG. SAMPING (BILA ADA). BAGIAN DALAM DAN OBJEK LAINNYA YANG MENJADI OBJEK PERTANGGUNGAN, 3, KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG OMTERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4 PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5, SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA PT. BINASENTRA PURNA Tanda Tangan / Hama Tertanggung b Besarnya Premi SN 1",
+        "n_words": 238
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 10,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto1.png",
+        "width": 393,
+        "height": 251,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto10.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto10.png",
+        "width": 382,
+        "height": 248,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto2.png",
+        "width": 393,
+        "height": 251,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto3.png",
+        "width": 393,
+        "height": 251,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto4.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto4.png",
+        "width": 393,
+        "height": 251,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto5.npy",
+        "error": null
+      },
+      {
+        "filename": "foto5.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto5.png",
+        "width": 393,
+        "height": 251,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto6.npy",
+        "error": null
+      },
+      {
+        "filename": "foto6.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto6.png",
+        "width": 382,
+        "height": 248,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto7.npy",
+        "error": null
+      },
+      {
+        "filename": "foto7.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto7.png",
+        "width": 382,
+        "height": 248,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto8.npy",
+        "error": null
+      },
+      {
+        "filename": "foto8.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto8.png",
+        "width": 382,
+        "height": 248,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto9.npy",
+        "error": null
+      },
+      {
+        "filename": "foto9.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/Tri Wahyuni/foto/foto9.png",
+        "width": 382,
+        "height": 248,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/tri_wahyuni/foto10.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "tri_wahyuni",
+    "query": "Kog- rosa",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "3032",
+        "keterangan": "Dengan rumah pengeringan",
+        "score": 40.0,
+        "keyword_overlap": 0.0,
+        "rerank_score": 24.0
+      },
+      {
+        "kode": "316",
+        "keterangan": "Kelapa sawit",
+        "score": 40.0,
+        "keyword_overlap": 0.0,
+        "rerank_score": 24.0
+      },
+      {
+        "kode": "255",
+        "keterangan": "Straw and rush goods factories",
+        "score": 37.5,
+        "keyword_overlap": 0.0,
+        "rerank_score": 22.5
+      },
+      {
+        "kode": "313",
+        "keterangan": "Cengkeh dan rempah- rempah",
+        "score": 36.36363636363637,
+        "keyword_overlap": 0.0,
+        "rerank_score": 21.82
+      },
+      {
+        "kode": "2936",
+        "keterangan": "Others",
+        "score": 34.48275862068965,
+        "keyword_overlap": 0.0,
+        "rerank_score": 20.69
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "medium",
+    "klausul_khusus": "1.\nAll Other Contents (Limit IDR 100,000,000 in aggregate)\n\n2.\nAlteration Clause\n\n3.\nAppraisement Clause (5% of TSI)\n\n4.\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n\n5.\nAsbestos Exclusion Clause\n\n6.\nAutomatic Reinstatement of Sum Insured Clause (Subject to additional premium)\n\n7.\nAutomatic Renewal Clause\n\n8.\nAverage Relief Clause (85%)\n\n9.\nAwnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR. 25,000,000 any one occurrence)\n\n10.\nBankers Clause PT. Bank Tabungan Negara (Persero),Tbk\n\n11.\nBrand and Label Clause (Stock Only)\n\n12.\nBroad and Pair Set Clause\n\n13.\nBursting / Overflowing of Water Tanks Endorsement\n\n14.\nCancellation 30 Days Clause\n\n15.\nCapital Addition Clause (10% of TSI)\n\n16.\nCivil Authorities Clause\n\n17.\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\n\n18.\nCommunicable Disease Endorsement – LMA 5393\n\n19.\nComputer Records Clause (Limit IDR 50,000,000)\n\n20.\nContract Price Clause\n\n21.\nCost of Re-erection Clause\n\n22.\nCost of Re-Writing Records and Claim Preparation Clause\n\n23.\nCyber Loss Limited Exclusion Clause - LMA 5410\n\n24.\nCyber Risk Exclusion Clause - NMA 2915\n\n25.\nDesignation of Property Clause\n\n26.\nDISPUTE CLAUSE (AAUI NO.16/AAUI/2012)\n\n27.\nDuties and Tax Clause (limit 0.5% of SI)\n\n28.\nEarthquake Exclusion Clause\n\n29.\nElectrical Installation Clause\n\n30.\nElectrical Short Circuit Clause (As per PSAKI)\n\n31.\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n\n32.\nEmployee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n\n33.\nError and Omission Clause\n\n34.\nEscalation Clause (10% of TSI)\n\n35.\nExpediting Expenses Clause (25% of Claim)\n\n36.\nExtra Contractual Obligation Exclusion Endorsement\n\n37.\nFire Brigade Charge Clause (Max 5% of TSI)\n\n38.\nFire Extinguishing Cost Clause (Max 5% of TSI)\n\n39.\nGeneral Interest Clause\n\n40.\nImpact by Own Vehicle Clause\n\n41.\nIndustries, Seepage, Pollution & Contamination Exclusion Clause - NMA 1685\n\n42.\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\n\n43.\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electromagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n\n44.\nInternal Removal Clause\n\n45.\nLeased Property Clause (if any)\n\n46.\nLoss Notification Clause (90 days)\n\n47.\nLoss of Damaged Good Clause (Stock Only)\n\n48.\nMinor Alterations and Repairs Clause\n\n49.\nMisdescription Clause\n\n50.\nNew Replacement Value Clause\n\n51.\nNOMINATED LOSS ADJUSTERS CLAUSE - PT. Mc Larcens Young Internasional Indonesia - PT. Utama Nilai Sentosa - PT. Royal Conocean International Adjusment - PT. Axis International Indonesia\n\n52.\nNotification Clause\n\n53.\nNuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n\n54.\nOutbuildings Clause\n\n55.\nPayment on Account Clause (25%)\n\n56.\nPremises Clause\n\n57.\nProperty Damage Clause\n\n58.\nProrate Refund Premium Clause (STNC)\n\n59.\nPublic Authorities Clause\n\n60.\nReinstatement Value Clause\n\n61.\nRemoval of Debris Clause (10% of CLAIM)\n\n62.\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\n\n63.\nSanction Limitation Exclusion Clause\n\n64.\nSeepage and Pollution Risks\n\n65.\nSelling Price Clause\n\n66.\nServices Clause\n\n67.\nSpecial Electrical Short Circuit Clause\n\n68.\nSprinkler Leakage Clause (if any)\n\n69.\nStock Declaration Clause (75%) if any\n\n70.\nStructural Alteration Clause\n\n71.\nTemporary Removal Clause (Subject to : 1st class construction , not flood prone area)\n\n72.\nTerrorism and Sabotage Exclusion Clause\n\n73.\nTIME ADJUSTMENT CLAUSE (72 HOURS)\n\n74.\nTransmission and Distribution Lines Exclusion Clause\n\n75.\nTyphoon, Storm, Flood and Water Damage Endorsement (TSFWD 4.3A)\n\n76.\nVehicle Impact Clause\n\n77.\nVehicle Load Clause\n\n78.\nWaiver Clause\n\n79.\nWar and Civil War Exclusion Clause – NMA 464\n\n80.\nWarranty Payment Clause (60 days) sejak tanggal terbit polis\n\n81.\nWorkmen's Clause",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/tri_wahyuni.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "method": "pinned_beqa_test",
+  "seed": 42,
+  "n_total": 60,
+  "n_train": 50,
+  "n_test": 10,
+  "ratio_test": 0.167,
+  "min_foto": 3,
+  "n_duplicate_groups": 5,
+  "duplicate_cases": [
+    "dorlina",
+    "dorlina_asset_2",
+    "pt_agung_graha_persada_utam",
+    "pt_agung_graha_persada_utama",
+    "pt_prospek_duta_sukses",
+    "pt_prospek_duta_sukses_copy",
+    "yayasan_fraha_sari_boga",
+    "yayasan_graha_sari_boga",
+    "yayasan_indonesia_emas",
+    "yayasan_indonesia_emas_banjar_baru"
+  ],
+  "generated_at": "2026-06-19T09:33:15Z",
+  "rows": [
+    {
+      "case_id": "bhaskara_alfanoya",
+      "nama_objek": "Bhaskara Alfanoya",
+      "split": "test",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "hotel_teraskita_jakarta",
+      "nama_objek": "Hotel Teraskita Jakarta",
+      "split": "test",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_addni_technologi",
+      "nama_objek": "PT Addni Technologi",
+      "split": "test",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_bank_tabungan_negara_kanwil_jawa_barat",
+      "nama_objek": "PT Bank Tabungan Negara Kanwil Jawa Barat",
+      "split": "test",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_bank_tabungan_negara_kc_agung_sendayu",
+      "nama_objek": "PT Bank Tabungan Negara Kc Agung Sendayu",
+      "split": "test",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_bank_tabungan_negara_persero_tbk_kantor_cabang_bumi_serpong_damai",
+      "nama_objek": "PT BANK TABUNGAN NEGARA (PERSERO) TBK KANTOR CABANG BUMI SERPONG DAMAI",
+      "split": "test",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_btn_kc_jakarta_cawang",
+      "nama_objek": "PT BTN Kc Jakarta Cawang",
+      "split": "test",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "sherly_luvita",
+      "nama_objek": "Sherly Luvita",
+      "split": "test",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_al_ahkam",
+      "nama_objek": "Yayasan AL Ahkam",
+      "split": "test",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_santika_bakti_bergizi",
+      "nama_objek": "Yayasan Santika Bakti Bergizi",
+      "split": "test",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "ahmed_sanjaya",
+      "nama_objek": "AHMED SANJAYA ",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "andhika_aulia_rezaprasga",
+      "nama_objek": "ANDHIKA AULIA REZAPRASGA",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "apartemen_vasaka_solterra",
+      "nama_objek": "Apartemen Vasaka Solterra",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "bali_tower",
+      "nama_objek": "bali tower",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "bayu_priyandika",
+      "nama_objek": "Bayu Priyandika",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "bsn_karawang",
+      "nama_objek": "BSN karawang",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "dorlina",
+      "nama_objek": "Dorlina",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": "dup01",
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "dorlina_asset_2",
+      "nama_objek": "Dorlina Asset 2",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": "dup01",
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "edwin_madyan",
+      "nama_objek": "Edwin Madyan",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "emrus",
+      "nama_objek": "Emrus",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "erik_kaisar",
+      "nama_objek": "erik kaisar",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "johanes_sianipar",
+      "nama_objek": "Johanes Sianipar",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "kcp_graha_bintaro",
+      "nama_objek": "KCP Graha Bintaro ",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "mumtazanisa_faurizen",
+      "nama_objek": "MUMTAZANISA FAURIZEN",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "nanik",
+      "nama_objek": "Nanik",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "nur_aini_agustina",
+      "nama_objek": "Nur Aini Agustina",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_agung_graha_persada_utam",
+      "nama_objek": "PT AGUNG GRAHA PERSADA UTAM",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": "dup02",
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_agung_graha_persada_utama",
+      "nama_objek": "PT Agung Graha Persada Utama",
+      "split": "train",
+      "stratum": "occ_K2_m",
+      "dup_group": "dup02",
+      "is_eligible": true,
+      "has_label": false
+    },
+    {
+      "case_id": "pt_anugrah_prima_plasindo",
+      "nama_objek": "PT Anugrah Prima Plasindo",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_bank_btn_kantor_cabang_pembantu_uin",
+      "nama_objek": "PT Bank BTN Kantor Cabang Pembantu UIN",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_bank_tabungan_negara_kc_cibubur",
+      "nama_objek": "PT Bank Tabungan Negara Kc Cibubur",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_bank_tabungan_negara_kc_medan",
+      "nama_objek": "PT Bank Tabungan Negara Kc Medan ",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_blambangan_sejahtera_uatam",
+      "nama_objek": "PT Blambangan Sejahtera uatam",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_energi_nusantara_perkasa",
+      "nama_objek": "PT Energi Nusantara Perkasa",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_gastiasih_caraka_gudang_bekasi",
+      "nama_objek": "PT Gastiasih Caraka Gudang Bekasi",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_langit_bintang_utara",
+      "nama_objek": "PT Langit Bintang Utara",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_lapanca_jaya_bersama",
+      "nama_objek": "PT Lapanca Jaya Bersama",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_limus_indo_persada",
+      "nama_objek": "PT Limus Indo Persada",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_penta_garda_nusantara",
+      "nama_objek": "PT Penta Garda Nusantara",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_prospek_duta_sukses",
+      "nama_objek": "PT Prospek Duta Sukses",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": "dup03",
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "pt_prospek_duta_sukses_copy",
+      "nama_objek": "PT Prospek Duta Sukses copy",
+      "split": "train",
+      "stratum": "occ_K2_u",
+      "dup_group": "dup03",
+      "is_eligible": true,
+      "has_label": false
+    },
+    {
+      "case_id": "pt_sarana_multigriya_finansial_gedung_smf_3",
+      "nama_objek": "PT Sarana Multigriya Finansial Gedung SMF 3",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "reffendi_novianto",
+      "nama_objek": "Reffendi Novianto",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "rumah_dinas_rohendy",
+      "nama_objek": "Rumah Dinas Rohendy",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "sholahuddin",
+      "nama_objek": "SHOLAHUDDIN",
+      "split": "train",
+      "stratum": "risk_low",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "sppg_jatimulyo_2",
+      "nama_objek": "SPPG Jatimulyo 2",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "sppg_subang_patok_beuis_rancabango",
+      "nama_objek": "SPPG SUBANG PATOK BEUIS RANCABANGO",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "susilo",
+      "nama_objek": "Susilo",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "tri_wahyuni",
+      "nama_objek": "Tri Wahyuni",
+      "split": "train",
+      "stratum": "risk_medium",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_ababil_generasi_emas",
+      "nama_objek": "Yayasan Ababil Generasi Emas",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_annur_al_laili",
+      "nama_objek": "Yayasan Annur Al-Laili",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_cahaya_sosial_abadi",
+      "nama_objek": "Yayasan Cahaya Sosial Abadi",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_fraha_sari_boga",
+      "nama_objek": "Yayasan Fraha Sari Boga",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": "dup04",
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_graha_sari_boga",
+      "nama_objek": " YAYASAN GRAHA SARI BOGA",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": "dup04",
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_indonesia_emas",
+      "nama_objek": "Yayasan Indonesia Emas",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": "dup05",
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_indonesia_emas_banjar_baru",
+      "nama_objek": "Yayasan Indonesia Emas Banjar Baru",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": "dup05",
+      "is_eligible": true,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_kesenian_sadewa_bali",
+      "nama_objek": "YAYASAN KESENIAN SADEWA BALI",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_pendidikan_cakra_cemerlang_internasional",
+      "nama_objek": "Yayasan Pendidikan Cakra Cemerlang Internasional ",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_pilar_emas",
+      "nama_objek": "Yayasan Pilar Emas",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    },
+    {
+      "case_id": "yayasan_sarining_merta_dewata",
+      "nama_objek": "Yayasan Sarining Merta Dewata",
+      "split": "train",
+      "stratum": "risk_high",
+      "dup_group": null,
+      "is_eligible": false,
+      "has_label": true
+    }
+  ],
+  "note": "Test set dikunci ke 10 kasus yang dinilai BEQA (ground-truth evaluasi)."
+}

@@ -1,0 +1,224 @@
+{
+  "case_id": "pt_bank_tabungan_negara_kc_agung_sendayu",
+  "nama_objek": "PT Bank Tabungan Negara Kc Agung Sendayu",
+  "status": "partial",
+  "missing": [
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "ocr",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "ocr",
+        "n_ocr_pages": 3
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "MS TAULANT",
+      "jenis_konstruksi": {
+        "lantai": "DASAR L ASO M",
+        "dinding": "GARANO KA PI DARE",
+        "atap": "BC"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "SURAT PERMOHONAN ASURANSI UMUM KEBAKARAN INDONESIA",
+        "Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran",
+        "— Catatan: () Jika tidak ditandatangani oleh Direksi” (\") Perusahaan Non Mikro/Kecil (“\") Yayasan",
+        "OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN",
+        "b Hydrant sat AL OAK Aa 2",
+        "Pos Pemadam kebakaran terdekat :",
+        "10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI",
+        "a Nomor Polis Catatan :"
+      ]
+    },
+    "n_chunks": 3,
+    "chunks": [
+      {
+        "chunk_id": "pt_bank_tabungan_negara_kc_agung_sendayu_chunk0",
+        "index": 0,
+        "text": "PT. BINASENTRA PURNA INSURANCE BROKER KONSULTAN DAN PIALANG ASURANSI k — MULAN DAN EJATANG ASURANSI DIISI OLEH PT. BINASENTRA PURNA INSURANCE BROKER Jl. Dr. Saharjo No.52, Jakarta Selatan 12970 Phone : (021) 2232 3915 (Hunting) Fax : (021) 2232 3916 NOMOR SPAU Email : bsp@binasentra.co.id Website : www.binasentra.co.id SURAT PERMOHONAN ASURANSI UMUM KEBAKARAN INDONESIA Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengajukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran dengan data sebagai berikut : 01. IDENTITAS TERTANGGUNG : A. TERTANGGUNG PERORANGAN Berikan tanda x untuk kotak pilihan anda” Alnama PT BANK TARUNG NEGKkK KLONG SEOAYUAL TJowo Lim Ktliv 2 Jenis Kelamin a Laki CO) Perempuan Status MA Kawin CJ Tidak 3 Tempat Tanggal Lahir RN UAN —— MM 71 hh Usia SA. am 4 Nomor KTP ——- pom bboo18 5 AlamatsesusikTP LIL. @toukamnsi EANA. 0. 15. AT/ tw. 000/0M , KELUKAMAN A3 aan . LABADAYAYA, WKECAMIYAN SuwmpIAYA, DEfow, JAwA bApT 6 Alamat Rumah (Terkini) ' KN PEN KN . (Diisi bila tidak sesuai KTP) 7 Telepon Rumah INoHP— JAWA 39 8 (Pekerjaan ”———————/OMARSwAMA DAN NENUMAME gsm! 9 Alamat Pekerjaan X. NONA MAGA LANA NO. 19-15 Hw 0017 yA, KeLuth Io —— IMAM ABADJAYA, VLECAW ATAN SUKMAJAYA , DE Po, HAMA BAK 10 Telepon Kantor Ka . 0... No.Facsimile 0 n 1 Penghasilan Rata / Tahun O« 100 Juta ds 100 Jt-500Jt CI? 500 Jt- 1M 21M 21 kSumber PONgaNeA,....3... Tabungan” WPijaman Mainnya USAHA o——”——— 13 Rekening yg dimiliki pada Bank Gr V 0... No.Rekening N6U0 183 000 Tug 14 NPWP 9Ytb Ol Athe pos : 15 Kewarganegaraan Mw LI WNA, Sebutkan 16 Dokumen Foto Copy yangharus dilampirkan a. Bila WNI: CI KTP FI NPWP b. Bila WNA Passpor/KIMS/KITAS B. TERTANGGUNG PERUSAHAAN YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL PERWAKILAN NEGARA ASING Berikan tanda x untuk kotak pilihan anda 11 Nama 0 BI 2 Ta 0 KN 0 BI: 2 Alamat (Terkini) 3 1 Telepon Kantor ”— T Na No.Facsimile n NN Ka 4 Bidang Usaha / Kegiatan po NojzinUsaha 5 Sumber Pendanaan Kan Ui Tabungan Pinjaman O Lainnya — — 2 ' 6 RekeringygdimilkipadaBank ” NoRekening ” l 7 Tempat Tanggal Pendirian . Pa INN Ka ———— 18 NPWP ' 0000000 SkalaUsha oo oo” 9 Dokumen Foto Copy yang harus dilampirkan : NPWP Tanda Daftar Perusahaan / NIB OI Laporan Keuangan Terkini, Struktur Menejemen SIUP/NIB UD Akte Pendirian Perusahaan dan Perubahan Struktur Kepemilikian, Dokumen Identitas DO Surat Keterangan Surat Kuasa dan Spesimen tanda tangan (\") Anggota Direksi (\") Kan Domisili DD SK Persetujuan Pendirian Perusahaan dari Izin Bidang Kegiatan, Deskripsi Kegiatan, Struktu MenKeu Pengurus (\"”) — Catatan: () Jika tidak ditandatangani oleh Direksi” (\") Perusahaan Non Mikro/Kecil (“\") Yayasan PEMEGANG KUASA (YANG MENANDATANGANI SPAU INI) Berikan tanda x untuk kotak pilihan anda PN Bea — 2 11 Alamat (Terkini) 12 — Tempat Tanggal Lahir . . — thn 13 Jabatan dalam Perusahaan 14 Nomor KTP Na —Inewp 0 15 Jumlah Penghasilan/tahun «100 Juta Oo? 100 It-500Jt Oo ? 500 Jt-1M KN 16 Rekening yg dimiliki pada Bank No.Rekening W 17 Dokumen Foto Copy yang harus diampikan a. Bila WNI: LI KTP",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_bank_tabungan_negara_kc_agung_sendayu_chunk1",
+        "index": 1,
+        "text": "x untuk kotak pilihan anda PN Bea — 2 11 Alamat (Terkini) 12 — Tempat Tanggal Lahir . . — thn 13 Jabatan dalam Perusahaan 14 Nomor KTP Na —Inewp 0 15 Jumlah Penghasilan/tahun «100 Juta Oo? 100 It-500Jt Oo ? 500 Jt-1M KN 16 Rekening yg dimiliki pada Bank No.Rekening W 17 Dokumen Foto Copy yang harus diampikan a. Bila WNI: LI KTP DI NPWP b. Bila WNA: DI PassporKIMS/KITAS ii) 02. ALAMAT OBJEK YANG DITUTUP ASURANSI (KO JALAN TOLE ISVANOAL BLow- NO-S1, eLuLAHAW IOBJEK PERTANGGUNAN (Bangunan Atau — TNTA JAYA 1 KELAMATAY SUUMKJAYA , KOTA DE Pou , JAWA Ym Gedung t Perabot / Peralatan / Mesin / Stock kb Barang Dagangan DII) 03. PENGGUNAAN BANGUNAN (OKUPASI) MS TAULANT Sebutkan bila ada penggunaan lain selain penggunaan / okupasi utama —— 04. NILAI OBJEK PERTANGGUNGAN OBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN aa Bangunan 2 Rp. 1. 910-000 Rincian Stock Barang Dagangan : b Perabot Rumah Tanggal Rp. - Bahan Baku/Dasar Rp.. “aj Peralatan & Mesin n Ba Rp. - Setengah Jadi Rp. ' Stock « Barang Dagangan 0 Rp. — - Barang Jadi Rp.—————— & Lain-ain Rp. . — Khusus untuk sub a, b, c dapat dibuat rincian — AR Ba 0 dalam lampiran tersendiri baik mengenai jumlah TOTAL Rp. ”291.910-609 maupun harga tiap unit / item 05. RINCIAN KONTRUKSI BANGUNAN a Lantai (termasuk basement) Keran 0. lc Atap BC b Dinding gArAno KA pi dare) ja Kerangka, Atap BC1OW p 06. LUAS BANGUNAN Lantai Dasar L ASO m2 Lantai1 —m2 Lantai2 —— m2 Lantai 3ast 10 07. POSISI BANGUNAN TERHADAP AREA SEKITARNYA POSISI a Sebelah Kiri MuANG USAK AA NN ' NN m b Sebelah ai Kanan UANG SAMA js c SebelahDepan ”—”OYACAN LINGUNGAN oo 5 sma —m d SebelahBelakang ” NAKAS PELMAAMAN (pom geu Lo Da ) 08. ALAT PEMADAM YANG TERSEDIA / TERPASANG NO NAMA ALAT JUMLAH UNIT KETERANGAN a Tabung Pemadam - Tigor Aon b Hydrant sat AL OAK Aa 2 c Water Supply - TAU TOR d Lain-lain, — - 0 Ka Ka 2-3 Pos Pemadam kebakaran terdekat : —T 09. PERIODE PERTANGGUNGAN ASURANSI Or JOby Laph sid OM YOh HO) din ——i 10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI 7 : r Kerusuhan, Pemogokan dan Akibat ! Gempa Bumi dan Letusan a Perbuatan Jahat Aa Wtoak & Gunung Berapi On am Angin Topan, Badai, Banjir dan K B enakan Akibat Ar D va & moax La Tanah Longsor DO va Gron 41. DIISI KHUSUS UNTUK PERTANGGUNGAN — Nama Penyewa oo) 4 te ma ATAS HILANGNYA UANG SEWA Jangka Waktu Kontrak sewa 3 menyewa — Besarnya Uang Sewa perbulan / tahun 12. APAKAH OBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN a Nomor Polis . b Perusahaan Asuransi € Jangka Waktu Pertanggungan LA— sd — —-— 00an a Harga Pertanggungan aa Na Ka Sms ra t) Sa 2 ma — 2 sn r aa 43: ALAMAT PENGIRIMAN POLIS ASURANSI a Kepada TALHAW b Alamat Banw. BTN MC JAWAMAR RLutt, Jl Plus worcam Map No.99, tut, kec. Manga. Tn SARA tata AYUS9 MI MENYATAKAN BAHWA: Ah iCIAN",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_bank_tabungan_negara_kc_agung_sendayu_chunk2",
+        "index": 2,
+        "text": "Nomor Polis . b Perusahaan Asuransi € Jangka Waktu Pertanggungan LA— sd — —-— 00an a Harga Pertanggungan aa Na Ka Sms ra t) Sa 2 ma — 2 sn r aa 43: ALAMAT PENGIRIMAN POLIS ASURANSI a Kepada TALHAW b Alamat Banw. BTN MC JAWAMAR RLutt, Jl Plus worcam Map No.99, tut, kec. Manga. Tn SARA tata AYUS9 MI MENYATAKAN BAHWA: Ah iCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INi KAMI BUAT DENGAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2. TERLAMPIR KAMI SAMPAIKAN FOTO BAGIAN BANGUNAN : DEPAN, BELAKANG, SAMPING (BILA ADA), BAGIAN DALAM DAN OBJEK LAINNYA YANG MENJADI OBJEK PERTANGGUNGAN. . 3. KAMI SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INI MENJADI DASAR DAN BAGIAN DARI POLIS YANG DITERBITKAN SEHUBUNGAN DENGAN PERMOHONAN KAMI INI 4. PERTANGGUNGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5. SAYA SETUJU PENUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA YAITU 2 ASOKINGI,.... DONG ...oooonnnnna Mengetahui PT. BINASENTRA PURNA TN O si Tanda Tangan / Nama Tertanggung DIISI OLEH PERUSAHAAN a Nomor Polis Catatan : b Besarnya Premi",
+        "n_words": 180
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 4,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Agung Sendayu/foto/foto1.png",
+        "width": 355,
+        "height": 238,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_agung_sendayu/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Agung Sendayu/foto/foto2.png",
+        "width": 355,
+        "height": 238,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_agung_sendayu/foto2.npy",
+        "error": null
+      },
+      {
+        "filename": "foto3.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Agung Sendayu/foto/foto3.png",
+        "width": 355,
+        "height": 238,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_agung_sendayu/foto3.npy",
+        "error": null
+      },
+      {
+        "filename": "foto4.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Bank Tabungan Negara Kc Agung Sendayu/foto/foto4.png",
+        "width": 355,
+        "height": 238,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_bank_tabungan_negara_kc_agung_sendayu/foto4.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "pt_bank_tabungan_negara_kc_agung_sendayu",
+    "query": "MS TAULANT",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "309",
+        "keterangan": "Gula bibit",
+        "score": 40.0,
+        "keyword_overlap": 0.0,
+        "rerank_score": 24.0
+      },
+      {
+        "kode": "312",
+        "keterangan": "Damar dan terpentin",
+        "score": 40.0,
+        "keyword_overlap": 0.0,
+        "rerank_score": 24.0
+      },
+      {
+        "kode": "301",
+        "keterangan": "Coklat",
+        "score": 37.5,
+        "keyword_overlap": 0.0,
+        "rerank_score": 22.5
+      },
+      {
+        "kode": "264",
+        "keterangan": "(anyaman bambu)",
+        "score": 34.78260869565217,
+        "keyword_overlap": 0.0,
+        "rerank_score": 20.87
+      },
+      {
+        "kode": "266",
+        "keterangan": "Broom, brush and paintbrush factories",
+        "score": 34.14634146341463,
+        "keyword_overlap": 0.0,
+        "rerank_score": 20.49
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "high",
+    "klausul_khusus": "1.\n*STNC 02.10.2025\n2. Alteration Clause\n3. 4. Appraisement Clause (5% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n5. Automatic Renewal Clause\n6. Average Relief Clause (85%)\n7. Awnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR.\n25,000,000 any one occurrence)\n8. 9. Bursting / Overflowing of Water Tanks Endorsement\nCapital Additions Clause (Max 10% of TSI)\n10. Civil Authorities Clause\n11. 12. 13. Claim Preparation and Cost of Rewriting Records Clause\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nCommunicable Disease Endorsement - LMA 5393\n14. Cost of Re-erection Clause\n15. Cyber Exclusion Clause - NMA 2915\n16. Designation of Property Clause\n17. DISPUTE CLAUSE (AAUI No.16/AAUI/2012)\n18. Electronic Date Recognition Endorsement A; NMA 2008 11/12/1997\n19. Employee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n20. Fire Brigade Charge Clause (Max 5% of TSI)\n21. Fire Extinguishing Cost Clause (Max 5% of TSI)\n22. General Interest Clause\n23. Impact by Own Vehicle Clause\n24. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n25. Loss Notification Clause (90 days)\n26. LOSS RENT CLAUSE\n27. Minor Alterations and Repairs Clause\n28. Misdescription Clause\n29. New Replacement Value Clause\n30. Nominated Loss Adjuster:\n- PT McLarens Indonesia\n- PT Utama Nilai Sentosa\n- PT Royal Conocean International Adjustment\n- PT Axist International Indonesia\n31. Notification Clause\n32. Nuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n33. Outbuilding Clause\n34. Public Authorities Clause\n35. 36. 37. Removal of Debris Clause (Max. 10% of TSI)\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nSeepage and Pollution Risks - NMA 1685\n38. Services Clause\n39. Special Electrical Short Circuit Clause\n40. Structural Alteration Clause\n41. Terrorism and Sabotage Exclusion\n42. 43. TIME ADJUSTMENT CLAUSE (72 HOURS)\nTransmission and Distribution Lines Exclusion Clause\n44. War and Civil War Exclusion Clause - NMA 464\n45. Workmen’s Clause\n46. WPC 60 days sejak tanggal terbit Polis",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "high",
+    "risk_source": "label",
+    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
+      "Warranty Payment Clause (30 hari sejak polis diterima)",
+      "Self insured retention / co-insurance untuk peril utama"
+    ],
+    "extensions": [],
+    "exclusions": [
+      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi"
+    ],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_bank_tabungan_negara_kc_agung_sendayu.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

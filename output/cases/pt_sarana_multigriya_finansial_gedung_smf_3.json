@@ -3,8 +3,7 @@
   "nama_objek": "PT Sarana Multigriya Finansial Gedung SMF 3",
   "status": "partial",
   "missing": [
-    "tanpa_dokumen",
-    "label_belum_lengkap"
+    "tanpa_dokumen"
   ],
   "text": {
     "n_documents": 0,
@@ -18,7 +17,17 @@
       "catatan_surveyor": []
     },
     "n_chunks": 0,
-    "chunks": []
+    "chunks": [],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "teks kosong"
+    }
   },
   "visual": {
     "n_images": 13,
@@ -29,6 +38,7 @@
         "width": 370,
         "height": 402,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto1.npy",
         "error": null
       },
@@ -38,6 +48,7 @@
         "width": 403,
         "height": 410,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto2.npy",
         "error": null
       },
@@ -47,6 +58,7 @@
         "width": 386,
         "height": 519,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto3.npy",
         "error": null
       },
@@ -56,6 +68,7 @@
         "width": 271,
         "height": 656,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto4.npy",
         "error": null
       },
@@ -65,6 +78,7 @@
         "width": 308,
         "height": 439,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto5.npy",
         "error": null
       },
@@ -74,6 +88,7 @@
         "width": 188,
         "height": 171,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto6.npy",
         "error": null
       },
@@ -83,6 +98,7 @@
         "width": 407,
         "height": 607,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto7.npy",
         "error": null
       },
@@ -92,6 +108,7 @@
         "width": 347,
         "height": 336,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto8.npy",
         "error": null
       },
@@ -101,6 +118,7 @@
         "width": 367,
         "height": 557,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto9.npy",
         "error": null
       },
@@ -110,6 +128,7 @@
         "width": 1872,
         "height": 4160,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto10.npy",
         "error": null
       },
@@ -119,6 +138,7 @@
         "width": 414,
         "height": 544,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto11.npy",
         "error": null
       },
@@ -128,6 +148,7 @@
         "width": 339,
         "height": 550,
         "ok": true,
+        "image_type": "interior",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto12.npy",
         "error": null
       },
@@ -137,10 +158,22 @@
         "width": 2664,
         "height": 5920,
         "ok": true,
+        "image_type": "eksterior",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_sarana_multigriya_finansial_gedung_smf_3/foto13.npy",
         "error": null
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
   },
   "occupancy": {
     "case_id": "pt_sarana_multigriya_finansial_gedung_smf_3",
@@ -150,40 +183,99 @@
     "matched_kode": "2971",
     "matched_keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
     "score": 73.01587301587301,
+    "rerank_score": 78.81,
     "tarif_bawah": 0.497,
     "tarif_atas": 0.621,
     "candidates": [
       {
         "kode": "2971",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks not exceeding 6 storeys above ground level",
-        "score": 73.01587301587301
+        "score": 73.01587301587301,
+        "keyword_overlap": 1.0,
+        "rerank_score": 78.81
       },
       {
         "kode": "2972",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 6 storeys up to 18 storeys above ground level",
-        "score": 73.01587301587301
+        "score": 73.01587301587301,
+        "keyword_overlap": 1.0,
+        "rerank_score": 78.81
       },
       {
         "kode": "2973",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks exceeding 18 storeys above ground level",
-        "score": 73.01587301587301
+        "score": 73.01587301587301,
+        "keyword_overlap": 1.0,
+        "rerank_score": 78.81
       },
       {
         "kode": "2975",
         "keterangan": "Apartments/ condominiums, offices, multi-storeyed car parks - exceeding 24 storeys above ground",
-        "score": 73.01587301587301
+        "score": 73.01587301587301,
+        "keyword_overlap": 1.0,
+        "rerank_score": 78.81
       },
       {
         "kode": "2978",
         "keterangan": "Independent analytical laboratories",
-        "score": 65.93406593406593
+        "score": 65.93406593406593,
+        "keyword_overlap": 0.667,
+        "rerank_score": 62.89
       }
     ],
     "matched": true
   },
   "label": {
-    "kelas_risiko": "",
-    "klausul_khusus": "",
+    "kelas_risiko": "medium",
+    "klausul_khusus": "1. Alteration Clause\n2. 3. Appraisement Clause (5% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n4. Automatic Renewal Clause\n5. Average Relief Clause (85%)\n6. Awnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR.\n25,000,000 any one occurrence)\n7. 8. Bursting / Overflowing of Water Tanks Endorsement\nCapital Additions Clause (Max 10% of TSI)\n9. Civil Authorities Clause\n10. 11. 12. Claim Preparation and Cost of Rewriting Records Clause\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nCommunicable Disease Endorsement - LMA 5393\n13. Cost of Re-erection Clause\n14. Cyber Exclusion Clause - NMA 2915\n15. Designation of Property Clause\n16. DISPUTE CLAUSE (AAUI No.16/AAUI/2012)\n17. Electronic Date Recognition Endorsement A; NMA 2008 11/12/1997\n18. Employee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n19. Fire Brigade Charge Clause (Max 5% of TSI)\n20. Fire Extinguishing Cost Clause (Max 5% of TSI)\n21. General Interest Clause\n22. Impact by Own Vehicle Clause\n23. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n24. Loss Notification Clause (90 days)\n25. Minor Alterations and Repairs Clause\n26. Misdescription Clause\n27. New Replacement Value Clause\n28. Nominated Loss Adjuster:\n- PT McLarens Indonesia\n- PT Utama Nilai Sentosa\n- PT Royal Conocean International Adjustment\n- PT Axist International Indonesia\n29. Notification Clause\n30. Nuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n31. Outbuilding Clause\n32. Public Authorities Clause\n33. 34. 35. Removal of Debris Clause (Max. 10% of TSI)\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nSeepage and Pollution Risks - NMA 1685\nBusiness Licenses MOF Reg.\nBroker Membership Reg.\nKEP-514/KMK.017/1994\n031-1988/APPARINDO\n36. Services Clause\n37. Special Electrical Short Circuit Clause\n38. Structural Alteration Clause\n39. Terrorism and Sabotage Exclusion\n40. TIME ADJUSTMENT CLAUSE (72 HOURS)\n41. Transmission and Distribution Lines Exclusion Clause\n42. War and Civil War Exclusion Clause - NMA 464\n43. Workmen’s Clause\n44. WPC 60 days sejak tanggal terbit Polis\n45. xxxx STNC UP TO 18.12.2025",
     "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause",
+      "Loss of Rent Clause",
+      "Public Authorities Clause",
+      "Bankers Clause",
+      "All Other Contents (limit agregat)"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [
+      "hotel|penginapan|apartemen|apartment|kondominium",
+      "bank|kantor|office|finansial"
+    ],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n  - Loss of Rent Clause\n  - Public Authorities Clause\n  - Bankers Clause\n  - All Other Contents (limit agregat)\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "medium",
+    "prob_low": 0.2780437171459198,
+    "prob_medium": 0.4278983473777771,
+    "prob_high": 0.2940579354763031,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_sarana_multigriya_finansial_gedung_smf_3.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.508,
+    "damage_severity_score": 0.2941,
+    "damage_level": "minor",
+    "risk_visual": "medium",
+    "model_version": "fusion-crossattn-v1"
   }
 }

@@ -1,10 +1,8 @@
 {
   "case_id": "bali_tower",
   "nama_objek": "bali tower",
-  "status": "partial",
-  "missing": [
-    "label_belum_lengkap"
-  ],
+  "status": "complete",
+  "missing": [],
   "text": {
     "n_documents": 1,
     "source_method": "native",
@@ -31,7 +29,17 @@
         "text": "1 rezky@binasentra.co.id From: anita.yuliana@balitower.co.id Sent: Jumat, 22 November 2024 09:57 To: toni@binasentra.co.id Cc: 'Procurement'; sodik@balitower.co.id; business@binasentra.co.id Subject: FW: Asuransi Site VSAT periode 1 Nov 24 - 31 Oct 25 Attachments: Data Site VSAT BKS dan PIM.xlsx Dear Pak Toni, Saat ini kami sedang membutuhkan asuransi PAR EQ dan CGL untuk site VSAT di lapangan dengan Periode Asuransi 1 tahun yaitu 1 November 2024 – 31 October 2025 summary sebagai berikut: Owner Jumlah site Total Uang Pertanggungan BKS 980 12.649.734.387 PIM 5318 75.992.900.719 Mohon di bantu mengirimkan penawaran (QS) dan perhitungan rate nya . Terimakasih, Anita . From: dewi.yustianingsih@balitower.co.id <dewi.yustianingsih@balitower.co.id> Sent: Friday, 01 November 2024 17:46 To: 'Nina Dwiastuti' <nina.dwiastuti@balitower.co.id>; anita.yuliana@balitower.co.id; 'Procurement' <procurement@balitower.co.id> Cc: 'Mariam' <mariam@balitower.co.id>; 'Didiet Indrawan' <didiet.indrawan@balitower.co.id>; 'Denny Hadrian' <denny.hadrian@balitower.co.id> Subject: Asuransi Site VSAT periode 1 Nov 24 - 31 Oct 25 Dear Bu Nina dan Mb Anita, Mohon bantu pencarian vendor untuk asuransi PAR EQ dan CGL untuk site VSAT di lapangan dengan Periode Asuransi 1 tahun yaitu 1 November 2024 – 31 October 2025 summary sebagai berikut: Owner Jumlah site Total Uang Pertanggungan BKS 980 12.649.734.387 PIM 5318 75.992.900.719 Terima kasih, Salam, Dewi Yustianingsih",
         "n_words": 187
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
   },
   "visual": {
     "n_images": 10,
@@ -42,6 +50,7 @@
         "width": 1599,
         "height": 899,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto1.npy",
         "error": null
       },
@@ -51,6 +60,7 @@
         "width": 1600,
         "height": 1200,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto2.npy",
         "error": null
       },
@@ -60,6 +70,7 @@
         "width": 1200,
         "height": 1600,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto3.npy",
         "error": null
       },
@@ -69,6 +80,7 @@
         "width": 1200,
         "height": 1600,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto4.npy",
         "error": null
       },
@@ -78,6 +90,7 @@
         "width": 1200,
         "height": 1600,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto5.npy",
         "error": null
       },
@@ -87,6 +100,7 @@
         "width": 1600,
         "height": 1200,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto6.npy",
         "error": null
       },
@@ -96,6 +110,7 @@
         "width": 1600,
         "height": 1200,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto7.npy",
         "error": null
       },
@@ -105,6 +120,7 @@
         "width": 1200,
         "height": 1600,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto8.npy",
         "error": null
       },
@@ -114,6 +130,7 @@
         "width": 1600,
         "height": 1200,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto9.npy",
         "error": null
       },
@@ -123,10 +140,22 @@
         "width": 1200,
         "height": 1600,
         "ok": true,
+        "image_type": "unknown",
         "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/bali_tower/foto10.npy",
         "error": null
       }
-    ]
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
   },
   "occupancy": {
     "case_id": "bali_tower",
@@ -136,40 +165,92 @@
     "matched_kode": "2929",
     "matched_keterangan": "Telecommunication operator engaged in furnishing telephone voice and data communication including their telephone transmission such as optical fiber and microwave or satellite facilities",
     "score": 87.91208791208791,
+    "rerank_score": 79.0,
     "tarif_bawah": 0.886,
     "tarif_atas": 1.107,
     "candidates": [
       {
         "kode": "2929",
         "keterangan": "Telecommunication operator engaged in furnishing telephone voice and data communication including their telephone transmission such as optical fiber and microwave or satellite facilities",
-        "score": 87.91208791208791
+        "score": 87.91208791208791,
+        "keyword_overlap": 0.75,
+        "rerank_score": 79.0
       },
       {
         "kode": "29291",
         "keterangan": "Data center",
-        "score": 87.91208791208791
+        "score": 87.91208791208791,
+        "keyword_overlap": 0.75,
+        "rerank_score": 79.0
+      },
+      {
+        "kode": "2927",
+        "keterangan": "Radio broadcasting, television broadcasting & relay stations, transmission tower including microwave transmission tower and relay tower",
+        "score": 54.3046357615894,
+        "keyword_overlap": 0.5,
+        "rerank_score": 50.08
       },
       {
         "kode": "283",
         "keterangan": "Overhead power transmission lines and networks",
-        "score": 57.142857142857146
+        "score": 57.142857142857146,
+        "keyword_overlap": 0.25,
+        "rerank_score": 43.04
       },
       {
         "kode": "2251",
         "keterangan": "Manufacture and or assembly of telecommunication apparatus",
-        "score": 55.81395348837209
-      },
-      {
-        "kode": "2252",
-        "keterangan": "Manufacture and or assembly of computer apparatus",
-        "score": 55.81395348837209
+        "score": 55.81395348837209,
+        "keyword_overlap": 0.25,
+        "rerank_score": 42.24
       }
     ],
     "matched": true
   },
   "label": {
-    "kelas_risiko": "",
-    "klausul_khusus": "",
+    "kelas_risiko": "medium",
+    "klausul_khusus": "1. Alteration Clause\n2. 3. Appraisement Clause (5% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n4. Automatic Renewal Clause\n5. Average Relief Clause (85%)\n6. Awnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR.\n25,000,000 any one occurrence)\n7. 8. Bursting / Overflowing of Water Tanks Endorsement\nCapital Additions Clause (Max 10% of TSI)\n9. Civil Authorities Clause\n10. 11. 12. Claim Preparation and Cost of Rewriting Records Clause\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nCommunicable Disease Endorsement - LMA 5393\n13. Cost of Re-erection Clause\n14. Cyber Exclusion Clause - NMA 2915\n15. Designation of Property Clause\n16. DISPUTE CLAUSE (AAUI No.16/AAUI/2012)\n17. Electronic Date Recognition Endorsement A; NMA 2008 11/12/1997\n18. Employee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n19. Fire Brigade Charge Clause (Max 5% of TSI)\n20. Fire Extinguishing Cost Clause (Max 5% of TSI)\n21. General Interest Clause\n22. Impact by Own Vehicle Clause\n23. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n24. Loss Notification Clause (90 days)\n25. Minor Alterations and Repairs Clause\n26. Misdescription Clause\n27. New Replacement Value Clause\n28. Nominated Loss Adjuster:\n- PT McLarens Indonesia\n- PT Utama Nilai Sentosa\n- PT Royal Conocean International Adjustment\n- PT Axist International Indonesia\n29. Notification Clause\n30. Nuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n31. Outbuilding Clause\n32. Public Authorities Clause\n33. 34. 35. Removal of Debris Clause (Max. 10% of TSI)\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nSeepage and Pollution Risks - NMA 1685\nBusiness Licenses MOF Reg.\nBroker Membership Reg.\nKEP-514/KMK.017/1994\n031-1988/APPARINDO\n36. Services Clause\n37. Special Electrical Short Circuit Clause\n38. Structural Alteration Clause\n39. Terrorism and Sabotage Exclusion\n40. TIME ADJUSTMENT CLAUSE (72 HOURS)\n41. Transmission and Distribution Lines Exclusion Clause\n42. War and Civil War Exclusion Clause - NMA 464\n43. Workmen’s Clause\n44. WPC 60 days sejak tanggal terbit Polis\n45. xxxx STNC UP TO 18.12.2025",
     "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "medium",
+    "risk_source": "label",
+    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty Payment Clause (45 hari sejak polis diterima)",
+      "Survey risiko berkala didokumentasikan"
+    ],
+    "extensions": [
+      "Structural Alteration Clause"
+    ],
+    "exclusions": [],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "medium",
+    "prob_low": 0.27725061774253845,
+    "prob_medium": 0.4312976002693176,
+    "prob_high": 0.2914517819881439,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/bali_tower.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5071,
+    "damage_severity_score": 0.2915,
+    "damage_level": "minor",
+    "risk_visual": "medium",
+    "model_version": "fusion-crossattn-v1"
   }
 }

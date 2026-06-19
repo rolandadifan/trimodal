@@ -1,0 +1,192 @@
+{
+  "case_id": "pt_blambangan_sejahtera_uatam",
+  "nama_objek": "PT Blambangan Sejahtera uatam",
+  "status": "partial",
+  "missing": [
+    "foto<3",
+    "okupasi_tak_match"
+  ],
+  "text": {
+    "n_documents": 1,
+    "source_method": "native",
+    "documents": [
+      {
+        "filename": "doc1.pdf",
+        "n_pages": 3,
+        "method": "native",
+        "n_ocr_pages": 0
+      }
+    ],
+    "entities": {
+      "okupasi_teks": "(OKUPAS )",
+      "jenis_konstruksi": {
+        "atap": "BEHON",
+        "kerangka": "BEHON"
+      },
+      "kelas_konstruksi": null,
+      "nilai_pertanggungan": null,
+      "catatan_surveyor": [
+        "Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengalukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran",
+        ",10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI"
+      ]
+    },
+    "n_chunks": 2,
+    "chunks": [
+      {
+        "chunk_id": "pt_blambangan_sejahtera_uatam_chunk0",
+        "index": 0,
+        "text": "iiilr 1lrl ltl I i]: iili ,.1 rl iii DIISI OLEH PT BINASENTRA PURNA NOMOR SPPA ..tt!hr*&#@. ry PT. BINASENTRA PURNA KO\\SULTAN DAN PIALANG ASURANSI N(). IZIN OJK ;514/KN!K.0l7/1s94 JI. Dr. Sahar.jo No.52, Jakarta Selatan 12970 Phone : (021) 7)3239L5 (Hunting) Fax: (021) 22323916 .co.id Website : www. Ema il 1 Nama Status Z Kawin Z tidax I tat<i A Perempuan 2 Jenis Kelamin thn Usia J Tempat Ta Lah ir t Nomoi'KTP 5 Alamat sesuai KTP 6 AIamat Rumah (Terkini) ( Diisi bila tidak sesuai KTP ) No HP 7 T Rumah I Pekerjaan I No.Facsimile 10 11 Telepon Kantor Penghasilan Rata / Tahun l)1100 luta a> 100 Jt-500Jt A> soo Lt-tu l)> l ltt J Latnnya Z Tabungan D Pinlaman il Sumber Pendanaan No.Rekening 13 Reken dimiliki Bank NPVVP 14 I wvt l) wnn, sebutkan IJ Kewarganegaraan a, Bila wNl : D rcrP A NPwP b, Bila WNA . A Passpor/KlAtlS/K/IAS 16 Dckumen Foto Copy yang harus dilampirkan I Nama NJ64N P/4 tlTAM, 7e,Aih*. irman l,Jo. tt). 2 Alamat (Terkini) banW b'A!^gvt o 2a7.7 No.Facsimile J Telepon Kantor No.lzin Usaha t2 oel oL\\o9t4 Usaha / n €L ENee6\\ (lwl 4 5 Sumber Pendanaan D Lainnya l) labungan a) Pnlaman No.Rekening b 7 6 Rekeninq yg dimiliki pada Bank N 7 Tempat Tanggal Pendirian Skala Usaha USa. cA. 006t 4r 8 NPWP I l) Akte Pendirian Perusahaan dan Perubahan Strukur Kepemilikian, Dokumen ldentitas E Sural K.eterangan I Sural Kuasa dan Spesimen tanda tangan l-) - Anggota Direksi (-) Donisili - tr SK persetujuan pendirian perusahaai dari Z lzin Bidang Kegiatan,Deskipsi Kegiatan, llenKeu Pengurus (r**) Dokumen Foto Copy yang harus dilampirkan 17 Tanda Daftar Perusahaan / NIB Z Laporan Keuangan Terkini, Struktur oleh Direksi Jika tidak dita Perusahaan Non tl'likro/Kecil fr Npwp I S/UPi /V/B 10 Na nna (rLIAM Nl L e\\ m4n N0. l\\2 /HP LJb I 15a,nyruw 11 Usia thn \\AJ 12 13 iabatan daiam Perusahaan NPWP ?s\\ 01 6 11 J 1100 Juta V> too Jt-500Jt l)> soo Lt-ttut Ar 1 l,l 15 Junrtah Pengnasilan/tahun No.Rekening lo dimiliki Bank Rekenrng b, Bila WNA J Passpor/KltlS/KIIAS KTP Z NPWP a. Bila WNI i7 DokL.imen Fcto Copy yang harus d!lampirkan Yang bertanda tangan dibawah ini kami/saya sebagai Tertanggung mengalukan Permohonan Penutupan (Pertanggungan) Asuransi Kebakaran dengan data sebagai berikut: 01. IDENTITAS TERTANGGUNG : A, TERTANGGUNG PERORANGAN Beikan tanda x untuk kotak anda B, TERTANGGUNG PERUSAHAAN / YAYASAN / LEMBAGA ATAU INSTANSI PEMERINTAH / LEMBAGA INTERNASIONAL / PERWAKILAN NEGARA Berikan x kotak anda KUASA ANG MENANDA Berikan tanda x untuk kotak l1l 'liil Alamat Pekerjaan p0_/],-./--{-ols fua+-fA ,\\iar'nal (Terkini) Ternpat ianqqal i-ahir Norncr KTP $4, NILAI OBJEK PERTANGGUNGAN 05. RINCIAN KONTRUKSI BANGUNAN 06\" LUAS BANGUNAN EBJEK PERTANGGUNGAN HARGA PERTANGGUNGAN CATATAN a b Ba ngu na n Rp.77E.8oo.ooo / Rincian Stock Barang Dagangan - Bahan Baku/Dasar Rp - Setengah Jadi Rp - Barang Jadi Rp / Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai lumlah maupun harga tiap unit / item Perabot Rumah Tanggal Rp. Peialatan & lvlesin np,(??'Gco.cq) d Stock Barang Dagangan Rq' Rp. Lain-lain TOTAL Rp.",
+        "n_words": 512
+      },
+      {
+        "chunk_id": "pt_blambangan_sejahtera_uatam_chunk1",
+        "index": 1,
+        "text": "CATATAN a b Ba ngu na n Rp.77E.8oo.ooo / Rincian Stock Barang Dagangan - Bahan Baku/Dasar Rp - Setengah Jadi Rp - Barang Jadi Rp / Khusus untuk sub a, b, c dapat dibuat rincian dalam lampiran tersendiri baik mengenai lumlah maupun harga tiap unit / item Perabot Rumah Tanggal Rp. Peialatan & lvlesin np,(??'Gco.cq) d Stock Barang Dagangan Rq' Rp. Lain-lain TOTAL Rp. gtb.Aoo-oeo 02, ALAMAT OBJEK YANG DITUTUP ASURANSI / 0BJEK PERTANGGUNAN (Bangunan Atau Gedung + Perabot I Peralatan / Ii/esin I Stock Barang Dagangan DII) rl:Frrga \\zrnugwut\" F us F-.* ool Kst ltwtpu , k-tb .flavtgtrtla.vrS Qsaa D( s?rbu 03. PENGGUNAAN BANGUNAN (OKUPAS ) Sebulkan bila ada penggunaan lain selain pergcrlraal / okupasi utama m2 9o a La ntai !q4w,rir- < T4urh4 c Atap 6etDh Cor a Sinding \\rlyfWk d Kerangka Atap behon OB\" PHR'ODEPERTANGGUNGANASURANSI 9z rpz r 2p& o9 0s 2n% std ,10. PERLUASAN JAMINAN ASURANSI KEBAKARAN YANG DIKEHENDAKI a Kerusuhan, Pemogokan dan Akibat Perbuaran Jahat E vn I rroex c Gempa Bumi dan Letusan Gunung Berapi E vn E rrnnx b Angin Topan, Badai, Banjir dan Kerursakan Akibat Air E ya tr lonx d Tanah Longsor E yn E rronr Nama Penyewa Jangka Waktu Kontrak sewa menyewa Besarnya Uang Sewa perbulan / tahun lll r-antai Dasar _m2 Lantai 1 _m2 Lantai 2 _m2 Lantai 3 dst _n2 S7. POSI$i BANGUNAN TERHADAP AREA SEKITARNYA POSTST JARAK :\"ebelah Kiri b r Sebelah Kanan B.umah ?m tunul\" 5m I Sebelah Depan I \"\\11 Poqo b m Sebeiah Selakano lrrbun Im 38, 3iLAtr PEMADAM YANG TERSEDIA/TERPASANG NAMA ALAT JUMLAH UNIT KETERANGAN e Tebung Pernadam 6 unilr ts6YU AeaB 6? t 2 utuff AP}F gt$ , \\ tr^it jtrr n I U.,1\"^^+ i Waier Supply 0 -ain-lain, I tr_bt rli ;1,1 I 1, DIiSI KHUSUS UNTUK PERTANGGUNGAN ATAS HILANIGNYA UANG SEWA i2^ S,PAKAH CIBJEK PERTANGGUNGAN INI JUGA DIASURANSIKAN PADA PERUSAHAAN ASURANSI LAIN a Nomcr Polis borq'rqt .l4o.2s 'oolot lges /ooo b Perusahaan Asuransi ft Aturnu6i JaS4 [wDoN]tS\\+ ;angka \\A/aktu Pedanggungan ?i-t lt,Letf5 sld ,-? tj6,1rs4t I th bl d Harga Pertanggungan np. 9l?.400.0O iii,i, a l2l t. Ens kc Ban o Kepada Brau$i A No.f5-\\ B.: ksl hoVo, ALVI 6s4 t8 b Alamat {3\" ALAMAT PENGIRIMAN POLIS ASURANSI ;iirir rLl *ENGAN IhII KAMI MENYATAKAN BAHWA : ,: T,ITNRANGAN - KETERANGAN DAN PERINCIAN HARTA BENDA DIDALAM SURAT PERMINTAAN PENUTUPAN ASURANSI INI KAMI Bt]AI DEI{GAN LENGKAP DAN BENAR SEPANJANG PENGETAHUAN DAN KEYAKINAN KAMI. 2, TTRLAIJPIR KAMi SAMPAIKAN FOTO BAGIAN BANGUNAN : DEPAN, BELAKANG, SAMPING (BILA ADA), BAGIAN DALAIM DAN CEJEK LAii'.JNYA YANG MENJADI OBJEK PERTANGGUNGAN. :. KA.Mi SETUJU SURAT PERMINTAAN PENUTUPAN ASURANSI INIMENJADI DASAR DAN BAGIAN DARI POLISYANG DITERBITKAN SiHUBUI'JGAi{ DENGAN PERMOHONAN KAMI INI 4. PER-I.A.NGGUI\\jGAN INI HANYA AKAN BERLAKU SETELAH ADANYA PERSETUJUAN DARI PIHAK ASURANSI 5. SAYA SETUJU PEI,IUTUPAN INI DILAKUKAN OLEH PERUSAHAAN ASURANSI REKANAN PT BINASENTRA PURNA lAiTrJ: Mengetahui P'i BINASENTRA PURNA rOa SluQi\"Ntltr-fe$ ul)*/n NI{SIOLTH PERL'SAHAAN c Nomoi-Poiis Catatan la .Besarnya Pienri iiil iil Ba\"qu.la*41 ........Y........../lt..r eS Mer \\riltt ) Tanda Tangan / Nama Tertanggung ( !,i ir.j :lli",
+        "n_words": 500
+      }
+    ],
+    "embedding": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "dim": 768,
+      "n_tokens": 0,
+      "n_windows": 0,
+      "embedding_path": null,
+      "has_embedding": false,
+      "error": "model tidak tersedia"
+    }
+  },
+  "visual": {
+    "n_images": 2,
+    "images": [
+      {
+        "filename": "foto1.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Blambangan Sejahtera uatam/foto/foto1.png",
+        "width": 648,
+        "height": 491,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_blambangan_sejahtera_uatam/foto1.npy",
+        "error": null
+      },
+      {
+        "filename": "foto2.png",
+        "path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/dataset/PT Blambangan Sejahtera uatam/foto/foto2.png",
+        "width": 648,
+        "height": 486,
+        "ok": true,
+        "image_type": "unknown",
+        "preprocessed_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_foto/pt_blambangan_sejahtera_uatam/foto2.npy",
+        "error": null
+      }
+    ],
+    "embedding": {
+      "model_name": "vit_base_patch16_224",
+      "pooling": "cls",
+      "agg_method": "mean",
+      "dim": 768,
+      "n_images": 0,
+      "case_embedding_path": null,
+      "has_embedding": false,
+      "error": "model ViT tidak tersedia",
+      "images": []
+    }
+  },
+  "occupancy": {
+    "case_id": "pt_blambangan_sejahtera_uatam",
+    "query": "(OKUPAS )",
+    "kelas_konstruksi": 2,
+    "query_source": "label",
+    "matched_kode": null,
+    "matched_keterangan": null,
+    "score": 0.0,
+    "rerank_score": 0.0,
+    "tarif_bawah": null,
+    "tarif_atas": null,
+    "candidates": [
+      {
+        "kode": "301",
+        "keterangan": "Coklat",
+        "score": 54.54545454545455,
+        "keyword_overlap": 0.0,
+        "rerank_score": 32.73
+      },
+      {
+        "kode": "300",
+        "keterangan": "Kina",
+        "score": 44.44444444444444,
+        "keyword_overlap": 0.0,
+        "rerank_score": 26.67
+      },
+      {
+        "kode": "316",
+        "keterangan": "Kelapa sawit",
+        "score": 35.294117647058826,
+        "keyword_overlap": 0.0,
+        "rerank_score": 21.18
+      },
+      {
+        "kode": "313",
+        "keterangan": "Cengkeh dan rempah- rempah",
+        "score": 31.578947368421055,
+        "keyword_overlap": 0.0,
+        "rerank_score": 18.95
+      },
+      {
+        "kode": "317",
+        "keterangan": "Tembakau",
+        "score": 30.769230769230774,
+        "keyword_overlap": 0.0,
+        "rerank_score": 18.46
+      }
+    ],
+    "matched": false
+  },
+  "label": {
+    "kelas_risiko": "high",
+    "klausul_khusus": "Asbestos Exclusion Clause\n2. Banker Clause\n3. Communicable Disease Exclusion - LMA 5393\n4. Cyber Exclusion Clause - NMA 2915\n5. Cyber Loss Limited Exclusion Clause - LMA 5410\n6. Electronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n7. 8. 9. 10. 11. Extra Contractual Obligation Exclusion Endorsement\nFire Brigade Charges Clause (Max 5% of TSI)\nFire Extinguishing Cost Clause (Max 5% of TSI)\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\nNuclear Energy Risk Exclusion Clause 1994 – NMA 1975 (a)\n12. Outbuildings Clause\n13. POLIS STANDAR ASURANSI KEBAKARAN INDONESIA\n14. Reinstatement Value Clause\n15. Removal of Debris Clause (10% of CLAIM)\n16. Sanction Limitation Exclusion Clause\n17. Seepage and Pollution Risks - NMA 1685\n18. Subject to :\na. No cover given and no known or reported losses up to actual binding date\nb. Subject to no claim as at binding confirmation from the Insured to Binagriya\nc. Clean loss record for the last 3 years (including flood)\nd. Risk location is not located at flood prone area\ne. Not a silent risk\nf. Not a public warehouse\ng. Not pasar risk\nh. Dapat dilalui pemadam kebakaran\ni. PFE available dan berfungsi\nj. CCTV Installed or Security Guard 24 hours\nk. Good housekeeping & regurarly maintenance\nl. The insured shall always enforce a non-smoking regulation on premise\nm. Seluruh pelaksanaan operasional sesuai standar operasional prosedur PT Pertamina\n(Persero)\n19. 20. Terrorism and Sabotage Exclusion Clause\nTransmission & Distribution Lines Exclusion Clause\n21. War and Civil War Exclusion Clause - NMA 464\n22. WPC 60 days sejak tanggal terbit Polis",
+    "sumber_label": "BEQA"
+  },
+  "clause_selection": {
+    "kelas_risiko": "high",
+    "risk_source": "label",
+    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
+    "subjectivity": [
+      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
+      "Warranty Payment Clause (30 hari sejak polis diterima)",
+      "Self insured retention / co-insurance untuk peril utama"
+    ],
+    "extensions": [],
+    "exclusions": [
+      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi"
+    ],
+    "base_clauses": [
+      "Alteration Clause",
+      "Appraisement Clause",
+      "Architects, Surveyor and Consulting Engineers Expenses Clause",
+      "Reinstatement Value Clause",
+      "Communicable Disease Exclusion (LMA 5393)",
+      "Cyber Exclusion Clause (NMA 2915)",
+      "Electronic Date Recognition Clause (EDRC)",
+      "Sanction Limitation and Exclusion Clause"
+    ],
+    "matched_okupasi_rules": [],
+    "rule_version": "1.0",
+    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
+  },
+  "risk_classification": {
+    "kelas_risiko": "high",
+    "prob_low": 0.29917478561401367,
+    "prob_medium": 0.24107137322425842,
+    "prob_high": 0.45975378155708313,
+    "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_blambangan_sejahtera_uatam.npy",
+    "model_version": "fusion-crossattn-v1"
+  },
+  "visual_attributes": {
+    "structural_vulnerability_index": 0.5803,
+    "damage_severity_score": 0.4598,
+    "damage_level": "minor",
+    "risk_visual": "high",
+    "model_version": "fusion-crossattn-v1"
+  }
+}

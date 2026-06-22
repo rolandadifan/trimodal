@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .DS_Store
 finetune/base-qwen-4bit/
+note.txt
+.~Form_Permintaan_Label_BEQA.xlsx
+Bab_IV_Implementasi_dan_Pengujian.docx

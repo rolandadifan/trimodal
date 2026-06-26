@@ -49,11 +49,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 1615,
+      "n_windows": 4,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/pt_blambangan_sejahtera_uatam.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -85,11 +85,24 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 2,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_blambangan_sejahtera_uatam/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_blambangan_sejahtera_uatam/foto1.npy"
+        },
+        {
+          "filename": "foto2.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_blambangan_sejahtera_uatam/foto2.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -147,45 +160,18 @@
     "klausul_khusus": "Asbestos Exclusion Clause\n2. Banker Clause\n3. Communicable Disease Exclusion - LMA 5393\n4. Cyber Exclusion Clause - NMA 2915\n5. Cyber Loss Limited Exclusion Clause - LMA 5410\n6. Electronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n7. 8. 9. 10. 11. Extra Contractual Obligation Exclusion Endorsement\nFire Brigade Charges Clause (Max 5% of TSI)\nFire Extinguishing Cost Clause (Max 5% of TSI)\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\nNuclear Energy Risk Exclusion Clause 1994 – NMA 1975 (a)\n12. Outbuildings Clause\n13. POLIS STANDAR ASURANSI KEBAKARAN INDONESIA\n14. Reinstatement Value Clause\n15. Removal of Debris Clause (10% of CLAIM)\n16. Sanction Limitation Exclusion Clause\n17. Seepage and Pollution Risks - NMA 1685\n18. Subject to :\na. No cover given and no known or reported losses up to actual binding date\nb. Subject to no claim as at binding confirmation from the Insured to Binagriya\nc. Clean loss record for the last 3 years (including flood)\nd. Risk location is not located at flood prone area\ne. Not a silent risk\nf. Not a public warehouse\ng. Not pasar risk\nh. Dapat dilalui pemadam kebakaran\ni. PFE available dan berfungsi\nj. CCTV Installed or Security Guard 24 hours\nk. Good housekeeping & regurarly maintenance\nl. The insured shall always enforce a non-smoking regulation on premise\nm. Seluruh pelaksanaan operasional sesuai standar operasional prosedur PT Pertamina\n(Persero)\n19. 20. Terrorism and Sabotage Exclusion Clause\nTransmission & Distribution Lines Exclusion Clause\n21. War and Civil War Exclusion Clause - NMA 464\n22. WPC 60 days sejak tanggal terbit Polis",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "high",
-    "risk_source": "label",
-    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
-    "subjectivity": [
-      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
-      "Warranty Payment Clause (30 hari sejak polis diterima)",
-      "Self insured retention / co-insurance untuk peril utama"
-    ],
-    "extensions": [],
-    "exclusions": [
-      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi"
-    ],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [],
-    "rule_version": "1.0",
-    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
     "kelas_risiko": "high",
-    "prob_low": 0.29917478561401367,
-    "prob_medium": 0.24107137322425842,
-    "prob_high": 0.45975378155708313,
+    "prob_low": 0.002812192775309086,
+    "prob_medium": 0.0029665068723261356,
+    "prob_high": 0.9942213296890259,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_blambangan_sejahtera_uatam.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.5803,
-    "damage_severity_score": 0.4598,
-    "damage_level": "minor",
+    "structural_vulnerability_index": 0.9957,
+    "damage_severity_score": 0.9942,
+    "damage_level": "moderate",
     "risk_visual": "high",
     "model_version": "fusion-crossattn-v1"
   }

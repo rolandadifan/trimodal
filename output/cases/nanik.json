@@ -46,11 +46,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 1544,
+      "n_windows": 4,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/nanik.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -92,11 +92,30 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 3,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/nanik/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/nanik/foto1.npy"
+        },
+        {
+          "filename": "foto2.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/nanik/foto2.npy"
+        },
+        {
+          "filename": "foto3.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/nanik/foto3.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -154,43 +173,19 @@
     "klausul_khusus": "\"1. All Other Contents Clause (Max IDR 10,000,000.00 a.o.a and in aggregate)\n2. Alteration Clause\n3. Appraisement Clause (10% of TSI)\n4. Architects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n5. Asbestos Exclusion Clause\n6. 7. 9. Automatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nAutomatic Renewal Clause (as per Wording PAR)\n8. Average Relief Clause (85%)\nAwnings, Blinds, Signs, or Other Outdoor Fittings of Every Description Clause\n10. Banker Clause\n11. 12. Brand and Label Clause (Stock Only)\nBroad and Pair Set Clause\n13. Cancellation 30 Days Clause\n14. Capital Addition Clause (10% of TSI)\n15. Civil Authorities Clause\n16. Claim Settlement Clause (30 day's)\n17. Communicable Disease Exclusion - LMA 5393\n18. Computer Record Clause (10% of Claim, Max. IDR 5,000,000.00)\n19. Cost of Re-erection Clause\n20. Cost of Rewriting and Claim Preparation Clause (5% of Claim, Max. IDR 50,000,000.00)\n21. Cyber Exclusion Clause - NMA 2915\n22. Cyber Loss Limited Exclusion Clause - LMA 5410\n23. Designation Clause\n24. Dispute Clause\n25. Duties and Tax Clause (limit 0.5% of SI)\n26. Electrical Installation Clause\n27. 28. Electrical Short Circuit Clause (As per PSAKI)\nElectronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n29. Errors and Omissions Clause\n30. Expediting Expense Clause (5% of Claim)\n31. 32. 33. Extra Contractual Obligation Exclusion Clause\nFire Brigades Clause (5% of TSI or IDR. 50,000,000.00 Whichever is lesser)\nFire Extinguishing Clause (5% of TSI or IDR 50,000,000.00 Whichever is lesser)\n34. General Interest Clause\n35. 36. 37. Impact by Own Vehicle Clause\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n38. Internal Removal Clause\n39. 40. 41. 42. Loss Notification Clause (30 days)\nLoss of Damaged Good Clause (Stock Only)\nloss ratio nil in the past 5 years\nMinor Alteration and Repair Clause (2.5% of TSI or IDR. 50,000,000.00 Whichever is\nlesser)\n43. Misdescription Clause\n44. NOMINATED LOSS ADJUSTERS CLAUSE\n- PT. Mc Larcens Young Internasional Indonesia\n- PT. Utama Nilai Sentosa\n- PT. Royal Conocean International Adjusment\n- PT. Axis International Indonesia\n45. Notification Clause\n46. 48. Nuclear Energy Risks Excl. Clause 1994 – NMA 1975 (a)\n47. Outbuilding Clause\nPayment on Account Clause (25%)\n49. Premises Clause\n50. Property Damage Clause\n51. Prorata Return Premium Clause (subject to no claim)\n52. Public Authorities Clause\n53. Reinstatement Value Clause\n54. 55. Removal of Debris Clause (10% of CLAIM)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement (4.1B)\n56. Sanction Limitation Exclusion Clause\n57. Seepage and Pollution Risk – NMA 1685\n58. Seepage and Pollution Risks\n59. Selling Price Clause\n60. Services Clause\n61. 62. 63. 64. Special Electrical Short Circuit Clause (Max. IDR 50,000,000.00)\nSprinkler Leakage Clause (if any)\nSTNC up to binding date\nStock Declaration Clause (75%) if any\n65. Structural Alteration Clause\n66. 67. 68. 69. Temporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nTerrorism and Sabotage Exclusion Clause\nTime Adjustment Clause (72 hours) - for TSFWD\nTransmission & Distribution Lines Exclusion Clause\n70. Vehicle Impact Clause (5% of TSI, Max IDR 25,000,000.00)\n71. Vehicle Load Clause\n72. War and Civil War Exclusion Clause - NMA 464\n73. Workmen's Clause\n74. WPC 60 days sejak tanggal terbit Polis\"",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "low",
-    "risk_source": "label",
-    "deductible": "10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian",
-    "subjectivity": [],
-    "extensions": [
-      "Automatic Renewal Clause",
-      "Minor Alteration and Repair Clause"
-    ],
-    "exclusions": [],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [],
-    "rule_version": "1.0",
-    "summary": "Deductible: 10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian\n\nPerluasan jaminan:\n  - Automatic Renewal Clause\n  - Minor Alteration and Repair Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
-    "kelas_risiko": "high",
-    "prob_low": 0.29917478561401367,
-    "prob_medium": 0.24107137322425842,
-    "prob_high": 0.45975378155708313,
+    "kelas_risiko": "low",
+    "prob_low": 0.9694635272026062,
+    "prob_medium": 0.012465347535908222,
+    "prob_high": 0.018071115016937256,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/nanik.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.5803,
-    "damage_severity_score": 0.4598,
+    "structural_vulnerability_index": 0.0243,
+    "damage_severity_score": 0.0181,
     "damage_level": "minor",
-    "risk_visual": "high",
+    "risk_visual": "low",
     "model_version": "fusion-crossattn-v1"
   }
 }

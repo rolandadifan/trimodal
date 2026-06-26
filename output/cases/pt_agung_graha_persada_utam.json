@@ -46,11 +46,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 918,
+      "n_windows": 2,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/pt_agung_graha_persada_utam.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -172,11 +172,78 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 11,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto1.npy"
+        },
+        {
+          "filename": "foto10.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto10.npy"
+        },
+        {
+          "filename": "foto11.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto11.npy"
+        },
+        {
+          "filename": "foto2.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto2.npy"
+        },
+        {
+          "filename": "foto3.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto3.npy"
+        },
+        {
+          "filename": "foto4.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto4.npy"
+        },
+        {
+          "filename": "foto5.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto5.npy"
+        },
+        {
+          "filename": "foto6.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto6.npy"
+        },
+        {
+          "filename": "foto7.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto7.npy"
+        },
+        {
+          "filename": "foto8.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto8.npy"
+        },
+        {
+          "filename": "foto9.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utam/foto9.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -234,45 +301,19 @@
     "klausul_khusus": "1. 72 Hours Clause\n2. All Other Contents Clause\n3. Alterations Clause\n4. 6. APAR have been installed and valid condition (not ecpired condition)\n5. Appraisement Clause\nArchitects, Surveyors and Engineers Expense Clause\n7. Asbestos Exclusion Clause\n8. 10. Automatic Reinstatement of Sum Insured Clause\n9. Average Relief Clause\nAwnings blinds signs or other fitting of every description clause (max 10%)\n11. Civil Authorities Clause\n12. Communicable Disease Endorsement - LMA 5393\n13. Compliance Clause\n14. Designation Clause\n15. Dispute clause (AAUI 2021)\n16. Electronic Data Recognition Clause - EDRC (A)\n17. Electronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n18. Error and Omission Clause\n19. Extra Contractual Obligations Exclusion Endorsement\n20. Fire Brigades Charges Clause\n21. Fire Extinguisher Refilling Cost\n22. Fire fighting expenses clause\n23. General Interest Clause\n24. Industries, Seepage, Pollution and Contamination Clause No. 3, NMA 1685\n25. Internal Removal Clause\n26. IT Clarification Agreement Clause\n27. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n28. Klausul Penyesuaian\n29. 30. Loss Notification Clause (14 days)\nLoss of Damaged Good Clause\n31. Nuclear Energy Risk Exclusion Clause 1994 – NMA 1975 (a)\n32. Outbuildings Clause\n33. Payment on Account Clause\n34. Premium Payment Warranty (45 days)\n35. Prevention of Access Clause\n36. Preventive Measure Clause\n37. Property & Cyber Data Exclusion (NMA 5401)\n38. PUBLIC AUTHORITIES CLAUSE\n39. Radioactive Exclusion Clause\n40. Reinstatement additional premium clause\n41. Reinstatement of loss clause\n42. Removal of Debris Clause\n43. Replacement Value Clause\n44. Sanction and Limitation Exclusion Clause\n45. Sanctions Clause (LMA3100)\n46. Services Clause\n47. Subject to no claim up to binding date / inception date, whichever the latest\n48. Temporary Removal Clause\n49. Terrorism Exclusion Endorsement – NMA 2920\n50. Transmission and Distribution Lines Exclusion Clause\n51. War and Civil War Exclusion Clause - NMA 464\n52. Workmens Clause",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "medium",
-    "risk_source": "label",
-    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
-    "subjectivity": [
-      "Warranty Payment Clause (45 hari sejak polis diterima)",
-      "Survey risiko berkala didokumentasikan"
-    ],
-    "extensions": [
-      "Structural Alteration Clause"
-    ],
-    "exclusions": [],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [],
-    "rule_version": "1.0",
-    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
-    "kelas_risiko": "high",
-    "prob_low": 0.2591913342475891,
-    "prob_medium": 0.34547150135040283,
-    "prob_high": 0.39533716440200806,
+    "kelas_risiko": "medium",
+    "prob_low": 0.003952284809201956,
+    "prob_medium": 0.982094943523407,
+    "prob_high": 0.01395271997898817,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_agung_graha_persada_utam.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.5681,
-    "damage_severity_score": 0.3953,
+    "structural_vulnerability_index": 0.505,
+    "damage_severity_score": 0.014,
     "damage_level": "minor",
-    "risk_visual": "high",
+    "risk_visual": "medium",
     "model_version": "fusion-crossattn-v1"
   }
 }

@@ -43,11 +43,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 388,
+      "n_windows": 1,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/pt_agung_graha_persada_utama.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -159,11 +159,72 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 10,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto1.npy"
+        },
+        {
+          "filename": "foto10.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto10.npy"
+        },
+        {
+          "filename": "foto2.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto2.npy"
+        },
+        {
+          "filename": "foto3.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto3.npy"
+        },
+        {
+          "filename": "foto4.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto4.npy"
+        },
+        {
+          "filename": "foto5.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto5.npy"
+        },
+        {
+          "filename": "foto6.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto6.npy"
+        },
+        {
+          "filename": "foto7.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto7.npy"
+        },
+        {
+          "filename": "foto8.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto8.npy"
+        },
+        {
+          "filename": "foto9.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_agung_graha_persada_utama/foto9.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -221,47 +282,17 @@
     "klausul_khusus": "",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "medium",
-    "risk_source": "classifier",
-    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
-    "subjectivity": [
-      "Warranty Payment Clause (45 hari sejak polis diterima)",
-      "Survey risiko berkala didokumentasikan"
-    ],
-    "extensions": [
-      "Structural Alteration Clause",
-      "Loss of Rent Clause",
-      "Public Authorities Clause"
-    ],
-    "exclusions": [],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [
-      "hotel|penginapan|apartemen|apartment|kondominium"
-    ],
-    "rule_version": "1.0",
-    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n  - Loss of Rent Clause\n  - Public Authorities Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
     "kelas_risiko": "medium",
-    "prob_low": 0.2768901288509369,
-    "prob_medium": 0.4328341484069824,
-    "prob_high": 0.2902757227420807,
+    "prob_low": 0.005080978851765394,
+    "prob_medium": 0.9822729229927063,
+    "prob_high": 0.012646050192415714,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_agung_graha_persada_utama.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.5067,
-    "damage_severity_score": 0.2903,
+    "structural_vulnerability_index": 0.5038,
+    "damage_severity_score": 0.0126,
     "damage_level": "minor",
     "risk_visual": "medium",
     "model_version": "fusion-crossattn-v1"

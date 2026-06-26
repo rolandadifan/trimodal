@@ -56,11 +56,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 1374,
+      "n_windows": 3,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/pt_anugrah_prima_plasindo.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -162,11 +162,66 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 9,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto1.npy"
+        },
+        {
+          "filename": "foto2.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto2.npy"
+        },
+        {
+          "filename": "foto3.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto3.npy"
+        },
+        {
+          "filename": "foto4.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto4.npy"
+        },
+        {
+          "filename": "foto5.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto5.npy"
+        },
+        {
+          "filename": "foto6.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto6.npy"
+        },
+        {
+          "filename": "foto7.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto7.npy"
+        },
+        {
+          "filename": "foto8.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto8.npy"
+        },
+        {
+          "filename": "foto9.jpg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_anugrah_prima_plasindo/foto9.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -224,45 +279,18 @@
     "klausul_khusus": "Nuclear Energy Exclusion Clause 1994 – NMA 1975 (A)\nWar and Civil War Exclusion Clause – NMA 464\nIndustries, Seepage, Pollution and Contamination Exclusion Clause (NMA 1685)\nElectronic Date Recognition Endorsement A; NMA 2008 11/12/1997\nTransmission and Distribution Lines Exclusion Clause\nTerrorism Exclusion Endorsement – NMA 2920\nCyber Loss Limited Exclusion Clause – LMA 5410\nCyber Exclusion Clause – NMA 2915\nExtra Contractual Obligation Exclusion Clause\nSanctions, Limitation and Exclusion Clause (JC2010/014)\nAbsolute Asbestos Exclusion\nInstitute Radioactive Contamination, Chemical, Biological, Bio-chemical and Electromagnetic Weapon Exclusion Clause",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "high",
-    "risk_source": "label",
-    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
-    "subjectivity": [
-      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
-      "Warranty Payment Clause (30 hari sejak polis diterima)",
-      "Self insured retention / co-insurance untuk peril utama"
-    ],
-    "extensions": [],
-    "exclusions": [
-      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi"
-    ],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [],
-    "rule_version": "1.0",
-    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
     "kelas_risiko": "high",
-    "prob_low": 0.2588605582714081,
-    "prob_medium": 0.3465770483016968,
-    "prob_high": 0.3945624828338623,
+    "prob_low": 0.00211962778121233,
+    "prob_medium": 0.0026333420537412167,
+    "prob_high": 0.9952470660209656,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_anugrah_prima_plasindo.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.5679,
-    "damage_severity_score": 0.3946,
-    "damage_level": "minor",
+    "structural_vulnerability_index": 0.9966,
+    "damage_severity_score": 0.9952,
+    "damage_level": "moderate",
     "risk_visual": "high",
     "model_version": "fusion-crossattn-v1"
   }

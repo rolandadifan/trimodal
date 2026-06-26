@@ -59,11 +59,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 1272,
+      "n_windows": 3,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/yayasan_fraha_sari_boga.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -95,11 +95,24 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 2,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/yayasan_fraha_sari_boga/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/yayasan_fraha_sari_boga/foto1.npy"
+        },
+        {
+          "filename": "foto2.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/yayasan_fraha_sari_boga/foto2.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -157,49 +170,18 @@
     "klausul_khusus": "1. All Other Contents (IDR 5,000,000.- per item and IDR 100,000,000.- in aggregate)\n2. Alteration Clause\n3. 4. Appraisement Clause (10% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 5% of TSI)\n5. Asbestos Exclusion Clause\n6. 7. Automatic Reinstatement of Sum Insured Clause (Subject to additional premium)\nAutomatic Renewal Clause (as per Wording PAR) (Max 3 Months) for renewal / end date\npolicy existing\n8. Average Relief Clause (85%)\n9. Awnings, Blinds, Signs, or Other Outdoor Fittings of Every Description Clause\n10. Banker Clause\n11. 12. Brand and Label Clause (Stock Only)\nBroad and Pair Set Clause\n13. 14. Cancellation 30 Days Clause except for RSMDCC 3 days\nCapital Addition Clause (10% of TSI)\n15. Civil Authorities Clause\n16. Claim Settlement Clause (30 day's)\n17. Communicable Disease Exclusion - LMA 5393\n18. Computer Record Clause\n19. Cost of Re-erection Clause\n20. Cost of Rewriting and Claim Preparation Clause\n21. Cyber Exclusion Clause - NMA 2915\n22. Cyber Loss Limited Exclusion Clause - LMA 5410\n23. Designation Clause\n24. Dispute Clause\n25. Duties and Tax Clause (limit 0.5% of SI)\n26. Electrical Short Circuit Clause\n27. Electrical Short Circuit Clause (As per PSAKI)\n28. Electronic Date Recognition Endorsement ( EDRC “A” ) – NMA 2800\n29. Employee Personal Effects Clause\n30. Errors and Omissions Clause\n31. Escalation Clause (10% of TSI)\n32. Expediting Expense Clause\n33. 34. Extra Contractual Obligation Exclusion Clause\nFire Brigade Charges Clause (5% of TSI Max. IDR 100,000,000)\n35. Fire Extinguishing Cost Clause (5% of TSI Max. IDR 100,000,000)\n36. General Interest Clause\n37. 38. 39. Industries, Seepage, Pollution and Contamination Exclusion Clause - NMA 1685\nInformation Technology Hazard Clarification Clause NMA 2912 - 12/11/01\nInstitute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electro-\nmagnetic Weapons Exclusion Clause 10/11/03 - CL 370\n40. Internal Removal Clause\n41. Loss Notification Clause (30 days)\n42. Loss of Damaged Good Clause (Stock Only)\n43. Minor Alteration and Repair Clause\n44. Misdescription Clause\n45. New Replacement Value Clause\n46. NOMINATED LOSS ADJUSTERS CLAUSE\n- PT. Mc Larcens Young Internasional Indonesia\n- PT. Utama Nilai Sentosa\n- PT. Royal Conocean International Adjusment\n- PT. Axis International Indonesia\n47. Notification Clause\n48. 50. Nuclear Energy Risks Excl. Clause 1994 – NMA 1975 (a)\n49. Outbuilding Clause\nPayment on Account Clause (25%)\n51. Premises Clause\n52. Property Damage Clause\n53. Prorata Return Premium Clause (subject to no claim)\n54. Public Authorities Clause\n55. Reinstatement Value Clause\n56. 57. Removal of Debris Clause (10% of CLAIM)\nRiots, Strike, Malicious Damage and Civil Commotion Endorsement (4.1B)\n58. Sanction Limitation Exclusion Clause\n59. Seepage and Pollution Risks Exclusion Clause\n60. Selling Price Clause\n61. Services Clause\n62. 63. Sprinkler Leakage Clause (if any)\nStock Declaration Clause (75%) if any\n64. Structural Alteration Clause\n65. 66. 67. 68. Temporary Removal Clause (Subject to : 1st class construction , not flood prone area)\nTenant Improvement Clause (if any)\nTerrorism and Sabotage Exclusion Clause\nTransmission & Distribution Lines Exclusion Clause\n69. Typhoon, Storm, Flood & Water Damage Clause\n70. Vehicle Impact Clause\n71. Vehicle Load Clause\n72. Waiver Clause\n73. War and Civil War Exclusion Clause - NMA 464\n74. Workmen's Clause\n75. WPC 60 days sejak tanggal terbit Polis",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "high",
-    "risk_source": "label",
-    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
-    "subjectivity": [
-      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
-      "Warranty Payment Clause (30 hari sejak polis diterima)",
-      "Self insured retention / co-insurance untuk peril utama",
-      "Pembersihan ducting & APAR dapur (kelas K) wajib"
-    ],
-    "extensions": [],
-    "exclusions": [
-      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi",
-      "Kerusakan akibat proses memasak tanpa proteksi yang memadai"
-    ],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [
-      "dapur|kitchen|mbg|sppg|restaurant|rumah makan"
-    ],
-    "rule_version": "1.0",
-    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n  - Pembersihan ducting & APAR dapur (kelas K) wajib\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n  - Kerusakan akibat proses memasak tanpa proteksi yang memadai\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
     "kelas_risiko": "high",
-    "prob_low": 0.29917478561401367,
-    "prob_medium": 0.24107137322425842,
-    "prob_high": 0.45975378155708313,
+    "prob_low": 0.002416192088276148,
+    "prob_medium": 0.0021473809611052275,
+    "prob_high": 0.9954363703727722,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/yayasan_fraha_sari_boga.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.5803,
-    "damage_severity_score": 0.4598,
-    "damage_level": "minor",
+    "structural_vulnerability_index": 0.9965,
+    "damage_severity_score": 0.9954,
+    "damage_level": "moderate",
     "risk_visual": "high",
     "model_version": "fusion-crossattn-v1"
   }

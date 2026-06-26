@@ -330,6 +330,29 @@ CREATE TABLE IF NOT EXISTS train_instructions (
         REFERENCES cases (case_id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
+-- Evaluasi kecocokan klausul (cosine similarity hasil vs acuan) pada data uji.
+-- self_cosine    = kemiripan klausul hasil vs klausul acuan kasus itu sendiri.
+-- baseline_cosine= rata-rata kemiripan hasil vs acuan kasus LAIN (lantai template).
+-- status         = cocok/cukup/kurang (ambang absolut) ; better_than_baseline
+--                  menandai apakah self_cosine > baseline (uji relatif).
+CREATE TABLE IF NOT EXISTS clause_similarity (
+    case_id             VARCHAR(128) NOT NULL,
+    split               VARCHAR(16) NULL,
+    self_cosine         DECIMAL(6,4) NULL,
+    baseline_cosine     DECIMAL(6,4) NULL,
+    margin              DECIMAL(7,4) NULL,   -- self_cosine - baseline_cosine
+    status              ENUM('cocok','cukup','kurang') NULL,
+    better_than_baseline TINYINT(1) NULL,
+    embed_model         VARCHAR(128) NULL,
+    pooling             VARCHAR(16) NULL,
+    ref_len             INT NULL,            -- panjang klausul acuan (karakter)
+    gen_len             INT NULL,            -- panjang klausul hasil (karakter)
+    created_at          TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (case_id),
+    CONSTRAINT fk_simil_case FOREIGN KEY (case_id)
+        REFERENCES cases (case_id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
 -- Log evaluasi pakar BEQA per kriteria (tahap evaluasi)
 CREATE TABLE IF NOT EXISTS evaluation_log (
     id             BIGINT NOT NULL AUTO_INCREMENT,

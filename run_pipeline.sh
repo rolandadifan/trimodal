@@ -116,6 +116,11 @@ run_infer_risk() {
   $PY fusion/infer.py --output "$OUTPUT" --split "${RISK_SPLIT:-all}" $opts
 }
 
+run_eval_sim() {
+  echo ">>> Evaluasi kecocokan klausul (cosine similarity, data uji) -> DB ..."
+  $PY eval/clause_similarity.py --output "$OUTPUT" --from "${SIM_FROM:-db}"
+}
+
 run_generate() {
   echo ">>> Generasi klausul (LLM+LoRA) -> Word + DB ..."
   local opts=""
@@ -148,6 +153,7 @@ case "$step" in
   train-risk)   run_train_risk ;;
   infer-risk)   run_infer_risk ;;
   generate)     run_generate ;;
+  eval-sim)     run_eval_sim ;;
   db)           run_db ;;
   dbtest)       run_dbtest ;;
   sql)          run_sql ;;

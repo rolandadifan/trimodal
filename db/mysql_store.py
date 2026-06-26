@@ -506,6 +506,77 @@ def save_visual_attributes(conn, case_id: str, svi, dss, damage_level,
     conn.commit()
 
 
+def get_generated_latest(conn) -> dict:
+    """Ambil klausul hasil generasi TERBARU per kasus dari generated_clauses."""
+    out = {}
+    with conn.cursor() as cur:
+        cur.execute(
+            "SELECT case_id, klausul_text FROM generated_clauses g "
+            "WHERE created_at = (SELECT MAX(created_at) FROM generated_clauses "
+            "                    WHERE case_id = g.case_id)")
+        for case_id, text in cur.fetchall():
+            out[case_id] = text
+    return out
+
+
+def get_similarity_map(conn) -> dict:
+    """Ambil self_cosine per kasus dari clause_similarity."""
+    out = {}
+    with conn.cursor() as cur:
+        cur.execute("SELECT case_id, self_cosine FROM clause_similarity")
+        for case_id, c in cur.fetchall():
+            out[case_id] = float(c) if c is not None else None
+    return out
+
+
+def save_evaluation(conn, row: dict) -> None:
+    """Simpan satu penilaian pakar BEQA ke evaluation_log + perbarui skor_pakar.
+
+    Idempoten per (case_id, evaluator): hapus penilaian lama penilai itu lalu insert.
+    """
+    cid, ev = row["case_id"], row.get("evaluator")
+    with conn.cursor() as cur:
+        cur.execute("DELETE FROM evaluation_log WHERE case_id=%s AND evaluator<=>%s", (cid, ev))
+        cur.execute(
+            """INSERT INTO evaluation_log
+                 (case_id, evaluator, relevansi, spesifikasi, konsistensi,
+                  kepatuhan, kelayakan, skor_total, catatan)
+               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+            (cid, ev, row.get("relevansi"), row.get("spesifikasi"),
+             row.get("konsistensi"), row.get("kepatuhan"), row.get("kelayakan"),
+             row.get("skor_total"), row.get("catatan")),
+        )
+        # perbarui ringkasan skor pakar pada klausul hasil terbaru kasus ini
+        if row.get("skor_total") is not None:
+            cur.execute(
+                "UPDATE generated_clauses SET skor_pakar=%s WHERE case_id=%s "
+                "ORDER BY created_at DESC LIMIT 1", (row["skor_total"], cid))
+    conn.commit()
+
+
+def save_clause_similarity(conn, row: dict) -> None:
+    """Upsert hasil evaluasi cosine similarity klausul ke tabel clause_similarity."""
+    with conn.cursor() as cur:
+        cur.execute(
+            """INSERT INTO clause_similarity
+                 (case_id, split, self_cosine, baseline_cosine, margin, status,
+                  better_than_baseline, embed_model, pooling, ref_len, gen_len)
+               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+               ON DUPLICATE KEY UPDATE split=VALUES(split),
+                  self_cosine=VALUES(self_cosine), baseline_cosine=VALUES(baseline_cosine),
+                  margin=VALUES(margin), status=VALUES(status),
+                  better_than_baseline=VALUES(better_than_baseline),
+                  embed_model=VALUES(embed_model), pooling=VALUES(pooling),
+                  ref_len=VALUES(ref_len), gen_len=VALUES(gen_len)""",
+            (row["case_id"], row.get("split"), row.get("self_cosine"),
+             row.get("baseline_cosine"), row.get("margin"), row.get("status"),
+             int(bool(row.get("better_than_baseline"))) if row.get("better_than_baseline") is not None else None,
+             row.get("embed_model"), row.get("pooling"),
+             row.get("ref_len"), row.get("gen_len")),
+        )
+    conn.commit()
+
+
 def load_all(conn, output_dir: Path) -> int:
     cases_dir = Path(output_dir) / "cases"
     files = sorted(cases_dir.glob("*.json"))

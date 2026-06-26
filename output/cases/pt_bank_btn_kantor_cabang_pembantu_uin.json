@@ -52,11 +52,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 1585,
+      "n_windows": 4,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/pt_bank_btn_kantor_cabang_pembantu_uin.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -98,11 +98,30 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 3,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_bank_btn_kantor_cabang_pembantu_uin/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_bank_btn_kantor_cabang_pembantu_uin/foto1.npy"
+        },
+        {
+          "filename": "foto2.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_bank_btn_kantor_cabang_pembantu_uin/foto2.npy"
+        },
+        {
+          "filename": "foto3.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_bank_btn_kantor_cabang_pembantu_uin/foto3.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -160,45 +179,19 @@
     "klausul_khusus": "1. Alteration Clause\n2. 3. Appraisement Clause (5% of TSI)\nArchitects, Surveyor and Consulting Engineers Expenses Clauses (Limit 10% of TSI)\n4. Automatic Renewal Clause\n5. Average Relief Clause (85%)\n6. Awnings, Blinds, Signs or Other Outdoor Fittings of Every Description Clause (Limit IDR.\n25,000,000 any one occurrence)\n7. 8. Bursting / Overflowing of Water Tanks Endorsement\nCapital Additions Clause (Max 10% of TSI)\n9. Civil Authorities Clause\n10. 11. 12. Claim Preparation and Cost of Rewriting Records Clause\nCLAIM SETTLEMENT CLAUSE (30 DAYS)\nCommunicable Disease Endorsement - LMA 5393\n13. Cost of Re-erection Clause\n14. Cyber Exclusion Clause - NMA 2915\n15. Designation of Property Clause\n16. DISPUTE CLAUSE (AAUI No.16/AAUI/2012)\n17. Electronic Date Recognition Endorsement A; NMA 2008 11/12/1997\n18. Employee Personal Effect Clause (10% of Claim, Max. IDR 50,000,000)\n19. Fire Brigade Charge Clause (Max 5% of TSI)\n20. Fire Extinguishing Cost Clause (Max 5% of TSI)\n21. General Interest Clause\n22. Impact by Own Vehicle Clause\n23. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n24. Loss Notification Clause (90 days)\n25. Minor Alterations and Repairs Clause\n26. Misdescription Clause\n27. New Replacement Value Clause\n28. Nominated Loss Adjuster:\n- PT McLarens Indonesia\n- PT Utama Nilai Sentosa\n- PT Royal Conocean International Adjustment\n- PT Axist International Indonesia\n29. Notification Clause\n30. Nuclear Energy Risks Exclusion Clause 1994 - NMA 1975 (a)\n31. Outbuilding Clause\n32. Public Authorities Clause\n33. 34. 35. Removal of Debris Clause (Max. 10% of TSI)\nRiots, Strike, Malicious Damage and Civil Commotion (4.1B)\nSeepage and Pollution Risks - NMA 1685\nBusiness Licenses MOF Reg.\nBroker Membership Reg.\nKEP-514/KMK.017/1994\n031-1988/APPARINDO\n36. Services Clause\n37. Special Electrical Short Circuit Clause\n38. Structural Alteration Clause\n39. Terrorism and Sabotage Exclusion\n40. TIME ADJUSTMENT CLAUSE (72 HOURS)\n41. Transmission and Distribution Lines Exclusion Clause\n42. War and Civil War Exclusion Clause - NMA 464\n43. Workmen’s Clause\n44. WPC 60 days sejak tanggal terbit Polis\n45. xxxx STNC UP TO 18.12.2025",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "medium",
-    "risk_source": "label",
-    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
-    "subjectivity": [
-      "Warranty Payment Clause (45 hari sejak polis diterima)",
-      "Survey risiko berkala didokumentasikan"
-    ],
-    "extensions": [
-      "Structural Alteration Clause"
-    ],
-    "exclusions": [],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [],
-    "rule_version": "1.0",
-    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
-    "kelas_risiko": "low",
-    "prob_low": 0.48091015219688416,
-    "prob_medium": 0.35041648149490356,
-    "prob_high": 0.1686733514070511,
+    "kelas_risiko": "medium",
+    "prob_low": 0.004899144172668457,
+    "prob_medium": 0.9921870231628418,
+    "prob_high": 0.002913825213909149,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_bank_btn_kantor_cabang_pembantu_uin.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.3439,
-    "damage_severity_score": 0.1687,
+    "structural_vulnerability_index": 0.499,
+    "damage_severity_score": 0.0029,
     "damage_level": "minor",
-    "risk_visual": "low",
+    "risk_visual": "medium",
     "model_version": "fusion-crossattn-v1"
   }
 }

@@ -48,11 +48,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 1305,
+      "n_windows": 3,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/pt_limus_indo_persada.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -134,11 +134,54 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 7,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_limus_indo_persada/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_limus_indo_persada/foto1.npy"
+        },
+        {
+          "filename": "foto2.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_limus_indo_persada/foto2.npy"
+        },
+        {
+          "filename": "foto3.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_limus_indo_persada/foto3.npy"
+        },
+        {
+          "filename": "foto4.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_limus_indo_persada/foto4.npy"
+        },
+        {
+          "filename": "foto5.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_limus_indo_persada/foto5.npy"
+        },
+        {
+          "filename": "foto6.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_limus_indo_persada/foto6.npy"
+        },
+        {
+          "filename": "foto7.png",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_limus_indo_persada/foto7.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -196,45 +239,18 @@
     "klausul_khusus": "1.\nBankers Clause PT. Bank Tabungan Negara (Persero),Tbk\n\n2.\nFire Extinguishing Cost Clause (Reasonable Cost)\n\n3.\nLoss Notification Clause (30 days)\n\n4.\nOutbuilding Clause\n\n5.\nPOLIS STANDAR ASURANSI KEBAKARAN INDONESIA\n\n6.\nReinstatement Value Clause\n\n7.\nRemoval of Debris Clause (10% of CLAIM)\n\n8.\nWPC 60 days sejak tanggal terbit Polis",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "high",
-    "risk_source": "label",
-    "deductible": "0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar",
-    "subjectivity": [
-      "Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari",
-      "Warranty Payment Clause (30 hari sejak polis diterima)",
-      "Self insured retention / co-insurance untuk peril utama"
-    ],
-    "extensions": [],
-    "exclusions": [
-      "Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi"
-    ],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [],
-    "rule_version": "1.0",
-    "summary": "Deductible: 0,5% dari TSI atau minimum Rp50.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty pemasangan/operasional sistem proteksi kebakaran (APAR, hydrant) maksimal 30 hari\n  - Warranty Payment Clause (30 hari sejak polis diterima)\n  - Self insured retention / co-insurance untuk peril utama\n\nPengecualian:\n  - Pengecualian khusus untuk peril dengan eksposur tinggi sampai rekomendasi survei dipenuhi\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
     "kelas_risiko": "high",
-    "prob_low": 0.29917478561401367,
-    "prob_medium": 0.24107137322425842,
-    "prob_high": 0.45975378155708313,
+    "prob_low": 0.0030310158617794514,
+    "prob_medium": 0.003410506062209606,
+    "prob_high": 0.9935584664344788,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_limus_indo_persada.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.5803,
-    "damage_severity_score": 0.4598,
-    "damage_level": "minor",
+    "structural_vulnerability_index": 0.9953,
+    "damage_severity_score": 0.9936,
+    "damage_level": "moderate",
     "risk_visual": "high",
     "model_version": "fusion-crossattn-v1"
   }

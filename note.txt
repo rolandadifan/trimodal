@@ -1,0 +1,54 @@
+Langkah 1 — uji koneksi DB
+bash./run_pipeline.sh dbtest
+Harus muncul OK: tersambung .... Kalau gagal, perbaiki db.env dulu.
+
+Langkah 2 — ekstraksi + embedding (teks IndoBERT + visual ViT) → DB (mengunduh model saat pertama)
+bashEMBED_TEXT=1 EMBED_IMAGE=1 TO_DB=1 ./run_pipeline.sh extract
+Cek: SELECT COUNT(*) FROM cases; SELECT COUNT(*) FROM text_embeddings WHERE has_embedding=1;
+
+Langkah 3 — split train/test → DB
+bashTO_DB=1 ./run_pipeline.sh split
+Cek: SELECT split, COUNT(*) FROM dataset_split GROUP BY split; → train=50, test=10.
+
+Langkah 4 — clause selection (rule-based) → DB
+bashTO_DB=1 ./run_pipeline.sh selection
+Cek: SELECT COUNT(*) FROM clause_selection;
+
+Langkah 5 — data latih LoRA (file .jsonl)
+bash./run_pipeline.sh loradata
+Cek file: ls finetune/data/ → train.jsonl, valid.jsonl, test.jsonl.
+
+Langkah 6 — train instruction → DB
+bashTO_DB=1 ./run_pipeline.sh instructions
+Cek: SELECT split, COUNT(*) FROM train_instructions GROUP BY split;
+
+Langkah 7 — latih Fusion + Risk Classifier (cross-entropy)
+bash./run_pipeline.sh train-risk
+Hasil: fusion/risk_model.pt + fusion/risk_metrics.json. Perhatikan train/test acc + confusion.
+
+Langkah 8 — inferensi risk → DB (risk vector + atribut visual)
+bashTO_DB=1 ./run_pipeline.sh infer-risk
+Cek: SELECT case_id,kelas_risiko,prob_low,prob_medium,prob_high FROM risk_classification LIMIT 10; dan SELECT * FROM visual_attributes LIMIT 5;
+
+Langkah 9 — fine-tuning LoRA
+bashmlx_lm.lora --config finetune/lora_config.yaml
+Pantau val loss tiap 25 iter (config baru: iters=150).
+
+Langkah 10 — (opsional) pilih checkpoint val-terbaik
+bashmkdir -p finetune/adapters_best
+cp finetune/adapters/adapter_config.json finetune/adapters_best/
+cp finetune/adapters/0000XXX_adapters.safetensors finetune/adapters_best/adapters.safetensors   # ganti XXX = iter val terendah
+
+Langkah 11 — generasi klausul → DB + Word
+bashTO_DB=1 python finetune/generate_clauses.py --split test --to-db \
+  --model finetune/base-qwen-4bit --adapter finetune/adapters_best \
+  --docx-dir output/generated_docx
+
+
+Cek: SELECT case_id, LEFT(klausul_text,120) FROM generated_clauses ORDER BY created_at DESC LIMIT 10; dan file di output/generated_docx/.
+Cek menyeluruh kapan saja:
+bashmysql -h 103.103.23.196 -u trimodal -p trimodal < verify.sql
+
+
+streamlit run ui/app.py
+jalankan ui

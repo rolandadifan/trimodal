@@ -40,11 +40,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 417,
+      "n_windows": 1,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/pt_prospek_duta_sukses_copy.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -86,11 +86,30 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 3,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_prospek_duta_sukses_copy/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_prospek_duta_sukses_copy/foto1.npy"
+        },
+        {
+          "filename": "foto2.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_prospek_duta_sukses_copy/foto2.npy"
+        },
+        {
+          "filename": "foto3.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/pt_prospek_duta_sukses_copy/foto3.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -148,45 +167,19 @@
     "klausul_khusus": "",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "medium",
-    "risk_source": "classifier",
-    "deductible": "0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar",
-    "subjectivity": [
-      "Warranty Payment Clause (45 hari sejak polis diterima)",
-      "Survey risiko berkala didokumentasikan"
-    ],
-    "extensions": [
-      "Structural Alteration Clause"
-    ],
-    "exclusions": [],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [],
-    "rule_version": "1.0",
-    "summary": "Deductible: 0,25% dari TSI atau minimum Rp25.000.000 setiap dan setiap kejadian, mana yang lebih besar\n\nSubjectivity:\n  - Warranty Payment Clause (45 hari sejak polis diterima)\n  - Survey risiko berkala didokumentasikan\n\nPerluasan jaminan:\n  - Structural Alteration Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
-    "kelas_risiko": "high",
-    "prob_low": 0.26085466146469116,
-    "prob_medium": 0.3394087553024292,
-    "prob_high": 0.39973658323287964,
+    "kelas_risiko": "medium",
+    "prob_low": 0.0022452562116086483,
+    "prob_medium": 0.9936757683753967,
+    "prob_high": 0.004079062025994062,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/pt_prospek_duta_sukses_copy.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.5694,
-    "damage_severity_score": 0.3997,
+    "structural_vulnerability_index": 0.5009,
+    "damage_severity_score": 0.0041,
     "damage_level": "minor",
-    "risk_visual": "high",
+    "risk_visual": "medium",
     "model_version": "fusion-crossattn-v1"
   }
 }

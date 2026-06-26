@@ -59,11 +59,11 @@
       "model_name": "indobenchmark/indobert-base-p1",
       "pooling": "cls",
       "dim": 768,
-      "n_tokens": 0,
-      "n_windows": 0,
-      "embedding_path": null,
-      "has_embedding": false,
-      "error": "model tidak tersedia"
+      "n_tokens": 1206,
+      "n_windows": 3,
+      "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/preprocessed_text/bhaskara_alfanoya.npy",
+      "has_embedding": true,
+      "error": null
     }
   },
   "visual": {
@@ -145,11 +145,54 @@
       "pooling": "cls",
       "agg_method": "mean",
       "dim": 768,
-      "n_images": 0,
-      "case_embedding_path": null,
-      "has_embedding": false,
-      "error": "model ViT tidak tersedia",
-      "images": []
+      "n_images": 7,
+      "case_embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/bhaskara_alfanoya/_case.npy",
+      "has_embedding": true,
+      "error": null,
+      "images": [
+        {
+          "filename": "foto1.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/bhaskara_alfanoya/foto1.npy"
+        },
+        {
+          "filename": "foto2.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/bhaskara_alfanoya/foto2.npy"
+        },
+        {
+          "filename": "foto3.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/bhaskara_alfanoya/foto3.npy"
+        },
+        {
+          "filename": "foto4.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/bhaskara_alfanoya/foto4.npy"
+        },
+        {
+          "filename": "foto5.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/bhaskara_alfanoya/foto5.npy"
+        },
+        {
+          "filename": "foto6.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/bhaskara_alfanoya/foto6.npy"
+        },
+        {
+          "filename": "foto8.jpeg",
+          "image_type": "unknown",
+          "dim": 768,
+          "embedding_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/visual_embeddings/bhaskara_alfanoya/foto8.npy"
+        }
+      ]
     }
   },
   "occupancy": {
@@ -207,41 +250,17 @@
     "klausul_khusus": "1. Automatic Renewal Clause\n2. Communicable Disease Endorsement - LMA 5393\n3. Cyber Exclusion Clause - NMA 2915\n4. Electronic Date Recognition Clause (EDRC) \"A\" ; NMA 2008 11/12/1997\n5. Fire Brigades Clause (5% of TSI or IDR. 50,000,000.00 Whichever is lesser)\n6. Fire Extinguishing Clause (5% of TSI or IDR 50,000,000.00 Whichever is lesser)\n7. IT Hazard Clarification Clause NMA 2912 - 12/11/01\n8. Loss Notification Clause (30 days)\n9. Nuclear Energy Risk Exclusion Clause 1994 – NMA 1975 (a)\n10. Outbuildings Clause\n11. POLIS STANDAR ASURANSI KEBAKARAN INDONESIA (PSAKI)\n12. Reinstatement Value Clause\n13. Removal of Debris Clause (10% of CLAIM)\n14. Subject to :\na. No cover given and no known or reported losses up to actual binding date\nb. Risk location is not located at flood prone area\nc. Dapat dilalui pemadam kebakaran\nd. Not a silent risk\ne. Not a public warehouse\nf. Not a pasar risk\n15. Transmission and Distribution Lines Exclusion Clause\n16. War and Civil War Exclusion Clause - NMA 464\n17. WPC 60 days sejak tanggal terbit Polis",
     "sumber_label": "BEQA"
   },
-  "clause_selection": {
-    "kelas_risiko": "low",
-    "risk_source": "label",
-    "deductible": "10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian",
-    "subjectivity": [],
-    "extensions": [
-      "Automatic Renewal Clause",
-      "Minor Alteration and Repair Clause"
-    ],
-    "exclusions": [],
-    "base_clauses": [
-      "Alteration Clause",
-      "Appraisement Clause",
-      "Architects, Surveyor and Consulting Engineers Expenses Clause",
-      "Reinstatement Value Clause",
-      "Communicable Disease Exclusion (LMA 5393)",
-      "Cyber Exclusion Clause (NMA 2915)",
-      "Electronic Date Recognition Clause (EDRC)",
-      "Sanction Limitation and Exclusion Clause"
-    ],
-    "matched_okupasi_rules": [],
-    "rule_version": "1.0",
-    "summary": "Deductible: 10% dari nilai klaim, minimum Rp10.000.000 setiap dan setiap kejadian\n\nPerluasan jaminan:\n  - Automatic Renewal Clause\n  - Minor Alteration and Repair Clause\n\nKlausul standar:\n  - Alteration Clause\n  - Appraisement Clause\n  - Architects, Surveyor and Consulting Engineers Expenses Clause\n  - Reinstatement Value Clause\n  - Communicable Disease Exclusion (LMA 5393)\n  - Cyber Exclusion Clause (NMA 2915)\n  - Electronic Date Recognition Clause (EDRC)\n  - Sanction Limitation and Exclusion Clause"
-  },
   "risk_classification": {
     "kelas_risiko": "low",
-    "prob_low": 0.48561736941337585,
-    "prob_medium": 0.34539538621902466,
-    "prob_high": 0.1689871847629547,
+    "prob_low": 0.744904100894928,
+    "prob_medium": 0.24216695129871368,
+    "prob_high": 0.01292894035577774,
     "risk_vector_path": "/Users/rolandadifandana/Documents/rolanda/kuliah/tesis/tesis program/trimodal/output/risk_vectors/bhaskara_alfanoya.npy",
     "model_version": "fusion-crossattn-v1"
   },
   "visual_attributes": {
-    "structural_vulnerability_index": 0.3417,
-    "damage_severity_score": 0.169,
+    "structural_vulnerability_index": 0.134,
+    "damage_severity_score": 0.0129,
     "damage_level": "minor",
     "risk_visual": "low",
     "model_version": "fusion-crossattn-v1"
